@@ -1,0 +1,187 @@
+2021-01-12 14:22:52: case.setup starting 
+ ---------------------------------------------------
+2021-01-12 14:22:53: case.setup success 
+ ---------------------------------------------------
+2021-01-12 14:38:43: case.setup starting 
+ ---------------------------------------------------
+2021-01-12 14:38:44: case.setup success 
+ ---------------------------------------------------
+2021-01-12 14:41:20: xmlchange success <command> ./xmlchange JOB_WALLCLOCK_TIME=04:00:00  </command>
+ ---------------------------------------------------
+2021-01-12 14:41:28: case.build starting 
+ ---------------------------------------------------
+CESM version is ctsm5.1.dev020
+Processing externals description file : Externals.cfg
+Processing externals description file : Externals_CLM.cfg
+Processing externals description file : Externals_CISM.cfg
+Processing externals description file : .gitmodules
+Processing submodules description file : .gitmodules
+Processing externals description file : .gitmodules
+Processing submodules description file : .gitmodules
+Checking status of externals: clm, fates, ptclm, mosart, mizuroute, cime, rtm, cism, source_cism, cdeps, fox, cmeps, nems/lib/parallelio, nems/lib/genf90, doc-builder, 
+ M  ./cime
+        modified sandbox, on branch_tags/cime5.8.32_a02
+    ./cime/src/drivers/nuopc/
+        clean sandbox, on 76540383e4bd37142814812903fc2eed4a1b39e1
+    ./cime/src/drivers/nuopc/nems/lib/ParallelIO
+        clean sandbox, on pio2_4_4
+    ./cime/src/drivers/nuopc/nems/lib/genf90
+        clean sandbox, on genf90_140121
+    ./components/cdeps
+        clean sandbox, on 45b7a85823da1d187fe500d1be6e96bbcd1dff2e
+    ./components/cdeps/fox
+        clean sandbox, on 7b9488446b193192dd3f0378541e71099cb4e8a8
+    ./components/cism
+        clean sandbox, on cism2_1_69
+    ./components/cism/source_cism
+        clean sandbox, on f1a88d6bbe3bb5e2e8817f91aed6de87227f4bb7
+    ./components/mizuRoute
+        clean sandbox, on 34723c2e4df7caa16812770f8d53ebc83fa22360
+    ./components/mosart
+        clean sandbox, on mosart1_0_38
+    ./components/rtm
+        clean sandbox, on rtm1_0_73
+e-o ./doc/doc-builder
+        -, not checked out --> v1.0.5
+    ./src/fates
+        clean sandbox, on sci.1.30.0_api.8.0.0
+    ./tools/PTCLM
+        clean sandbox, on PTCLM2_20200121
+2021-01-12 14:43:14: case.build success 
+ ---------------------------------------------------
+2021-01-12 14:45:52: case.submit starting 
+ ---------------------------------------------------
+2021-01-12 14:57:22: case.submit error 
+ERROR: Could not find all inputdata on any server
+ ---------------------------------------------------
+2021-01-17 14:45:46: build.clean starting 
+ ---------------------------------------------------
+2021-01-17 14:45:50: build.clean success 
+ ---------------------------------------------------
+2021-01-17 14:45:56: case.build starting 
+ ---------------------------------------------------
+CESM version is ctsm5.1.dev020
+Processing externals description file : Externals.cfg
+Processing externals description file : Externals_CLM.cfg
+Processing externals description file : Externals_CISM.cfg
+Processing externals description file : .gitmodules
+Processing submodules description file : .gitmodules
+Processing externals description file : .gitmodules
+Processing submodules description file : .gitmodules
+Checking status of externals: clm, fates, ptclm, mosart, mizuroute, cime, rtm, cism, source_cism, cdeps, fox, cmeps, nems/lib/parallelio, nems/lib/genf90, doc-builder, 
+ M  ./cime
+        modified sandbox, on branch_tags/cime5.8.32_a02
+    ./cime/src/drivers/nuopc/
+        clean sandbox, on 76540383e4bd37142814812903fc2eed4a1b39e1
+    ./cime/src/drivers/nuopc/nems/lib/ParallelIO
+        clean sandbox, on pio2_4_4
+    ./cime/src/drivers/nuopc/nems/lib/genf90
+        clean sandbox, on genf90_140121
+    ./components/cdeps
+        clean sandbox, on 45b7a85823da1d187fe500d1be6e96bbcd1dff2e
+    ./components/cdeps/fox
+        clean sandbox, on 7b9488446b193192dd3f0378541e71099cb4e8a8
+    ./components/cism
+        clean sandbox, on cism2_1_69
+    ./components/cism/source_cism
+        clean sandbox, on f1a88d6bbe3bb5e2e8817f91aed6de87227f4bb7
+    ./components/mizuRoute
+        clean sandbox, on 34723c2e4df7caa16812770f8d53ebc83fa22360
+    ./components/mosart
+        clean sandbox, on mosart1_0_38
+    ./components/rtm
+        clean sandbox, on rtm1_0_73
+e-o ./doc/doc-builder
+        -, not checked out --> v1.0.5
+    ./src/fates
+        clean sandbox, on sci.1.30.0_api.8.0.0
+    ./tools/PTCLM
+        clean sandbox, on PTCLM2_20200121
+2021-01-17 14:47:40: case.build success 
+ ---------------------------------------------------
+2021-01-17 14:50:28: case.submit starting 
+ ---------------------------------------------------
+2021-01-17 15:01:51: case.submit error 
+ERROR: Could not find all inputdata on any server
+ ---------------------------------------------------
+2021-01-25 12:51:03: xmlchange success <command> ./xmlchange CLM_ACCELERATED_SPINUP=on  </command>
+ ---------------------------------------------------
+2021-01-25 12:52:40: xmlchange success <command> ./xmlchange NTASKS=588  </command>
+ ---------------------------------------------------
+2021-01-25 12:52:53: xmlchange success <command> ./xmlchange NTASKS_IAC=1  </command>
+ ---------------------------------------------------
+2021-01-25 12:53:07: xmlchange success <command> ./xmlchange NTASKS_WAV=1  </command>
+ ---------------------------------------------------
+2021-01-25 12:53:35: xmlchange success <command> ./xmlchange NTASKS_ESP=1  </command>
+ ---------------------------------------------------
+2021-01-25 12:53:50: xmlchange success <command> ./xmlchange NTASKS_WAV=588  </command>
+ ---------------------------------------------------
+2021-01-25 12:54:07: case.setup starting 
+ ---------------------------------------------------
+2021-01-25 12:54:08: case.setup success 
+ ---------------------------------------------------
+2021-01-25 12:54:40: build.clean starting 
+ ---------------------------------------------------
+2021-01-25 12:54:45: build.clean success 
+ ---------------------------------------------------
+2021-01-25 12:54:50: case.build starting 
+ ---------------------------------------------------
+CESM version is ctsm5.1.dev020
+Processing externals description file : Externals.cfg
+Processing externals description file : Externals_CLM.cfg
+Processing externals description file : Externals_CISM.cfg
+Processing externals description file : .gitmodules
+Processing submodules description file : .gitmodules
+Processing externals description file : .gitmodules
+Processing submodules description file : .gitmodules
+Checking status of externals: clm, fates, ptclm, mosart, mizuroute, cime, rtm, cism, source_cism, cdeps, fox, cmeps, nems/lib/parallelio, nems/lib/genf90, doc-builder, 
+ M  ./cime
+        modified sandbox, on branch_tags/cime5.8.32_a02
+    ./cime/src/drivers/nuopc/
+        clean sandbox, on 76540383e4bd37142814812903fc2eed4a1b39e1
+    ./cime/src/drivers/nuopc/nems/lib/ParallelIO
+        clean sandbox, on pio2_4_4
+    ./cime/src/drivers/nuopc/nems/lib/genf90
+        clean sandbox, on genf90_140121
+    ./components/cdeps
+        clean sandbox, on 45b7a85823da1d187fe500d1be6e96bbcd1dff2e
+    ./components/cdeps/fox
+        clean sandbox, on 7b9488446b193192dd3f0378541e71099cb4e8a8
+    ./components/cism
+        clean sandbox, on cism2_1_69
+    ./components/cism/source_cism
+        clean sandbox, on f1a88d6bbe3bb5e2e8817f91aed6de87227f4bb7
+    ./components/mizuRoute
+        clean sandbox, on 34723c2e4df7caa16812770f8d53ebc83fa22360
+    ./components/mosart
+        clean sandbox, on mosart1_0_38
+    ./components/rtm
+        clean sandbox, on rtm1_0_73
+e-o ./doc/doc-builder
+        -, not checked out --> v1.0.5
+    ./src/fates
+        clean sandbox, on sci.1.30.0_api.8.0.0
+    ./tools/PTCLM
+        clean sandbox, on PTCLM2_20200121
+2021-01-25 12:56:34: case.build success 
+ ---------------------------------------------------
+2021-01-25 13:01:01: xmlchange success <command> ./xmlchange RESUBMIT=3  </command>
+ ---------------------------------------------------
+2021-01-25 13:01:17: xmlchange success <command> ./xmlchange STOP_N=50  </command>
+ ---------------------------------------------------
+2021-01-25 20:53:44: xmlchange success <command> ./xmlchange STOP_OPTION=nyears  </command>
+ ---------------------------------------------------
+2021-01-25 20:54:26: xmlchange success <command> ./xmlchange STOP_DATE=02010101  </command>
+ ---------------------------------------------------
+2021-01-25 21:56:10: case.submit starting 
+ ---------------------------------------------------
+2021-01-25 22:07:46: case.submit error 
+ERROR: Could not find all inputdata on any server
+ ---------------------------------------------------
+2021-01-25 23:29:34: xmlchange success <command> ./xmlchange DATM_MODE=CLMCRUNCEPv7  </command>
+ ---------------------------------------------------
+2021-01-25 23:30:13: case.submit starting 
+ ---------------------------------------------------
+2021-01-25 23:41:48: case.submit error 
+ERROR: Could not find all inputdata on any server
+ ---------------------------------------------------

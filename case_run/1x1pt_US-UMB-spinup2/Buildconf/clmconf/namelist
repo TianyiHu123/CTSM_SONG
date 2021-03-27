@@ -1,0 +1,11 @@
+&comp_inparm 
+
+ fsurdat = '/home/u22/chopinsong/CTSM_SONG/tools/PTCLM/mydatafiles/1x1pt_US-UMB/surfdata_1x1pt_US-UMB_hist_16pfts_Irrig_CMIP6_simyr2000_c210319.nc'
+
+ hist_nhtfrq = 0
+
+ hist_mfilt  = 120
+
+ finidat = "/home/u22/chopinsong/CTSM_SONG/case_run/1x1pt_US-UMB-spinup2/1x1pt_US-UMB.clm2.r.2149-01-01-00000.nc"
+
+/ 

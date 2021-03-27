@@ -1,0 +1,13 @@
+&modelio
+  diri = "/groups/chopinsong/CTSM_projects/spinuppt_test/bld/wav"
+  diro = "/groups/chopinsong/CTSM_projects/spinuppt_test/run"
+  logfile = "wav.log.3841392.head1.cm.cluster.210214-022108"
+/
+&pio_inparm
+  pio_netcdf_format = "64bit_offset"
+  pio_numiotasks = -99
+  pio_rearranger = 1
+  pio_root = 1
+  pio_stride = 28
+  pio_typename = "pnetcdf"
+/

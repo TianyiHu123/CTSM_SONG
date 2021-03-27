@@ -1,0 +1,52 @@
+Setting Environment PNetCDF=/cm/shared/uaapps/pnetcdf/1.10.0
+Setting Environment PNETCDF=/cm/shared/uaapps/pnetcdf/1.10.0
+Setting Environment PNETCDF_PATH=/cm/shared/uaapps/pnetcdf/1.10.0
+Setting Environment PNETCDF_BASE=/cm/shared/uaapps/pnetcdf/1.10.0
+Setting Environment PNETCDF_Fortran_LIBRARY=/cm/shared/uaapps/pnetcdf/1.10.0/lib
+Setting Environment PNETCDF_Fortran_INCLUDE_DIR=/cm/shared/uaapps/pnetcdf/1.10.0/include
+Setting Environment OMP_STACKSIZE=256M
+Setting Environment NETCDF=/cm/shared/apps/netcdf/gcc/64/4.5.0
+Setting Environment NetCDF=/cm/shared/apps/netcdf/gcc/64/4.5.0
+Setting Environment NETCDF_C_PATH=/cm/shared/apps/netcdf/gcc/64/4.5.0
+Setting Environment NetCDF_C_PATH=/cm/shared/apps/netcdf/gcc/64/4.5.0
+Setting Environment NETCDF_FORTRAN_PATH=/cm/shared/uaapps/netcdf/fortran/gcc/4.4.4
+Setting Environment NetCDF_FORTRAN_PATH=/cm/shared/uaapps/netcdf/fortran/gcc/4.4.4
+Setting Environment NETCDF_PATH=/cm/shared/apps/netcdf/gcc/64/4.5.0
+Setting Environment NetCDF_PATH=/cm/shared/apps/netcdf/gcc/64/4.5.0
+Setting Environment NETCDF_Fortran_LIBRARY=/cm/shared/uaapps/netcdf/fortran/gcc/4.4.4/lib
+Setting Environment NETCDF_Fortran_INCLUDE_DIR=/cm/shared/uaapps/netcdf/fortran/gcc/4.4.4/include
+Setting Environment HDF5_HOME=/cm/shared/modulefiles/hdf5_18/1.8.20
+Setting Environment HDF5=/cm/shared/modulefiles/hdf5_18/1.8.20
+Setting resource.RLIMIT_STACK to -1 from (-1, -1)
+Generating namelists for /home/u22/chopinsong/CTSM_SONG/case_run/spinuppt_test
+Creating component namelists
+  2021-02-14 02:21:08 atm 
+   Calling /home/u22/chopinsong/CTSM_SONG/cime/src/components/data_comps_mct/datm/cime_config/buildnml
+  2021-02-14 02:21:09 lnd 
+   Calling /home/u22/chopinsong/CTSM_SONG/cime_config/buildnml
+  2021-02-14 02:21:09 ice 
+   Calling /home/u22/chopinsong/CTSM_SONG/cime/src/components/stub_comps_mct/sice/cime_config/buildnml
+  2021-02-14 02:21:09 ocn 
+   Calling /home/u22/chopinsong/CTSM_SONG/cime/src/components/stub_comps_mct/socn/cime_config/buildnml
+  2021-02-14 02:21:09 rof 
+   Calling /home/u22/chopinsong/CTSM_SONG/components/mosart//cime_config/buildnml
+  2021-02-14 02:21:09 glc 
+   Calling /home/u22/chopinsong/CTSM_SONG/cime/src/components/stub_comps_mct/sglc/cime_config/buildnml
+  2021-02-14 02:21:09 wav 
+   Calling /home/u22/chopinsong/CTSM_SONG/cime/src/components/stub_comps_mct/swav/cime_config/buildnml
+  2021-02-14 02:21:09 iac 
+   Running /home/u22/chopinsong/CTSM_SONG/cime/src/components/stub_comps_mct/siac/cime_config/buildnml 
+  2021-02-14 02:21:10 esp 
+   Calling /home/u22/chopinsong/CTSM_SONG/cime/src/components/stub_comps_mct/sesp/cime_config/buildnml
+  2021-02-14 02:21:10 cpl 
+   Calling /home/u22/chopinsong/CTSM_SONG/cime/src/drivers/mct/cime_config/buildnml
+-------------------------------------------------------------------------
+ - Prestage required restarts into /groups/chopinsong/CTSM_projects/spinuppt_test/run
+ - Case input data directory (DIN_LOC_ROOT) is /xdisk/chopinsong/chopinsong/CTSM_inputdata 
+ - Checking for required input datasets in DIN_LOC_ROOT
+-------------------------------------------------------------------------
+run command is mpirun  -np 1 /groups/chopinsong/CTSM_projects/spinuppt_test/bld/cesm.exe   >> cesm.log.$LID 2>&1  
+ERROR: RUN FAIL: Command 'mpirun  -np 1 /groups/chopinsong/CTSM_projects/spinuppt_test/bld/cesm.exe   >> cesm.log.$LID 2>&1 ' failed
+See log file for details: /groups/chopinsong/CTSM_projects/spinuppt_test/run/cesm.log.3841392.head1.cm.cluster.210214-022108
+Your group chopinsong has been charged 0:00:10 (0:00:10 X 1 cpus).
+You previously had 29987:15:47.  You now have 29987:15:37 of standard_time remaining

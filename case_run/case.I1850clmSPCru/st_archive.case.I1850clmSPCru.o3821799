@@ -1,0 +1,41 @@
+Setting Environment PNetCDF=/cm/shared/uaapps/pnetcdf/1.10.0
+Setting Environment PNETCDF=/cm/shared/uaapps/pnetcdf/1.10.0
+Setting Environment PNETCDF_PATH=/cm/shared/uaapps/pnetcdf/1.10.0
+Setting Environment PNETCDF_BASE=/cm/shared/uaapps/pnetcdf/1.10.0
+Setting Environment PNETCDF_Fortran_LIBRARY=/cm/shared/uaapps/pnetcdf/1.10.0/lib
+Setting Environment PNETCDF_Fortran_INCLUDE_DIR=/cm/shared/uaapps/pnetcdf/1.10.0/include
+Setting Environment OMP_STACKSIZE=256M
+Setting Environment NETCDF=/cm/shared/apps/netcdf/gcc/64/4.5.0
+Setting Environment NetCDF=/cm/shared/apps/netcdf/gcc/64/4.5.0
+Setting Environment NETCDF_C_PATH=/cm/shared/apps/netcdf/gcc/64/4.5.0
+Setting Environment NetCDF_C_PATH=/cm/shared/apps/netcdf/gcc/64/4.5.0
+Setting Environment NETCDF_FORTRAN_PATH=/cm/shared/uaapps/netcdf/fortran/gcc/4.4.4
+Setting Environment NetCDF_FORTRAN_PATH=/cm/shared/uaapps/netcdf/fortran/gcc/4.4.4
+Setting Environment NETCDF_PATH=/cm/shared/apps/netcdf/gcc/64/4.5.0
+Setting Environment NetCDF_PATH=/cm/shared/apps/netcdf/gcc/64/4.5.0
+Setting Environment NETCDF_Fortran_LIBRARY=/cm/shared/uaapps/netcdf/fortran/gcc/4.4.4/lib
+Setting Environment NETCDF_Fortran_INCLUDE_DIR=/cm/shared/uaapps/netcdf/fortran/gcc/4.4.4/include
+Setting Environment HDF5_HOME=/cm/shared/modulefiles/hdf5_18/1.8.20
+Setting Environment HDF5=/cm/shared/modulefiles/hdf5_18/1.8.20
+Setting resource.RLIMIT_STACK to -1 from (-1, -1)
+st_archive starting
+moving /groups/chopinsong/CTSM_projects/case.I1850clmSPCru/run/atm.log.3821589.head1.cm.cluster.210124-160702 to /groups/chopinsong/CTSM_projects/archive/case.I1850clmSPCru/logs/atm.log.3821589.head1.cm.cluster.210124-160702
+moving /groups/chopinsong/CTSM_projects/case.I1850clmSPCru/run/lnd.log.3821798.head1.cm.cluster.210125-004320.gz to /groups/chopinsong/CTSM_projects/archive/case.I1850clmSPCru/logs/lnd.log.3821798.head1.cm.cluster.210125-004320.gz
+moving /groups/chopinsong/CTSM_projects/case.I1850clmSPCru/run/rof.log.3821796.head1.cm.cluster.210125-001650 to /groups/chopinsong/CTSM_projects/archive/case.I1850clmSPCru/logs/rof.log.3821796.head1.cm.cluster.210125-001650
+moving /groups/chopinsong/CTSM_projects/case.I1850clmSPCru/run/rof.log.3821798.head1.cm.cluster.210125-004320.gz to /groups/chopinsong/CTSM_projects/archive/case.I1850clmSPCru/logs/rof.log.3821798.head1.cm.cluster.210125-004320.gz
+moving /groups/chopinsong/CTSM_projects/case.I1850clmSPCru/run/cpl.log.3821796.head1.cm.cluster.210125-001650 to /groups/chopinsong/CTSM_projects/archive/case.I1850clmSPCru/logs/cpl.log.3821796.head1.cm.cluster.210125-001650
+moving /groups/chopinsong/CTSM_projects/case.I1850clmSPCru/run/cesm.log.3821798.head1.cm.cluster.210125-004320.gz to /groups/chopinsong/CTSM_projects/archive/case.I1850clmSPCru/logs/cesm.log.3821798.head1.cm.cluster.210125-004320.gz
+moving /groups/chopinsong/CTSM_projects/case.I1850clmSPCru/run/cpl.log.3821798.head1.cm.cluster.210125-004320.gz to /groups/chopinsong/CTSM_projects/archive/case.I1850clmSPCru/logs/cpl.log.3821798.head1.cm.cluster.210125-004320.gz
+moving /groups/chopinsong/CTSM_projects/case.I1850clmSPCru/run/cpl.log.3821589.head1.cm.cluster.210124-160702 to /groups/chopinsong/CTSM_projects/archive/case.I1850clmSPCru/logs/cpl.log.3821589.head1.cm.cluster.210124-160702
+moving /groups/chopinsong/CTSM_projects/case.I1850clmSPCru/run/lnd.log.3821796.head1.cm.cluster.210125-001650 to /groups/chopinsong/CTSM_projects/archive/case.I1850clmSPCru/logs/lnd.log.3821796.head1.cm.cluster.210125-001650
+moving /groups/chopinsong/CTSM_projects/case.I1850clmSPCru/run/cesm.log.3821589.head1.cm.cluster.210124-160702 to /groups/chopinsong/CTSM_projects/archive/case.I1850clmSPCru/logs/cesm.log.3821589.head1.cm.cluster.210124-160702
+moving /groups/chopinsong/CTSM_projects/case.I1850clmSPCru/run/atm.log.3821796.head1.cm.cluster.210125-001650 to /groups/chopinsong/CTSM_projects/archive/case.I1850clmSPCru/logs/atm.log.3821796.head1.cm.cluster.210125-001650
+moving /groups/chopinsong/CTSM_projects/case.I1850clmSPCru/run/cesm.log.3821796.head1.cm.cluster.210125-001650 to /groups/chopinsong/CTSM_projects/archive/case.I1850clmSPCru/logs/cesm.log.3821796.head1.cm.cluster.210125-001650
+moving /groups/chopinsong/CTSM_projects/case.I1850clmSPCru/run/atm.log.3821798.head1.cm.cluster.210125-004320.gz to /groups/chopinsong/CTSM_projects/archive/case.I1850clmSPCru/logs/atm.log.3821798.head1.cm.cluster.210125-004320.gz
+Cannot find a case.I1850clmSPCru.cpl*.r.*.nc file in directory /groups/chopinsong/CTSM_projects/case.I1850clmSPCru/run 
+Archiving history files for datm (atm)
+Archiving history files for clm (lnd)
+Archiving history files for mosart (rof)
+Archiving history files for drv (cpl)
+Archiving history files for dart (esp)
+st_archive completed

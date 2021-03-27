@@ -1,0 +1,115 @@
+Setting Environment PNetCDF=/cm/shared/uaapps/pnetcdf/1.10.0
+Setting Environment PNETCDF=/cm/shared/uaapps/pnetcdf/1.10.0
+Setting Environment PNETCDF_PATH=/cm/shared/uaapps/pnetcdf/1.10.0
+Setting Environment PNETCDF_BASE=/cm/shared/uaapps/pnetcdf/1.10.0
+Setting Environment PNETCDF_Fortran_LIBRARY=/cm/shared/uaapps/pnetcdf/1.10.0/lib
+Setting Environment PNETCDF_Fortran_INCLUDE_DIR=/cm/shared/uaapps/pnetcdf/1.10.0/include
+Setting Environment OMP_STACKSIZE=256M
+Setting Environment NETCDF=/cm/shared/apps/netcdf/gcc/64/4.5.0
+Setting Environment NetCDF=/cm/shared/apps/netcdf/gcc/64/4.5.0
+Setting Environment NETCDF_C_PATH=/cm/shared/apps/netcdf/gcc/64/4.5.0
+Setting Environment NetCDF_C_PATH=/cm/shared/apps/netcdf/gcc/64/4.5.0
+Setting Environment NETCDF_FORTRAN_PATH=/cm/shared/uaapps/netcdf/fortran/gcc/4.4.4
+Setting Environment NetCDF_FORTRAN_PATH=/cm/shared/uaapps/netcdf/fortran/gcc/4.4.4
+Setting Environment NETCDF_PATH=/cm/shared/apps/netcdf/gcc/64/4.5.0
+Setting Environment NetCDF_PATH=/cm/shared/apps/netcdf/gcc/64/4.5.0
+Setting Environment NETCDF_Fortran_LIBRARY=/cm/shared/uaapps/netcdf/fortran/gcc/4.4.4/lib
+Setting Environment NETCDF_Fortran_INCLUDE_DIR=/cm/shared/uaapps/netcdf/fortran/gcc/4.4.4/include
+Setting Environment HDF5_HOME=/cm/shared/modulefiles/hdf5_18/1.8.20
+Setting Environment HDF5=/cm/shared/modulefiles/hdf5_18/1.8.20
+Setting resource.RLIMIT_STACK to -1 from (-1, -1)
+st_archive starting
+moving /groups/chopinsong/CTSM_projects/RainMANPTS_BgcCropCru/run/cesm.log.3837251.head1.cm.cluster.210209-171042.gz to /groups/chopinsong/CTSM_projects/archive/RainMANPTS_BgcCropCru/logs/cesm.log.3837251.head1.cm.cluster.210209-171042.gz
+moving /groups/chopinsong/CTSM_projects/RainMANPTS_BgcCropCru/run/cesm.log.3837238.head1.cm.cluster.210209-170301 to /groups/chopinsong/CTSM_projects/archive/RainMANPTS_BgcCropCru/logs/cesm.log.3837238.head1.cm.cluster.210209-170301
+moving /groups/chopinsong/CTSM_projects/RainMANPTS_BgcCropCru/run/cpl.log.3837238.head1.cm.cluster.210209-170301 to /groups/chopinsong/CTSM_projects/archive/RainMANPTS_BgcCropCru/logs/cpl.log.3837238.head1.cm.cluster.210209-170301
+moving /groups/chopinsong/CTSM_projects/RainMANPTS_BgcCropCru/run/cpl.log.3837251.head1.cm.cluster.210209-171042.gz to /groups/chopinsong/CTSM_projects/archive/RainMANPTS_BgcCropCru/logs/cpl.log.3837251.head1.cm.cluster.210209-171042.gz
+moving /groups/chopinsong/CTSM_projects/RainMANPTS_BgcCropCru/run/lnd.log.3837056.head1.cm.cluster.210209-144117 to /groups/chopinsong/CTSM_projects/archive/RainMANPTS_BgcCropCru/logs/lnd.log.3837056.head1.cm.cluster.210209-144117
+moving /groups/chopinsong/CTSM_projects/RainMANPTS_BgcCropCru/run/atm.log.3837238.head1.cm.cluster.210209-170301 to /groups/chopinsong/CTSM_projects/archive/RainMANPTS_BgcCropCru/logs/atm.log.3837238.head1.cm.cluster.210209-170301
+moving /groups/chopinsong/CTSM_projects/RainMANPTS_BgcCropCru/run/lnd.log.3837238.head1.cm.cluster.210209-170301 to /groups/chopinsong/CTSM_projects/archive/RainMANPTS_BgcCropCru/logs/lnd.log.3837238.head1.cm.cluster.210209-170301
+moving /groups/chopinsong/CTSM_projects/RainMANPTS_BgcCropCru/run/atm.log.3837251.head1.cm.cluster.210209-171042.gz to /groups/chopinsong/CTSM_projects/archive/RainMANPTS_BgcCropCru/logs/atm.log.3837251.head1.cm.cluster.210209-171042.gz
+moving /groups/chopinsong/CTSM_projects/RainMANPTS_BgcCropCru/run/cpl.log.3837056.head1.cm.cluster.210209-144117 to /groups/chopinsong/CTSM_projects/archive/RainMANPTS_BgcCropCru/logs/cpl.log.3837056.head1.cm.cluster.210209-144117
+moving /groups/chopinsong/CTSM_projects/RainMANPTS_BgcCropCru/run/cesm.log.3837056.head1.cm.cluster.210209-144117 to /groups/chopinsong/CTSM_projects/archive/RainMANPTS_BgcCropCru/logs/cesm.log.3837056.head1.cm.cluster.210209-144117
+moving /groups/chopinsong/CTSM_projects/RainMANPTS_BgcCropCru/run/lnd.log.3837251.head1.cm.cluster.210209-171042.gz to /groups/chopinsong/CTSM_projects/archive/RainMANPTS_BgcCropCru/logs/lnd.log.3837251.head1.cm.cluster.210209-171042.gz
+moving /groups/chopinsong/CTSM_projects/RainMANPTS_BgcCropCru/run/atm.log.3837056.head1.cm.cluster.210209-144117 to /groups/chopinsong/CTSM_projects/archive/RainMANPTS_BgcCropCru/logs/atm.log.3837056.head1.cm.cluster.210209-144117
+-------------------------------------------
+Archiving restarts for date date(6, 1, 1, 0, 0, 0)
+-------------------------------------------
+Archiving restarts for datm (atm)
+Archiving restarts for clm (lnd)
+copying file /groups/chopinsong/CTSM_projects/RainMANPTS_BgcCropCru/run/RainMANPTS_BgcCropCru.clm2.r.0006-01-01-00000.nc to /groups/chopinsong/CTSM_projects/archive/RainMANPTS_BgcCropCru/rest/0006-01-01-00000/RainMANPTS_BgcCropCru.clm2.r.0006-01-01-00000.nc
+Copying /groups/chopinsong/CTSM_projects/RainMANPTS_BgcCropCru/run/RainMANPTS_BgcCropCru.clm2.h0.0005-12.nc to /groups/chopinsong/CTSM_projects/archive/RainMANPTS_BgcCropCru/rest/0006-01-01-00000/RainMANPTS_BgcCropCru.clm2.h0.0005-12.nc
+ WARNING: ncdump -v locfnh /groups/chopinsong/CTSM_projects/RainMANPTS_BgcCropCru/run/RainMANPTS_BgcCropCru.clm2.rh0.0006-01-01-00000.nc  failed rc=1
+    out=
+    err=ncdump: locfnh: No such variable
+copying file /groups/chopinsong/CTSM_projects/RainMANPTS_BgcCropCru/run/RainMANPTS_BgcCropCru.clm2.rh0.0006-01-01-00000.nc to /groups/chopinsong/CTSM_projects/archive/RainMANPTS_BgcCropCru/rest/0006-01-01-00000/RainMANPTS_BgcCropCru.clm2.rh0.0006-01-01-00000.nc
+Archiving restarts for mosart (rof)
+Archiving restarts for drv (cpl)
+copying file /groups/chopinsong/CTSM_projects/RainMANPTS_BgcCropCru/run/RainMANPTS_BgcCropCru.cpl.r.0006-01-01-00000.nc to /groups/chopinsong/CTSM_projects/archive/RainMANPTS_BgcCropCru/rest/0006-01-01-00000/RainMANPTS_BgcCropCru.cpl.r.0006-01-01-00000.nc
+Archiving restarts for dart (esp)
+Archiving history files for datm (atm)
+Archiving history files for clm (lnd)
+moving /groups/chopinsong/CTSM_projects/RainMANPTS_BgcCropCru/run/RainMANPTS_BgcCropCru.clm2.h0.0001-01.nc to /groups/chopinsong/CTSM_projects/archive/RainMANPTS_BgcCropCru/lnd/hist/RainMANPTS_BgcCropCru.clm2.h0.0001-01.nc 
+moving /groups/chopinsong/CTSM_projects/RainMANPTS_BgcCropCru/run/RainMANPTS_BgcCropCru.clm2.h0.0001-02.nc to /groups/chopinsong/CTSM_projects/archive/RainMANPTS_BgcCropCru/lnd/hist/RainMANPTS_BgcCropCru.clm2.h0.0001-02.nc 
+moving /groups/chopinsong/CTSM_projects/RainMANPTS_BgcCropCru/run/RainMANPTS_BgcCropCru.clm2.h0.0001-03.nc to /groups/chopinsong/CTSM_projects/archive/RainMANPTS_BgcCropCru/lnd/hist/RainMANPTS_BgcCropCru.clm2.h0.0001-03.nc 
+moving /groups/chopinsong/CTSM_projects/RainMANPTS_BgcCropCru/run/RainMANPTS_BgcCropCru.clm2.h0.0001-04.nc to /groups/chopinsong/CTSM_projects/archive/RainMANPTS_BgcCropCru/lnd/hist/RainMANPTS_BgcCropCru.clm2.h0.0001-04.nc 
+moving /groups/chopinsong/CTSM_projects/RainMANPTS_BgcCropCru/run/RainMANPTS_BgcCropCru.clm2.h0.0001-05.nc to /groups/chopinsong/CTSM_projects/archive/RainMANPTS_BgcCropCru/lnd/hist/RainMANPTS_BgcCropCru.clm2.h0.0001-05.nc 
+moving /groups/chopinsong/CTSM_projects/RainMANPTS_BgcCropCru/run/RainMANPTS_BgcCropCru.clm2.h0.0001-06.nc to /groups/chopinsong/CTSM_projects/archive/RainMANPTS_BgcCropCru/lnd/hist/RainMANPTS_BgcCropCru.clm2.h0.0001-06.nc 
+moving /groups/chopinsong/CTSM_projects/RainMANPTS_BgcCropCru/run/RainMANPTS_BgcCropCru.clm2.h0.0001-07.nc to /groups/chopinsong/CTSM_projects/archive/RainMANPTS_BgcCropCru/lnd/hist/RainMANPTS_BgcCropCru.clm2.h0.0001-07.nc 
+moving /groups/chopinsong/CTSM_projects/RainMANPTS_BgcCropCru/run/RainMANPTS_BgcCropCru.clm2.h0.0001-08.nc to /groups/chopinsong/CTSM_projects/archive/RainMANPTS_BgcCropCru/lnd/hist/RainMANPTS_BgcCropCru.clm2.h0.0001-08.nc 
+moving /groups/chopinsong/CTSM_projects/RainMANPTS_BgcCropCru/run/RainMANPTS_BgcCropCru.clm2.h0.0001-09.nc to /groups/chopinsong/CTSM_projects/archive/RainMANPTS_BgcCropCru/lnd/hist/RainMANPTS_BgcCropCru.clm2.h0.0001-09.nc 
+moving /groups/chopinsong/CTSM_projects/RainMANPTS_BgcCropCru/run/RainMANPTS_BgcCropCru.clm2.h0.0001-10.nc to /groups/chopinsong/CTSM_projects/archive/RainMANPTS_BgcCropCru/lnd/hist/RainMANPTS_BgcCropCru.clm2.h0.0001-10.nc 
+moving /groups/chopinsong/CTSM_projects/RainMANPTS_BgcCropCru/run/RainMANPTS_BgcCropCru.clm2.h0.0001-11.nc to /groups/chopinsong/CTSM_projects/archive/RainMANPTS_BgcCropCru/lnd/hist/RainMANPTS_BgcCropCru.clm2.h0.0001-11.nc 
+moving /groups/chopinsong/CTSM_projects/RainMANPTS_BgcCropCru/run/RainMANPTS_BgcCropCru.clm2.h0.0001-12.nc to /groups/chopinsong/CTSM_projects/archive/RainMANPTS_BgcCropCru/lnd/hist/RainMANPTS_BgcCropCru.clm2.h0.0001-12.nc 
+moving /groups/chopinsong/CTSM_projects/RainMANPTS_BgcCropCru/run/RainMANPTS_BgcCropCru.clm2.h0.0002-01.nc to /groups/chopinsong/CTSM_projects/archive/RainMANPTS_BgcCropCru/lnd/hist/RainMANPTS_BgcCropCru.clm2.h0.0002-01.nc 
+moving /groups/chopinsong/CTSM_projects/RainMANPTS_BgcCropCru/run/RainMANPTS_BgcCropCru.clm2.h0.0002-02.nc to /groups/chopinsong/CTSM_projects/archive/RainMANPTS_BgcCropCru/lnd/hist/RainMANPTS_BgcCropCru.clm2.h0.0002-02.nc 
+moving /groups/chopinsong/CTSM_projects/RainMANPTS_BgcCropCru/run/RainMANPTS_BgcCropCru.clm2.h0.0002-03.nc to /groups/chopinsong/CTSM_projects/archive/RainMANPTS_BgcCropCru/lnd/hist/RainMANPTS_BgcCropCru.clm2.h0.0002-03.nc 
+moving /groups/chopinsong/CTSM_projects/RainMANPTS_BgcCropCru/run/RainMANPTS_BgcCropCru.clm2.h0.0002-04.nc to /groups/chopinsong/CTSM_projects/archive/RainMANPTS_BgcCropCru/lnd/hist/RainMANPTS_BgcCropCru.clm2.h0.0002-04.nc 
+moving /groups/chopinsong/CTSM_projects/RainMANPTS_BgcCropCru/run/RainMANPTS_BgcCropCru.clm2.h0.0002-05.nc to /groups/chopinsong/CTSM_projects/archive/RainMANPTS_BgcCropCru/lnd/hist/RainMANPTS_BgcCropCru.clm2.h0.0002-05.nc 
+moving /groups/chopinsong/CTSM_projects/RainMANPTS_BgcCropCru/run/RainMANPTS_BgcCropCru.clm2.h0.0002-06.nc to /groups/chopinsong/CTSM_projects/archive/RainMANPTS_BgcCropCru/lnd/hist/RainMANPTS_BgcCropCru.clm2.h0.0002-06.nc 
+moving /groups/chopinsong/CTSM_projects/RainMANPTS_BgcCropCru/run/RainMANPTS_BgcCropCru.clm2.h0.0002-07.nc to /groups/chopinsong/CTSM_projects/archive/RainMANPTS_BgcCropCru/lnd/hist/RainMANPTS_BgcCropCru.clm2.h0.0002-07.nc 
+moving /groups/chopinsong/CTSM_projects/RainMANPTS_BgcCropCru/run/RainMANPTS_BgcCropCru.clm2.h0.0002-08.nc to /groups/chopinsong/CTSM_projects/archive/RainMANPTS_BgcCropCru/lnd/hist/RainMANPTS_BgcCropCru.clm2.h0.0002-08.nc 
+moving /groups/chopinsong/CTSM_projects/RainMANPTS_BgcCropCru/run/RainMANPTS_BgcCropCru.clm2.h0.0002-09.nc to /groups/chopinsong/CTSM_projects/archive/RainMANPTS_BgcCropCru/lnd/hist/RainMANPTS_BgcCropCru.clm2.h0.0002-09.nc 
+moving /groups/chopinsong/CTSM_projects/RainMANPTS_BgcCropCru/run/RainMANPTS_BgcCropCru.clm2.h0.0002-10.nc to /groups/chopinsong/CTSM_projects/archive/RainMANPTS_BgcCropCru/lnd/hist/RainMANPTS_BgcCropCru.clm2.h0.0002-10.nc 
+moving /groups/chopinsong/CTSM_projects/RainMANPTS_BgcCropCru/run/RainMANPTS_BgcCropCru.clm2.h0.0002-11.nc to /groups/chopinsong/CTSM_projects/archive/RainMANPTS_BgcCropCru/lnd/hist/RainMANPTS_BgcCropCru.clm2.h0.0002-11.nc 
+moving /groups/chopinsong/CTSM_projects/RainMANPTS_BgcCropCru/run/RainMANPTS_BgcCropCru.clm2.h0.0002-12.nc to /groups/chopinsong/CTSM_projects/archive/RainMANPTS_BgcCropCru/lnd/hist/RainMANPTS_BgcCropCru.clm2.h0.0002-12.nc 
+moving /groups/chopinsong/CTSM_projects/RainMANPTS_BgcCropCru/run/RainMANPTS_BgcCropCru.clm2.h0.0003-01.nc to /groups/chopinsong/CTSM_projects/archive/RainMANPTS_BgcCropCru/lnd/hist/RainMANPTS_BgcCropCru.clm2.h0.0003-01.nc 
+moving /groups/chopinsong/CTSM_projects/RainMANPTS_BgcCropCru/run/RainMANPTS_BgcCropCru.clm2.h0.0003-02.nc to /groups/chopinsong/CTSM_projects/archive/RainMANPTS_BgcCropCru/lnd/hist/RainMANPTS_BgcCropCru.clm2.h0.0003-02.nc 
+moving /groups/chopinsong/CTSM_projects/RainMANPTS_BgcCropCru/run/RainMANPTS_BgcCropCru.clm2.h0.0003-03.nc to /groups/chopinsong/CTSM_projects/archive/RainMANPTS_BgcCropCru/lnd/hist/RainMANPTS_BgcCropCru.clm2.h0.0003-03.nc 
+moving /groups/chopinsong/CTSM_projects/RainMANPTS_BgcCropCru/run/RainMANPTS_BgcCropCru.clm2.h0.0003-04.nc to /groups/chopinsong/CTSM_projects/archive/RainMANPTS_BgcCropCru/lnd/hist/RainMANPTS_BgcCropCru.clm2.h0.0003-04.nc 
+moving /groups/chopinsong/CTSM_projects/RainMANPTS_BgcCropCru/run/RainMANPTS_BgcCropCru.clm2.h0.0003-05.nc to /groups/chopinsong/CTSM_projects/archive/RainMANPTS_BgcCropCru/lnd/hist/RainMANPTS_BgcCropCru.clm2.h0.0003-05.nc 
+moving /groups/chopinsong/CTSM_projects/RainMANPTS_BgcCropCru/run/RainMANPTS_BgcCropCru.clm2.h0.0003-06.nc to /groups/chopinsong/CTSM_projects/archive/RainMANPTS_BgcCropCru/lnd/hist/RainMANPTS_BgcCropCru.clm2.h0.0003-06.nc 
+moving /groups/chopinsong/CTSM_projects/RainMANPTS_BgcCropCru/run/RainMANPTS_BgcCropCru.clm2.h0.0003-07.nc to /groups/chopinsong/CTSM_projects/archive/RainMANPTS_BgcCropCru/lnd/hist/RainMANPTS_BgcCropCru.clm2.h0.0003-07.nc 
+moving /groups/chopinsong/CTSM_projects/RainMANPTS_BgcCropCru/run/RainMANPTS_BgcCropCru.clm2.h0.0003-08.nc to /groups/chopinsong/CTSM_projects/archive/RainMANPTS_BgcCropCru/lnd/hist/RainMANPTS_BgcCropCru.clm2.h0.0003-08.nc 
+moving /groups/chopinsong/CTSM_projects/RainMANPTS_BgcCropCru/run/RainMANPTS_BgcCropCru.clm2.h0.0003-09.nc to /groups/chopinsong/CTSM_projects/archive/RainMANPTS_BgcCropCru/lnd/hist/RainMANPTS_BgcCropCru.clm2.h0.0003-09.nc 
+moving /groups/chopinsong/CTSM_projects/RainMANPTS_BgcCropCru/run/RainMANPTS_BgcCropCru.clm2.h0.0003-10.nc to /groups/chopinsong/CTSM_projects/archive/RainMANPTS_BgcCropCru/lnd/hist/RainMANPTS_BgcCropCru.clm2.h0.0003-10.nc 
+moving /groups/chopinsong/CTSM_projects/RainMANPTS_BgcCropCru/run/RainMANPTS_BgcCropCru.clm2.h0.0003-11.nc to /groups/chopinsong/CTSM_projects/archive/RainMANPTS_BgcCropCru/lnd/hist/RainMANPTS_BgcCropCru.clm2.h0.0003-11.nc 
+moving /groups/chopinsong/CTSM_projects/RainMANPTS_BgcCropCru/run/RainMANPTS_BgcCropCru.clm2.h0.0003-12.nc to /groups/chopinsong/CTSM_projects/archive/RainMANPTS_BgcCropCru/lnd/hist/RainMANPTS_BgcCropCru.clm2.h0.0003-12.nc 
+moving /groups/chopinsong/CTSM_projects/RainMANPTS_BgcCropCru/run/RainMANPTS_BgcCropCru.clm2.h0.0004-01.nc to /groups/chopinsong/CTSM_projects/archive/RainMANPTS_BgcCropCru/lnd/hist/RainMANPTS_BgcCropCru.clm2.h0.0004-01.nc 
+moving /groups/chopinsong/CTSM_projects/RainMANPTS_BgcCropCru/run/RainMANPTS_BgcCropCru.clm2.h0.0004-02.nc to /groups/chopinsong/CTSM_projects/archive/RainMANPTS_BgcCropCru/lnd/hist/RainMANPTS_BgcCropCru.clm2.h0.0004-02.nc 
+moving /groups/chopinsong/CTSM_projects/RainMANPTS_BgcCropCru/run/RainMANPTS_BgcCropCru.clm2.h0.0004-03.nc to /groups/chopinsong/CTSM_projects/archive/RainMANPTS_BgcCropCru/lnd/hist/RainMANPTS_BgcCropCru.clm2.h0.0004-03.nc 
+moving /groups/chopinsong/CTSM_projects/RainMANPTS_BgcCropCru/run/RainMANPTS_BgcCropCru.clm2.h0.0004-04.nc to /groups/chopinsong/CTSM_projects/archive/RainMANPTS_BgcCropCru/lnd/hist/RainMANPTS_BgcCropCru.clm2.h0.0004-04.nc 
+moving /groups/chopinsong/CTSM_projects/RainMANPTS_BgcCropCru/run/RainMANPTS_BgcCropCru.clm2.h0.0004-05.nc to /groups/chopinsong/CTSM_projects/archive/RainMANPTS_BgcCropCru/lnd/hist/RainMANPTS_BgcCropCru.clm2.h0.0004-05.nc 
+moving /groups/chopinsong/CTSM_projects/RainMANPTS_BgcCropCru/run/RainMANPTS_BgcCropCru.clm2.h0.0004-06.nc to /groups/chopinsong/CTSM_projects/archive/RainMANPTS_BgcCropCru/lnd/hist/RainMANPTS_BgcCropCru.clm2.h0.0004-06.nc 
+moving /groups/chopinsong/CTSM_projects/RainMANPTS_BgcCropCru/run/RainMANPTS_BgcCropCru.clm2.h0.0004-07.nc to /groups/chopinsong/CTSM_projects/archive/RainMANPTS_BgcCropCru/lnd/hist/RainMANPTS_BgcCropCru.clm2.h0.0004-07.nc 
+moving /groups/chopinsong/CTSM_projects/RainMANPTS_BgcCropCru/run/RainMANPTS_BgcCropCru.clm2.h0.0004-08.nc to /groups/chopinsong/CTSM_projects/archive/RainMANPTS_BgcCropCru/lnd/hist/RainMANPTS_BgcCropCru.clm2.h0.0004-08.nc 
+moving /groups/chopinsong/CTSM_projects/RainMANPTS_BgcCropCru/run/RainMANPTS_BgcCropCru.clm2.h0.0004-09.nc to /groups/chopinsong/CTSM_projects/archive/RainMANPTS_BgcCropCru/lnd/hist/RainMANPTS_BgcCropCru.clm2.h0.0004-09.nc 
+moving /groups/chopinsong/CTSM_projects/RainMANPTS_BgcCropCru/run/RainMANPTS_BgcCropCru.clm2.h0.0004-10.nc to /groups/chopinsong/CTSM_projects/archive/RainMANPTS_BgcCropCru/lnd/hist/RainMANPTS_BgcCropCru.clm2.h0.0004-10.nc 
+moving /groups/chopinsong/CTSM_projects/RainMANPTS_BgcCropCru/run/RainMANPTS_BgcCropCru.clm2.h0.0004-11.nc to /groups/chopinsong/CTSM_projects/archive/RainMANPTS_BgcCropCru/lnd/hist/RainMANPTS_BgcCropCru.clm2.h0.0004-11.nc 
+moving /groups/chopinsong/CTSM_projects/RainMANPTS_BgcCropCru/run/RainMANPTS_BgcCropCru.clm2.h0.0004-12.nc to /groups/chopinsong/CTSM_projects/archive/RainMANPTS_BgcCropCru/lnd/hist/RainMANPTS_BgcCropCru.clm2.h0.0004-12.nc 
+moving /groups/chopinsong/CTSM_projects/RainMANPTS_BgcCropCru/run/RainMANPTS_BgcCropCru.clm2.h0.0005-01.nc to /groups/chopinsong/CTSM_projects/archive/RainMANPTS_BgcCropCru/lnd/hist/RainMANPTS_BgcCropCru.clm2.h0.0005-01.nc 
+moving /groups/chopinsong/CTSM_projects/RainMANPTS_BgcCropCru/run/RainMANPTS_BgcCropCru.clm2.h0.0005-02.nc to /groups/chopinsong/CTSM_projects/archive/RainMANPTS_BgcCropCru/lnd/hist/RainMANPTS_BgcCropCru.clm2.h0.0005-02.nc 
+moving /groups/chopinsong/CTSM_projects/RainMANPTS_BgcCropCru/run/RainMANPTS_BgcCropCru.clm2.h0.0005-03.nc to /groups/chopinsong/CTSM_projects/archive/RainMANPTS_BgcCropCru/lnd/hist/RainMANPTS_BgcCropCru.clm2.h0.0005-03.nc 
+moving /groups/chopinsong/CTSM_projects/RainMANPTS_BgcCropCru/run/RainMANPTS_BgcCropCru.clm2.h0.0005-04.nc to /groups/chopinsong/CTSM_projects/archive/RainMANPTS_BgcCropCru/lnd/hist/RainMANPTS_BgcCropCru.clm2.h0.0005-04.nc 
+moving /groups/chopinsong/CTSM_projects/RainMANPTS_BgcCropCru/run/RainMANPTS_BgcCropCru.clm2.h0.0005-05.nc to /groups/chopinsong/CTSM_projects/archive/RainMANPTS_BgcCropCru/lnd/hist/RainMANPTS_BgcCropCru.clm2.h0.0005-05.nc 
+moving /groups/chopinsong/CTSM_projects/RainMANPTS_BgcCropCru/run/RainMANPTS_BgcCropCru.clm2.h0.0005-06.nc to /groups/chopinsong/CTSM_projects/archive/RainMANPTS_BgcCropCru/lnd/hist/RainMANPTS_BgcCropCru.clm2.h0.0005-06.nc 
+moving /groups/chopinsong/CTSM_projects/RainMANPTS_BgcCropCru/run/RainMANPTS_BgcCropCru.clm2.h0.0005-07.nc to /groups/chopinsong/CTSM_projects/archive/RainMANPTS_BgcCropCru/lnd/hist/RainMANPTS_BgcCropCru.clm2.h0.0005-07.nc 
+moving /groups/chopinsong/CTSM_projects/RainMANPTS_BgcCropCru/run/RainMANPTS_BgcCropCru.clm2.h0.0005-08.nc to /groups/chopinsong/CTSM_projects/archive/RainMANPTS_BgcCropCru/lnd/hist/RainMANPTS_BgcCropCru.clm2.h0.0005-08.nc 
+moving /groups/chopinsong/CTSM_projects/RainMANPTS_BgcCropCru/run/RainMANPTS_BgcCropCru.clm2.h0.0005-09.nc to /groups/chopinsong/CTSM_projects/archive/RainMANPTS_BgcCropCru/lnd/hist/RainMANPTS_BgcCropCru.clm2.h0.0005-09.nc 
+moving /groups/chopinsong/CTSM_projects/RainMANPTS_BgcCropCru/run/RainMANPTS_BgcCropCru.clm2.h0.0005-10.nc to /groups/chopinsong/CTSM_projects/archive/RainMANPTS_BgcCropCru/lnd/hist/RainMANPTS_BgcCropCru.clm2.h0.0005-10.nc 
+moving /groups/chopinsong/CTSM_projects/RainMANPTS_BgcCropCru/run/RainMANPTS_BgcCropCru.clm2.h0.0005-11.nc to /groups/chopinsong/CTSM_projects/archive/RainMANPTS_BgcCropCru/lnd/hist/RainMANPTS_BgcCropCru.clm2.h0.0005-11.nc 
+copying /groups/chopinsong/CTSM_projects/RainMANPTS_BgcCropCru/run/RainMANPTS_BgcCropCru.clm2.h0.0005-12.nc to /groups/chopinsong/CTSM_projects/archive/RainMANPTS_BgcCropCru/lnd/hist/RainMANPTS_BgcCropCru.clm2.h0.0005-12.nc 
+Archiving history files for mosart (rof)
+Archiving history files for drv (cpl)
+moving /groups/chopinsong/CTSM_projects/RainMANPTS_BgcCropCru/run/RainMANPTS_BgcCropCru.cpl.hi.0006-01-01-00000.nc to /groups/chopinsong/CTSM_projects/archive/RainMANPTS_BgcCropCru/cpl/hist/RainMANPTS_BgcCropCru.cpl.hi.0006-01-01-00000.nc 
+Archiving history files for dart (esp)
+st_archive completed

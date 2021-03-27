@@ -88,7 +88,7 @@ contains
             ' in current working directory'
        RETURN
     endif
-
+    write(iulog,*) trim(locfn)
     ! second check for full pathname on disk
     locfn = fulpath
 

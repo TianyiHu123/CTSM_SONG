@@ -47,7 +47,7 @@ my $nldef_file     = "$scrdir/../../bld/namelist_files/namelist_definition_ctsm.
 
 my $definition = Build::NamelistDefinition->new( $nldef_file );
 
-my $CSMDATA = "/glade/p/cesm/cseg/inputdata";
+my $CSMDATA = "/xdisk/chopinsong/chopinsong/CTSM_inputdata";  #revised by Yang Song #"/glade/p/cesm/cseg/inputdata";
 
 my %opts = ( 
                hgrid=>"all", 
@@ -598,9 +598,14 @@ EOF
    system( "\rm -f $cfile" );
    system( "touch $cfile" );
    print $cfh <<"EOF";
-#! /bin/csh -f
-set CSMDATA = $CSMDATA
+#! /bin/bash
+export CSMDATA = $CSMDATA
 EOF
+#========changed from tsh to bash by Yang Song for UA-ocelote========
+##! /bin/csh -f
+##set CSMDATA = $CSMDATA
+#====================================================================
+
    system( "chmod +x $cfile" );
    my $surfdir = "lnd/clm2/surfdata";
 
@@ -658,6 +663,7 @@ EOF
          $lmask = trim($lmask);
          my $hgrid_cmd = "$scrdir/../../bld/queryDefaultNamelist.pl $mopts -options type=$typ,hirespft=$hirespft -var hgrid";
          my $hgrid = `$hgrid_cmd`;
+         print "hgrid_test:$typ,$lmask,$hgrid,$mopts,$typ \n";
          if ($debug) {
            print "query to determine hgrid:\n    $hgrid_cmd \n\n";
          }
@@ -841,9 +847,10 @@ EOF
             if ( defined($opts{'exedir'}) ) {
                $exedir = $opts{'exedir'};
             }
-            print "$exedir/mksurfdata_map < $namelist_fname\n";
+            print "cwd:$cwd\n";
+            print "$exedir/mksurfdata_map < $cwd/$namelist_fname\n";
             if ( ! $opts{'debug'} ) {
-               system( "$exedir/mksurfdata_map < $namelist_fname" );
+               system( "$exedir/mksurfdata_map < $cwd/$namelist_fname" );
                if ( $? ) { die "ERROR in mksurfdata_map: $?\n"; }
             }
 	    print "\n===========================================\n\n";

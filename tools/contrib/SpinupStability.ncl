@@ -3,7 +3,7 @@
 ; Script to examine stability of spinup simulation.
 ; This version operates on either monthly mean or multi-annual mean multi-variable history files 
 ; Keith Oleson, Jan 2019
-
+; $NCARG_ROOT=/cm/shared/uaapps/ncl_ncarg/6.4.0/
 load "$NCARG_ROOT/lib/ncarg/nclscripts/csm/gsn_code.ncl"
 load "$NCARG_ROOT/lib/ncarg/nclscripts/csm/gsn_csm.ncl"
 load "$NCARG_ROOT/lib/ncarg/nclscripts/csm/contributed.ncl"
@@ -33,24 +33,24 @@ begin
 ;=======================================================================;
 
 ; GLOBAL EXAMPLE
-  caseid = "clm50_release-clm5.0.15_2deg_GSWP3V1_1850AD"
-  username = "oleson"
-  annual_hist = True
-  region = "Global"              ; Global, Arctic, or SPT (single point)
-  subper = 20                    ; Subsampling period in years
+ caseid = "1x1pt_US-UMB-spinup2"
+ username = "chopinsong"
+ annual_hist = True
+ region = "SPT"              ; Global, Arctic, or SPT (single point)
+ subper = 1                    ; Subsampling period in years
 
 ; SPT (single point) EXAMPLE
-; caseid = "clm50_release-clm5.0.15_SPT_GSWP3V1_1850spin"
-; username = "oleson"
-; annual_hist = True
-; region = "SPT"                 ; Global, Arctic, or SPT (single point)
-; subper = 20                    ; Subsampling period in years
+;  caseid = "RainMANPTS_BgcCropCru"
+;  username = "chopinsong"
+;  annual_hist = False
+;  region = "SPT"                 ; Global, Arctic, or SPT (single point)
+;  subper = 20                    ; Subsampling period in years
 
   do_plot = True
 ; do_plot = False
 ;=======================================================================;
-
-  data_dir = "/glade/scratch/"+username+"/archive/"+caseid+"/lnd/hist/"
+   data_dir = "/groups/"+username+"/CTSM_projects/"+caseid+"/run/"
+;  data_dir = "/groups/"+username+"/CTSM_projects/archive/"+caseid+"/lnd/hist/"
   if ( systemfunc("test -d "+data_dir+"; echo $?" ) .ne. 0 )then
      print( "Input directory does not exist or not found: "+data_dir );
      print( "Make sure username and caseid and base directory is set correctly" )
@@ -201,14 +201,14 @@ begin
 
 ; TOTECOSYSC
   if (region .eq. "SPT") then
-    landareaC                 = conform_dims(dimsizes(totecosysc),landarea,(/1/))   ; conforming dimensions of landarea to totecosysc
+    landareaC                 = conform_dims(dimsizes(totecosysc),landarea,(/1/)) ;(/1/))   ; conforming dimensions of landarea to totecosysc
   else
     landareaC                 = conform_dims(dimsizes(totecosysc),landarea,(/1,2/)) ; conforming dimensions of landarea to totecosysc
   end if
   totecosysc_area           = totecosysc*landareaC                                ; correcting totecosysc for total land area
   totecosysc_Xg             = totecosysc_area*gtoXg                               ; g to Xg
   if (region .eq. "SPT") then
-    totecosysc_glob           = dim_sum_n(totecosysc_Xg, (/1/))                     ; sums over single point
+    totecosysc_glob           = dim_sum_n(totecosysc_Xg, (/1/)) ;(/1/))                     ; sums over single point
   else
     totecosysc_glob           = dim_sum_n(totecosysc_Xg, (/1,2/))                   ; sums over all latitudes
   end if
@@ -279,7 +279,7 @@ begin
   totsomc_area           = totsomc*landareaC                                   ; correcting totsomc for total land area
   totsomc_Xg             = totsomc_area*gtoXg                                  ; g to Xg
   if (region .eq. "SPT") then
-    totsomc_glob           = dim_sum_n(totsomc_Xg, (/1/))                        ; sums over single point
+    totsomc_glob           = dim_sum_n(totsomc_Xg, (/1/)) ;(/1/))  test                      ; sums over single point
   else
     totsomc_glob           = dim_sum_n(totsomc_Xg, (/1,2/))                      ; sums over all latitudes
   end if
@@ -315,7 +315,7 @@ begin
   totvegc_area              = totvegc*landareaC                                   ; correcting totvegc for total land area
   totvegc_Xg                = totvegc_area*gtoXg                                  ; g to Xg
   if (region .eq. "SPT") then
-    totvegc_glob              = dim_sum_n(totvegc_Xg, (/1/))                        ; sums over single point
+    totvegc_glob              = dim_sum_n(totvegc_Xg, (/1/)) ;(/1/)) test                        ; sums over single point
   else
     totvegc_glob              = dim_sum_n(totvegc_Xg, (/1,2/))                      ; sums over all latitudes
   end if
@@ -351,8 +351,8 @@ begin
   areasum             = sum(area*landfrac)
   areaL               = area*landfrac
   if (region .eq. "SPT") then
-    landareaL           = conform_dims(dimsizes(tlai),areaL,(/1/))                  ; conforming dimensions of areaL to tlai
-    tlai_glob           = dim_sum_n(tlai*landareaL/areasum,(/1/))                   ; weighted tlai
+    landareaL           = conform_dims(dimsizes(tlai),areaL,(/1/))  ;(/1/))  test                ; conforming dimensions of areaL to tlai
+    tlai_glob           = dim_sum_n(tlai*landareaL/areasum,(/1/)) ;(/1/))  test                 ; weighted tlai
   else
     landareaL           = conform_dims(dimsizes(tlai),areaL,(/1,2/))                ; conforming dimensions of areaL to tlai
     tlai_glob           = dim_sum_n(tlai*landareaL/areasum,(/1,2/))                 ; weighted global tlai
@@ -389,7 +389,7 @@ begin
   gpp_area              = gpp*landareaC                                   ; correcting gpp for total land area
   gpp_Xg                = gpp_area*gtoXg*secinyr                          ; g to Xg and sec to yrs
   if (region .eq. "SPT") then
-    gpp_glob              = dim_sum_n(gpp_Xg, (/1/))                        ; sums over single point
+    gpp_glob              = dim_sum_n(gpp_Xg, (/1/)) ;(/1/)) test                        ; sums over single point
   else
     gpp_glob              = dim_sum_n(gpp_Xg, (/1,2/))                      ; sums over all latitudes
   end if
@@ -425,7 +425,7 @@ begin
   if (isfilevar(data[0],"TWS")) then
 
   if (region .eq. "SPT") then
-    tws_glob           = (dim_sum_n(tws*landareaL/areasum,(/1/)))/1.e3    ; weighted tws (meters)
+    tws_glob           = (dim_sum_n(tws*landareaL/areasum,(/1/)))/1.e3 ;(/1/)))/1.e3 test    ; weighted tws (meters)
   else
     tws_glob           = (dim_sum_n(tws*landareaL/areasum,(/1,2/)))/1.e3    ; weighted global tws (meters)
   end if
@@ -474,7 +474,7 @@ begin
   if (isfilevar(data[0],"H2OSNO")) then
 
   if (region .eq. "SPT") then
-    h2osno_glob           = dim_sum_n(h2osno*landareaL/areasum,(/1/))      ; weighted h2osno (mm)
+    h2osno_glob           = dim_sum_n(h2osno*landareaL/areasum,(/1/)) ;(/1/)) test     ; weighted h2osno (mm)
   else
     h2osno_glob           = dim_sum_n(h2osno*landareaL/areasum,(/1,2/))    ; weighted global h2osno (mm)
   end if
@@ -523,11 +523,11 @@ begin
 ;===============================Plotting====================================;
   if (do_plot) then
 
-; wks_type = "png"
+ wks_type = "png"
 ; wks_type@wkWidth  = 2500
 ; wks_type@wkHeight = 2500
-; wks_type = "x11"
-  wks_type = "ps"
+;  wks_type = "x11"
+;  wks_type = "ps"
 ; wks_type = "pdf"
   wks                        = gsn_open_wks (wks_type, caseid+"_Spinup")
   gsn_define_colormap(wks, "ViBlGrWhYeOrRe")

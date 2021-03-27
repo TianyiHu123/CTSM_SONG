@@ -148,13 +148,12 @@ program mksurfdat
 
     character(len=32) :: subname = 'mksrfdat'  ! program name
     type(harvestDataType) :: harvdata
-
     namelist /clmexp/              &
-	 mksrf_fgrid,              &	
-	 mksrf_gridtype,           &	
+         mksrf_fgrid,              &
+         mksrf_gridtype,           &
          mksrf_fvegtyp,            &
          mksrf_fhrvtyp,            &
-	 mksrf_fsoitex,            &
+         mksrf_fsoitex,            &
          mksrf_forganic,           &
          mksrf_fsoicol,            &
          mksrf_fvocef,             &
@@ -306,7 +305,7 @@ program mksurfdat
     ! ======================================================================
 
     write(6,*) 'Attempting to initialize control settings .....'
-
+    print*, "TEST_MAKESURF_MAP1"
     mksrf_gridtype    = 'global'
     outnc_large_files = .false.
     outnc_double      = .true.
@@ -315,7 +314,7 @@ program mksurfdat
     all_urban         = .false.
     all_veg           = .false.
     no_inlandwet      = .true.
-
+    print*, "TEST_MAKESURF_MAP2"
     ! default value for bug work around
     urban_skip_abort_on_invalid_data_check = .false.
 
@@ -384,10 +383,13 @@ program mksurfdat
     !
     call mksoilInit( )
     call mkpftInit( zero_out_l=all_urban, all_veg_l=all_veg )
+    print*, "finish mkpftInit"
     allocate ( elevclass(nglcec+1) )
     call mkglcmecInit (elevclass)
-    call mkurbanInit (mksrf_furban)
-
+    print*,"finish mkglcmecInit"
+    print*,"mksrf_furban=",mksrf_furban
+    call mkurbanInit (mksrf_furban) !add test by Yang Song
+    print*,"finish mkurbanInit"
     if ( all_veg )then
        write(6,*) 'Output ALL data in file as 100% vegetated'
     end if
@@ -576,6 +578,7 @@ program mksurfdat
     else
        harvest_initval = spval
     end if
+    print*, "mkharvest_data=",mksrf_fhrvtyp
     call mkharvest_init( ns_o, harvest_initval, harvdata, mksrf_fhrvtyp )
     if ( .not. all_veg )then
 
@@ -597,11 +600,17 @@ program mksurfdat
          ndiag=ndiag, zero_out=all_urban.or.all_veg, glac_o=pctgla)
 
     ! Make glacier region ID [glacier_region] from [fglacierregion] dataset
-
+    !========revised by Yang Song for the machine that coult not mapping the
+    !following high resolution data======================
+    !mksrf_GlacierRegion_10x10min_nomask_c170616.nc
+    !==========================================================
+    if(all_veg)then
+    glacier_region=0
+    else
     call mkglacierregion (ldomain, mapfname=map_fglacierregion, &
          datfname=mksrf_fglacierregion, ndiag=ndiag, &
          glacier_region_o = glacier_region)
-
+    endif
     ! Make soil texture [pctsand, pctclay]  [fsoitex]
 
     call mksoiltex (ldomain, mapfname=map_fsoitex, datfname=mksrf_fsoitex, &
@@ -639,7 +648,7 @@ program mksurfdat
          ndiag=ndiag, agfirepkmon_o=agfirepkmon)
 
     ! Make urban fraction [pcturb] from [furban] dataset
-
+    print*, "mksrf_furban",map_furban,mksrf_furban
     call mkurban (ldomain, mapfname=map_furban, datfname=mksrf_furban, &
          ndiag=ndiag, zero_out=all_veg, urbn_o=pcturb, urbn_classes_o=urbn_classes, &
          region_o=urban_region)
@@ -656,6 +665,7 @@ program mksurfdat
        ! TODO(wjs, 2016-01-15) A better solution for this urban screening would probably
        ! be to modify the raw urban data; in that case, I believe we could remove
        ! furbtopo.
+      print*, "elevation",map_furbtopo,mksrf_furbtopo
        call mkelev (ldomain, mapfname=map_furbtopo, datfname=mksrf_furbtopo, &
          varname='TOPO_ICE', ndiag=ndiag, elev_o=elev)
 

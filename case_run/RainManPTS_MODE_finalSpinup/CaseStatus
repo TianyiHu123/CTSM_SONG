@@ -1,0 +1,234 @@
+2021-02-11 11:13:51: xmlchange success <command> ./xmlchange IOP_MODE=TRUE  </command>
+ ---------------------------------------------------
+2021-02-11 11:13:59: xmlchange success <command> ./xmlchange PTS_MODE=TRUE  </command>
+ ---------------------------------------------------
+2021-02-11 11:14:11: xmlchange success <command> ./xmlchange PTS_LAT=31.80  </command>
+ ---------------------------------------------------
+2021-02-11 11:14:18: xmlchange success <command> ./xmlchange PTS_LON=110.90  </command>
+ ---------------------------------------------------
+2021-02-11 11:14:24: xmlchange success <command> ./xmlchange PTS_LON=-110.90  </command>
+ ---------------------------------------------------
+2021-02-11 11:22:42: xmlchange success <command> ./xmlchange NTASKS=1  </command>
+ ---------------------------------------------------
+2021-02-11 11:23:12: case.build starting 
+ ---------------------------------------------------
+2021-02-11 11:23:12: case.build error 
+ERROR: ERROR: must invoke case.setup script before calling build script 
+ ---------------------------------------------------
+2021-02-11 11:23:37: case.setup starting 
+ ---------------------------------------------------
+2021-02-11 11:23:38: case.setup success 
+ ---------------------------------------------------
+2021-02-11 11:24:23: build.clean starting 
+ ---------------------------------------------------
+2021-02-11 11:24:23: build.clean success 
+ ---------------------------------------------------
+2021-02-11 11:24:28: case.build starting 
+ ---------------------------------------------------
+CESM version is ctsm5.1.dev020
+Processing externals description file : Externals.cfg
+Processing externals description file : Externals_CLM.cfg
+Processing externals description file : Externals_CISM.cfg
+Processing externals description file : .gitmodules
+Processing submodules description file : .gitmodules
+Processing externals description file : .gitmodules
+Processing submodules description file : .gitmodules
+Checking status of externals: clm, fates, ptclm, mosart, mizuroute, cime, rtm, cism, source_cism, cdeps, fox, cmeps, nems/lib/parallelio, nems/lib/genf90, doc-builder, 
+ M  ./cime
+        modified sandbox, on branch_tags/cime5.8.32_a02
+    ./cime/src/drivers/nuopc/
+        clean sandbox, on 76540383e4bd37142814812903fc2eed4a1b39e1
+    ./cime/src/drivers/nuopc/nems/lib/ParallelIO
+        clean sandbox, on pio2_4_4
+    ./cime/src/drivers/nuopc/nems/lib/genf90
+        clean sandbox, on genf90_140121
+    ./components/cdeps
+        clean sandbox, on 45b7a85823da1d187fe500d1be6e96bbcd1dff2e
+    ./components/cdeps/fox
+        clean sandbox, on 7b9488446b193192dd3f0378541e71099cb4e8a8
+    ./components/cism
+        clean sandbox, on cism2_1_69
+    ./components/cism/source_cism
+        clean sandbox, on f1a88d6bbe3bb5e2e8817f91aed6de87227f4bb7
+    ./components/mizuRoute
+        clean sandbox, on 34723c2e4df7caa16812770f8d53ebc83fa22360
+    ./components/mosart
+        clean sandbox, on mosart1_0_38
+    ./components/rtm
+        clean sandbox, on rtm1_0_73
+e-o ./doc/doc-builder
+        -, not checked out --> v1.0.5
+    ./src/fates
+        clean sandbox, on sci.1.30.0_api.8.0.0
+    ./tools/PTCLM
+        clean sandbox, on PTCLM2_20200121
+2021-02-11 11:26:16: case.build success 
+ ---------------------------------------------------
+2021-02-11 11:27:07: xmlchange success <command> ./xmlchange STOP_OPTION=nyears  </command>
+ ---------------------------------------------------
+2021-02-11 11:27:52: xmlchange success <command> ./xmlchange TPROF_TOTAL=5  </command>
+ ---------------------------------------------------
+2021-02-11 11:28:45: xmlchange success <command> ./xmlchange AVGHIST_OPTION=nyears  </command>
+ ---------------------------------------------------
+2021-02-11 11:28:54: xmlchange success <command> ./xmlchange AVGHIST_N=1  </command>
+ ---------------------------------------------------
+2021-02-11 11:29:31: xmlchange success <command> ./xmlchange JOB_WALLCLOCK_TIME=00:30:00  </command>
+ ---------------------------------------------------
+2021-02-11 11:36:13: case.submit starting 
+ ---------------------------------------------------
+2021-02-11 11:36:18: case.submit success case.run:3839007.head1.cm.cluster, case.st_archive:3839008.head1.cm.cluster
+ ---------------------------------------------------
+2021-02-11 11:36:32: case.run starting 
+ ---------------------------------------------------
+2021-02-11 11:36:36: model execution starting 
+ ---------------------------------------------------
+2021-02-11 11:36:52: model execution error 
+ERROR: Command: 'mpirun  -np 1 /groups/chopinsong/CTSM_projects/RainManPTS_MODE_finalSpinup/bld/cesm.exe   >> cesm.log.$LID 2>&1 ' failed with error '' from dir '/groups/chopinsong/CTSM_projects/RainManPTS_MODE_finalSpinup/run'
+ ---------------------------------------------------
+2021-02-11 11:36:52: case.run error 
+ERROR: RUN FAIL: Command 'mpirun  -np 1 /groups/chopinsong/CTSM_projects/RainManPTS_MODE_finalSpinup/bld/cesm.exe   >> cesm.log.$LID 2>&1 ' failed
+See log file for details: /groups/chopinsong/CTSM_projects/RainManPTS_MODE_finalSpinup/run/cesm.log.3839007.head1.cm.cluster.210211-113632
+ ---------------------------------------------------
+2021-02-11 11:38:53: xmlchange success <command> ./xmlchange DEBUG=TRUE  </command>
+ ---------------------------------------------------
+2021-02-11 11:39:03: build.clean starting 
+ ---------------------------------------------------
+2021-02-11 11:39:08: build.clean success 
+ ---------------------------------------------------
+2021-02-11 11:39:11: case.build starting 
+ ---------------------------------------------------
+CESM version is ctsm5.1.dev020
+Processing externals description file : Externals.cfg
+Processing externals description file : Externals_CLM.cfg
+Processing externals description file : Externals_CISM.cfg
+Processing externals description file : .gitmodules
+Processing submodules description file : .gitmodules
+Processing externals description file : .gitmodules
+Processing submodules description file : .gitmodules
+Checking status of externals: clm, fates, ptclm, mosart, mizuroute, cime, rtm, cism, source_cism, cdeps, fox, cmeps, nems/lib/parallelio, nems/lib/genf90, doc-builder, 
+ M  ./cime
+        modified sandbox, on branch_tags/cime5.8.32_a02
+    ./cime/src/drivers/nuopc/
+        clean sandbox, on 76540383e4bd37142814812903fc2eed4a1b39e1
+    ./cime/src/drivers/nuopc/nems/lib/ParallelIO
+        clean sandbox, on pio2_4_4
+    ./cime/src/drivers/nuopc/nems/lib/genf90
+        clean sandbox, on genf90_140121
+    ./components/cdeps
+        clean sandbox, on 45b7a85823da1d187fe500d1be6e96bbcd1dff2e
+    ./components/cdeps/fox
+        clean sandbox, on 7b9488446b193192dd3f0378541e71099cb4e8a8
+    ./components/cism
+        clean sandbox, on cism2_1_69
+    ./components/cism/source_cism
+        clean sandbox, on f1a88d6bbe3bb5e2e8817f91aed6de87227f4bb7
+    ./components/mizuRoute
+        clean sandbox, on 34723c2e4df7caa16812770f8d53ebc83fa22360
+    ./components/mosart
+        clean sandbox, on mosart1_0_38
+    ./components/rtm
+        clean sandbox, on rtm1_0_73
+e-o ./doc/doc-builder
+        -, not checked out --> v1.0.5
+    ./src/fates
+        clean sandbox, on sci.1.30.0_api.8.0.0
+    ./tools/PTCLM
+        clean sandbox, on PTCLM2_20200121
+2021-02-11 11:41:42: case.build success 
+ ---------------------------------------------------
+2021-02-11 11:43:41: case.submit starting 
+ ---------------------------------------------------
+2021-02-11 11:43:46: case.submit success case.run:3839014.head1.cm.cluster, case.st_archive:3839015.head1.cm.cluster
+ ---------------------------------------------------
+2021-02-11 11:44:12: case.run starting 
+ ---------------------------------------------------
+2021-02-11 11:44:16: model execution starting 
+ ---------------------------------------------------
+2021-02-11 11:44:29: model execution error 
+ERROR: Command: 'mpirun  -np 1 /groups/chopinsong/CTSM_projects/RainManPTS_MODE_finalSpinup/bld/cesm.exe   >> cesm.log.$LID 2>&1 ' failed with error '' from dir '/groups/chopinsong/CTSM_projects/RainManPTS_MODE_finalSpinup/run'
+ ---------------------------------------------------
+2021-02-11 11:44:29: case.run error 
+ERROR: RUN FAIL: Command 'mpirun  -np 1 /groups/chopinsong/CTSM_projects/RainManPTS_MODE_finalSpinup/bld/cesm.exe   >> cesm.log.$LID 2>&1 ' failed
+See log file for details: /groups/chopinsong/CTSM_projects/RainManPTS_MODE_finalSpinup/run/cesm.log.3839014.head1.cm.cluster.210211-114412
+ ---------------------------------------------------
+2021-02-13 19:37:13: case.submit starting 
+ ---------------------------------------------------
+2021-02-13 19:37:19: case.submit success case.run:3841144.head1.cm.cluster, case.st_archive:3841145.head1.cm.cluster
+ ---------------------------------------------------
+2021-02-13 19:37:24: case.run starting 
+ ---------------------------------------------------
+2021-02-13 19:37:28: model execution starting 
+ ---------------------------------------------------
+2021-02-13 19:37:33: model execution error 
+ERROR: Command: 'mpirun  -np 1 /groups/chopinsong/CTSM_projects/RainManPTS_MODE_finalSpinup/bld/cesm.exe   >> cesm.log.$LID 2>&1 ' failed with error '' from dir '/groups/chopinsong/CTSM_projects/RainManPTS_MODE_finalSpinup/run'
+ ---------------------------------------------------
+2021-02-13 19:37:33: case.run error 
+ERROR: RUN FAIL: Command 'mpirun  -np 1 /groups/chopinsong/CTSM_projects/RainManPTS_MODE_finalSpinup/bld/cesm.exe   >> cesm.log.$LID 2>&1 ' failed
+See log file for details: /groups/chopinsong/CTSM_projects/RainManPTS_MODE_finalSpinup/run/cesm.log.3841144.head1.cm.cluster.210213-193724
+ ---------------------------------------------------
+2021-02-13 19:39:35: xmlchange success <command> ./xmlchange RUN_TYPE=branch  </command>
+ ---------------------------------------------------
+2021-02-13 19:39:58: case.submit starting 
+ ---------------------------------------------------
+2021-02-13 19:40:03: case.submit success case.run:3841146.head1.cm.cluster, case.st_archive:3841147.head1.cm.cluster
+ ---------------------------------------------------
+2021-02-13 19:40:06: case.run starting 
+ ---------------------------------------------------
+2021-02-13 19:40:09: model execution starting 
+ ---------------------------------------------------
+2021-02-13 19:40:10: model execution error 
+ERROR: Command: 'mpirun  -np 1 /groups/chopinsong/CTSM_projects/RainManPTS_MODE_finalSpinup/bld/cesm.exe   >> cesm.log.$LID 2>&1 ' failed with error '' from dir '/groups/chopinsong/CTSM_projects/RainManPTS_MODE_finalSpinup/run'
+ ---------------------------------------------------
+2021-02-13 19:40:10: case.run error 
+ERROR: RUN FAIL: Command 'mpirun  -np 1 /groups/chopinsong/CTSM_projects/RainManPTS_MODE_finalSpinup/bld/cesm.exe   >> cesm.log.$LID 2>&1 ' failed
+See log file for details: /groups/chopinsong/CTSM_projects/RainManPTS_MODE_finalSpinup/run/cesm.log.3841146.head1.cm.cluster.210213-194006
+ ---------------------------------------------------
+2021-02-13 19:43:44: xmlchange success <command> ./xmlchange RUN_TYPE=branch  </command>
+ ---------------------------------------------------
+2021-02-13 19:44:05: case.submit starting 
+ ---------------------------------------------------
+2021-02-13 19:44:09: case.submit success case.run:3841149.head1.cm.cluster, case.st_archive:3841150.head1.cm.cluster
+ ---------------------------------------------------
+2021-02-13 19:44:15: case.run starting 
+ ---------------------------------------------------
+2021-02-13 19:44:19: model execution starting 
+ ---------------------------------------------------
+2021-02-13 19:44:20: model execution error 
+ERROR: Command: 'mpirun  -np 1 /groups/chopinsong/CTSM_projects/RainManPTS_MODE_finalSpinup/bld/cesm.exe   >> cesm.log.$LID 2>&1 ' failed with error '' from dir '/groups/chopinsong/CTSM_projects/RainManPTS_MODE_finalSpinup/run'
+ ---------------------------------------------------
+2021-02-13 19:44:20: case.run error 
+ERROR: RUN FAIL: Command 'mpirun  -np 1 /groups/chopinsong/CTSM_projects/RainManPTS_MODE_finalSpinup/bld/cesm.exe   >> cesm.log.$LID 2>&1 ' failed
+See log file for details: /groups/chopinsong/CTSM_projects/RainManPTS_MODE_finalSpinup/run/cesm.log.3841149.head1.cm.cluster.210213-194415
+ ---------------------------------------------------
+2021-02-13 20:01:25: case.submit starting 
+ ---------------------------------------------------
+2021-02-13 20:01:30: case.submit success case.run:3841161.head1.cm.cluster, case.st_archive:3841162.head1.cm.cluster
+ ---------------------------------------------------
+2021-02-13 20:01:37: case.run starting 
+ ---------------------------------------------------
+2021-02-13 20:01:41: model execution starting 
+ ---------------------------------------------------
+2021-02-13 20:01:42: model execution error 
+ERROR: Command: 'mpirun  -np 1 /groups/chopinsong/CTSM_projects/RainManPTS_MODE_finalSpinup/bld/cesm.exe   >> cesm.log.$LID 2>&1 ' failed with error '' from dir '/groups/chopinsong/CTSM_projects/RainManPTS_MODE_finalSpinup/run'
+ ---------------------------------------------------
+2021-02-13 20:01:42: case.run error 
+ERROR: RUN FAIL: Command 'mpirun  -np 1 /groups/chopinsong/CTSM_projects/RainManPTS_MODE_finalSpinup/bld/cesm.exe   >> cesm.log.$LID 2>&1 ' failed
+See log file for details: /groups/chopinsong/CTSM_projects/RainManPTS_MODE_finalSpinup/run/cesm.log.3841161.head1.cm.cluster.210213-200137
+ ---------------------------------------------------
+2021-02-13 20:20:26: xmlchange success <command> ./xmlchange GET_REFCASE=TRUE  </command>
+ ---------------------------------------------------
+2021-02-13 20:30:14: case.submit starting 
+ ---------------------------------------------------
+2021-02-13 20:30:20: case.submit success case.run:3841168.head1.cm.cluster, case.st_archive:3841169.head1.cm.cluster
+ ---------------------------------------------------
+2021-02-13 20:30:26: case.run starting 
+ ---------------------------------------------------
+2021-02-13 20:30:29: model execution starting 
+ ---------------------------------------------------
+2021-02-13 20:30:41: model execution error 
+ERROR: Command: 'mpirun  -np 1 /groups/chopinsong/CTSM_projects/RainManPTS_MODE_finalSpinup/bld/cesm.exe   >> cesm.log.$LID 2>&1 ' failed with error '' from dir '/groups/chopinsong/CTSM_projects/RainManPTS_MODE_finalSpinup/run'
+ ---------------------------------------------------
+2021-02-13 20:30:41: case.run error 
+ERROR: RUN FAIL: Command 'mpirun  -np 1 /groups/chopinsong/CTSM_projects/RainManPTS_MODE_finalSpinup/bld/cesm.exe   >> cesm.log.$LID 2>&1 ' failed
+See log file for details: /groups/chopinsong/CTSM_projects/RainManPTS_MODE_finalSpinup/run/cesm.log.3841168.head1.cm.cluster.210213-203026
+ ---------------------------------------------------

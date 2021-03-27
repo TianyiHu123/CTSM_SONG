@@ -80,13 +80,19 @@ subroutine mkurbanInit(datfname)
 !-----------------------------------------------------------------------
 
    ! Set numurbl
+   print *, "datafname=", datfname
    call check_ret(nf_open(datfname, 0, ncid), subname)
+   print *, "check 1 done"
    call check_ret(nf_inq_dimid (ncid, 'density_class', dimid), subname)
+   print *, "check 2 done"
    call check_ret(nf_inq_dimlen (ncid, dimid, numurbl), subname)
+   print *, "check 3 done"
    call check_ret(nf_inq_dimid (ncid, 'nlevurb', dimid), subname)
+   print *, "check 4 done"
    call check_ret(nf_inq_dimlen (ncid, dimid, nlevurb), subname)
+   print *, "check 5 done"
    call check_ret(nf_close(ncid), subname)
-
+   print *, "check 6 done"
 end subroutine mkurbanInit
 !-----------------------------------------------------------------------
 

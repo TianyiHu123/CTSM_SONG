@@ -1,0 +1,75 @@
+2021-03-21 14:39:32: case.setup starting 
+ ---------------------------------------------------
+2021-03-21 14:39:33: case.setup success 
+ ---------------------------------------------------
+2021-03-21 15:21:29: xmlchange success <command> ./xmlchange JOB_WALLCLOCK_TIME=01:00:00  </command>
+ ---------------------------------------------------
+2021-03-21 15:21:29: xmlchange success <command> ./xmlchange MPILIB=openmpi  </command>
+ ---------------------------------------------------
+2021-03-21 15:21:30: xmlchange success <command> ./xmlchange DIN_LOC_ROOT_CLMFORC=/xdisk/chopinsong/chopinsong/CTSM_inputdata/lnd/clm2/mydatafiles  </command>
+ ---------------------------------------------------
+2021-03-21 15:21:30: xmlchange success <command> ./xmlchange CLM_BLDNML_OPTS=-bgc bgc -mask navy -no-crop  </command>
+ ---------------------------------------------------
+2021-03-21 15:21:30: xmlchange success <command> ./xmlchange CLM_NML_USE_CASE=1850_control  </command>
+ ---------------------------------------------------
+2021-03-21 15:21:31: xmlchange success <command> ./xmlchange RUN_TYPE=startup  </command>
+ ---------------------------------------------------
+2021-03-21 16:09:54: xmlchange success <command> ./xmlchange STOP_N=8  </command>
+ ---------------------------------------------------
+2021-03-21 16:11:19: build.clean starting 
+ ---------------------------------------------------
+2021-03-21 16:11:20: build.clean success 
+ ---------------------------------------------------
+2021-03-21 16:11:25: case.build starting 
+ ---------------------------------------------------
+CESM version is ctsm5.1.dev020
+Processing externals description file : Externals.cfg
+Processing externals description file : Externals_CLM.cfg
+Processing externals description file : Externals_CISM.cfg
+Processing externals description file : .gitmodules
+Processing submodules description file : .gitmodules
+Processing externals description file : .gitmodules
+Processing submodules description file : .gitmodules
+Checking status of externals: clm, fates, ptclm, mosart, mizuroute, cime, rtm, cism, source_cism, cdeps, fox, cmeps, nems/lib/parallelio, nems/lib/genf90, doc-builder, 
+ M  ./cime
+        modified sandbox, on branch_tags/cime5.8.32_a02
+    ./cime/src/drivers/nuopc/
+        clean sandbox, on 76540383e4bd37142814812903fc2eed4a1b39e1
+    ./cime/src/drivers/nuopc/nems/lib/ParallelIO
+        clean sandbox, on pio2_4_4
+    ./cime/src/drivers/nuopc/nems/lib/genf90
+        clean sandbox, on genf90_140121
+    ./components/cdeps
+        clean sandbox, on 45b7a85823da1d187fe500d1be6e96bbcd1dff2e
+    ./components/cdeps/fox
+        clean sandbox, on 7b9488446b193192dd3f0378541e71099cb4e8a8
+    ./components/cism
+        clean sandbox, on cism2_1_69
+    ./components/cism/source_cism
+        clean sandbox, on f1a88d6bbe3bb5e2e8817f91aed6de87227f4bb7
+    ./components/mizuRoute
+        clean sandbox, on 34723c2e4df7caa16812770f8d53ebc83fa22360
+    ./components/mosart
+        clean sandbox, on mosart1_0_38
+    ./components/rtm
+        clean sandbox, on rtm1_0_73
+e-o ./doc/doc-builder
+        -, not checked out --> v1.0.5
+    ./src/fates
+        clean sandbox, on sci.1.30.0_api.8.0.0
+ M  ./tools/PTCLM
+        modified sandbox, on PTCLM2_20200121
+2021-03-21 16:13:02: case.build success 
+ ---------------------------------------------------
+2021-03-21 16:17:05: case.submit starting 
+ ---------------------------------------------------
+2021-03-21 16:17:12: case.submit success case.run:3881979.head1.cm.cluster
+ ---------------------------------------------------
+2021-03-21 16:17:15: case.run starting 
+ ---------------------------------------------------
+2021-03-21 16:17:19: model execution starting 
+ ---------------------------------------------------
+2021-03-21 16:22:47: model execution success 
+ ---------------------------------------------------
+2021-03-21 16:22:47: case.run success 
+ ---------------------------------------------------

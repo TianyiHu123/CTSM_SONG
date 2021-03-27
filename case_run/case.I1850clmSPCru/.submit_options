@@ -1,0 +1,3 @@
+[SubmitOptions]
+batch_args = -l select=21:ncpus=28:mem=168gb
+

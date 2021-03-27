@@ -1,0 +1,13 @@
+&modelio
+  diri = "/groups/chopinsong/CESM2.2_projects/case.I1850clm50bgc/bld/iac"
+  diro = "/groups/chopinsong/CESM2.2_projects/case.I1850clm50bgc/run"
+  logfile = "iac.log.210125-233016"
+/
+&pio_inparm
+  pio_netcdf_format = "64bit_offset"
+  pio_numiotasks = -99
+  pio_rearranger = 1
+  pio_root = 1
+  pio_stride = 28
+  pio_typename = "pnetcdf"
+/

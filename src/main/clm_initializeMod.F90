@@ -552,7 +552,9 @@ contains
     is_cold_start = .false.
     is_interpolated_start = .false.
     reset_dynbal_baselines_lake_columns = .false.
-
+    write(iulog,*)'finidat',trim(finidat)
+    write(iulog,*)'finidat_interp_source',trim(finidat_interp_source)
+    write(iulog,*)'nsrStartup',nsrStartup
     if (nsrest == nsrStartup) then
 
        if (finidat == ' ') then
