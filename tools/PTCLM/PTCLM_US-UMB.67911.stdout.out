@@ -1,0 +1,50 @@
+/opt/ohpc/pub/apps/ncl_ncarg/6.6.2/bin/ncl
+rm: cannot remove ‘PET*.Log’: No such file or directory
+---------------- PTCLMmkdata version PTCLM2_20200118-----------------------------
+
+   /var/spool/slurm/d/job5157815/slurm_script --ctsm_root /home/u22/chopinsong/CTSM_SONG -s US-UMB -d /xdisk/chopinsong/chopinsong/CTSM_inputdata --map_gdate 221028 --no-crop --pftgrid --soilgrid --mydatadir=/groups/chopinsong/CTSM_projects/PTCLM 
+
+   OPTIONS:
+
+Site name:						US-UMB
+
+Root CTSM directory:					/home/u22/chopinsong/CTSM_SONG
+Root CIME directory:					/home/u22/chopinsong/CTSM_SONG/cime
+** Surface data file will be built using site-level data when available unless otherwise specified ** 
+
+	Extract PFT data from gridded files:		True
+	Extract soil data from gridded files:		True
+
+Open Site data file: /home/u22/chopinsong/CTSM_SONG/tools/PTCLM/PTCLM_sitedata/PTCLMDATA_sitedata.txt
+
+CESM input data directory:				/xdisk/chopinsong/chopinsong/CTSM_inputdata
+----------------------------------------------------------------
+
+Write /groups/chopinsong/CTSM_projects/PTCLM/1x1pt_US-UMB/README.PTCLM with command line
+Run command: /bin/chmod +x /groups/chopinsong/CTSM_projects/PTCLM/1x1pt_US-UMB/shell_commands
+Making input files for the point (this may take a while if creating transient datasets)
+Creating map file for a point with no ocean
+lat=45.5598
+Run command: /home/u22/chopinsong/CTSM_SONG/tools/mkmapdata/mknoocnmap.pl -p 45.5598,275.2862 -name 1x1pt_US-UMB > /groups/chopinsong/CTSM_projects/PTCLM/1x1pt_US-UMB/mknoocnmap.log
+mapfile = /groups/chopinsong/CTSM_projects/PTCLM/1x1pt_US-UMB/map_1x1pt_US-UMB_noocean_to_1x1pt_US-UMB_nomask_aave_da_221028.nc
+scripgridfile = /groups/chopinsong/CTSM_projects/PTCLM/1x1pt_US-UMB/SCRIPgrid_1x1pt_US-UMB_nomask_c221028.nc
+Creating data domain
+Run command: /home/u22/chopinsong/CTSM_SONG/cime/tools/mapping/gen_domain_files/gen_domain -m /groups/chopinsong/CTSM_projects/PTCLM/1x1pt_US-UMB/map_1x1pt_US-UMB_noocean_to_1x1pt_US-UMB_nomask_aave_da_221028.nc -o navy -l 1x1pt_US-UMB -c 'Running gen_domain from PTCLMmkdata' > /groups/chopinsong/CTSM_projects/PTCLM/1x1pt_US-UMB/gen_domain.log
+domainfile = domain.lnd.1x1pt_US-UMB_navy.221028.nc
+
+
+Re-create surface dataset:	
+
+
+Re-create mapping files for surface dataset:
+('cmd', '/home/u22/chopinsong/CTSM_SONG/tools/mkmapdata/mkmapdata.sh --gridfile /groups/chopinsong/CTSM_projects/PTCLM/1x1pt_US-UMB/SCRIPgrid_1x1pt_US-UMB_nomask_c221028.nc --res 1x1pt_US-UMB --gridtype regional -v > /groups/chopinsong/CTSM_projects/PTCLM/1x1pt_US-UMB/mkmapdata.log')
+Run command: /home/u22/chopinsong/CTSM_SONG/tools/mkmapdata/mkmapdata.sh --gridfile /groups/chopinsong/CTSM_projects/PTCLM/1x1pt_US-UMB/SCRIPgrid_1x1pt_US-UMB_nomask_c221028.nc --res 1x1pt_US-UMB --gridtype regional -v > /groups/chopinsong/CTSM_projects/PTCLM/1x1pt_US-UMB/mkmapdata.log
+Run command: /home/u22/chopinsong/CTSM_SONG/tools/mksurfdata_map/mksurfdata.pl -res usrspec -usr_gname 1x1pt_US-UMB -usr_gdate 221028 -usr_mapdir /groups/chopinsong/CTSM_projects/PTCLM/1x1pt_US-UMB -dinlc /xdisk/chopinsong/chopinsong/CTSM_inputdata -y 2000  > /groups/chopinsong/CTSM_projects/PTCLM/1x1pt_US-UMB/mksurfdata_map.log
+surface file = /groups/chopinsong/CTSM_projects/PTCLM/1x1pt_US-UMB/surfdata_1x1pt_US-UMB_hist_78pfts_CMIP6_simyr2000_c221028.nc
+surface log file = /groups/chopinsong/CTSM_projects/PTCLM/1x1pt_US-UMB/surfdata_1x1pt_US-UMB_hist_78pfts_CMIP6_simyr2000_c221028.log
+datm_dir path=/groups/chopinsong/CTSM_projects/PTCLM/1x1pt_US-UMB/CLM1PT_data
+
+write climate forcing data and namelist
+Data created successfully in /groups/chopinsong/CTSM_projects/PTCLM/1x1pt_US-UMB
+
+Detailed performance metrics for this job will be available at https://metrics.hpc.arizona.edu/#job_viewer?action=show&realm=SUPREMM&resource_id=73&local_job_id=5157815 by 8am on 2022/10/29.
