@@ -1,7 +1,7 @@
 &modelio
   diri = "/groups/chopinsong/CTSM_projects/1x1pt_US-UMB/bld/rof"
   diro = "/groups/chopinsong/CTSM_projects/1x1pt_US-UMB/run"
-  logfile = "rof.log.3881295.head1.cm.cluster.210320-175441"
+  logfile = "rof.log.210408-133822"
 /
 &pio_inparm
   pio_netcdf_format = "64bit_offset"

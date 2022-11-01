@@ -179,7 +179,7 @@
       <valid_values>TRUE,FALSE</valid_values>
       <desc>TRUE implies using the ESMF library specified by ESMF_LIBDIR or ESMFMKFILE</desc>
     </entry>
-    <entry id="DEBUG" value="FALSE">
+    <entry id="DEBUG" value="TRUE">
       <type>logical</type>
       <valid_values>TRUE,FALSE</valid_values>
       <desc>TRUE implies turning on run and compile time debugging

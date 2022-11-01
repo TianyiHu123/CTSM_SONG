@@ -598,8 +598,8 @@ EOF
    system( "\rm -f $cfile" );
    system( "touch $cfile" );
    print $cfh <<"EOF";
-#! /bin/bash
-export CSMDATA = $CSMDATA
+##! /bin/bash
+#export CSMDATA = $CSMDATA
 EOF
 #========changed from tsh to bash by Yang Song for UA-ocelote========
 ##! /bin/csh -f
@@ -673,18 +673,24 @@ EOF
          $filnm{$typ} = $filnm;
          $hgrd{$typ}  = $hgrid;
          $lmsk{$typ}  = $lmask;
+         print "filnm_test:$filnm \n";
 	 if ( $opts{'hgrid'} eq "usrspec" ) {
 	     $map{$typ} = $opts{'usr_mapdir'}."/map_${hgrid}_${lmask}_to_${res}_nomask_aave_da_c${mapdate}\.nc";
+             print "map_typ:$map{$typ} \n";
 	 } else {
 	     $map{$typ} = `$scrdir/../../bld/queryDefaultNamelist.pl $queryfilopts -namelist clmexp -options frm_hgrid=$hgrid,frm_lmask=$lmask,to_hgrid=$res,to_lmask=nomask -var map`;
-	 }	     
+	 }	    
          $map{$typ} = trim($map{$typ});
+         print "map_typ2:$map{$typ} \n"; 
          if ( $map{$typ} !~ /[^ ]+/ ) {
+            print "could not find a mapping file loop /n";
             die "ERROR: could NOT find a mapping file for this resolution: $res and type: $typ at $hgrid and $lmask.\n";
          }
          if ( ! defined($opts{'allownofile'}) && ! -f $map{$typ} ) {
+            print "could not find grid resolution map /n";
             die "ERROR: mapping file for this resolution does NOT exist ($map{$typ}).\n";
          }
+         print "finish loop= $typ \n";
       }
       #
       # Grid file from the pft map file or grid if not found
@@ -850,7 +856,9 @@ EOF
             print "cwd:$cwd\n";
             print "$exedir/mksurfdata_map < $cwd/$namelist_fname\n";
             if ( ! $opts{'debug'} ) {
-               system( "$exedir/mksurfdata_map < $cwd/$namelist_fname" );
+               #Tianyi's revision
+               #system( "$exedir/mksurfdata_map < $cwd/$namelist_fname" );
+               system( "$exedir/mksurfdata_map < $namelist_fname" );
                if ( $? ) { die "ERROR in mksurfdata_map: $?\n"; }
             }
 	    print "\n===========================================\n\n";

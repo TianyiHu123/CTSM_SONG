@@ -2110,6 +2110,21 @@ Flag to reseed any dead plants on startup from reading the initial conditions fi
 Harvest the XSMR pool at crop harvest time to the atmosphere slowly at an exponential rate
 </entry>
 
+<!--add by Yang Song for transplant-->
+<entry id="transplant" type="logical" category="clm_physics"
+       group="cn_general" valid_values="" >
+Flag to transplant plant to the grid, reading this data from the initial conditions file
+</entry>
+<entry id="transplant_num" type="integer" category="clm_physics"
+       group="cn_general" valid_values="" >
+pft number that will be transplant to the grid, reading this data from the initial conditions file
+</entry>
+<entry id="transplant_frac" type="real" category="clm_physics"
+       group="cn_general" valid_values="" >
+Fraction of transplanted plant realted to the reference plant GPP from the initial conditions file
+</entry>
+
+
 <!-- C isotope flags    -->
 <entry id="use_c13" type="logical" category="clm_isotope"
        group="clm_inparm" valid_values="" >

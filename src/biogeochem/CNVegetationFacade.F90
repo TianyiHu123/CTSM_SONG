@@ -307,7 +307,7 @@ contains
     !-----------------------------------------------------------------------
     logical :: reseed_dead_plants
     logical :: dribble_crophrv_xsmrpool_2atm
-    namelist /cn_general/ reseed_dead_plants, dribble_crophrv_xsmrpool_2atm
+    namelist /cn_general/ reseed_dead_plants,dribble_crophrv_xsmrpool_2atm
 
     reseed_dead_plants    = this%reseed_dead_plants
     dribble_crophrv_xsmrpool_2atm = this%dribble_crophrv_xsmrpool_2atm

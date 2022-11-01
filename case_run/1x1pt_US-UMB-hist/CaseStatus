@@ -73,3 +73,296 @@ e-o ./doc/doc-builder
  ---------------------------------------------------
 2021-03-21 16:22:47: case.run success 
  ---------------------------------------------------
+2021-04-08 13:42:00: xmlchange success <command> ./xmlchange CCSM_BGC=CO2A  </command>
+ ---------------------------------------------------
+2021-04-08 13:42:45: xmlchange success <command> ./xmlchange CLM_CO2_TYPE=diagnostic  </command>
+ ---------------------------------------------------
+2021-04-08 13:46:10: case.submit starting 
+ ---------------------------------------------------
+2021-04-08 13:46:10: case.submit error 
+ERROR: Unexpected end of file encountered in namelist.
+ ---------------------------------------------------
+2021-04-08 13:48:03: build.clean starting 
+ ---------------------------------------------------
+2021-04-08 13:48:07: build.clean success 
+ ---------------------------------------------------
+2021-04-08 13:48:10: case.build starting 
+ ---------------------------------------------------
+2021-04-08 13:48:11: case.build error 
+ERROR: Unexpected end of file encountered in namelist.
+ ---------------------------------------------------
+2021-04-08 13:53:38: case.build starting 
+ ---------------------------------------------------
+2021-04-08 13:53:39: case.build error 
+ERROR: Unexpected end of file encountered in namelist.
+ ---------------------------------------------------
+2021-04-08 13:54:11: case.setup starting 
+ ---------------------------------------------------
+2021-04-08 13:54:12: case.setup success 
+ ---------------------------------------------------
+2021-04-08 13:54:34: build.clean starting 
+ ---------------------------------------------------
+2021-04-08 13:54:34: build.clean success 
+ ---------------------------------------------------
+2021-04-08 13:54:38: case.build starting 
+ ---------------------------------------------------
+2021-04-08 13:54:38: case.build error 
+ERROR: Unexpected end of file encountered in namelist.
+ ---------------------------------------------------
+2021-04-08 13:55:41: case.build starting 
+ ---------------------------------------------------
+2021-04-08 13:55:42: case.build error 
+ERROR: Variable 'fileread' from file 'user_nl_datm' is not in the namelist definition.
+ ---------------------------------------------------
+2021-04-08 13:56:05: case.build starting 
+ ---------------------------------------------------
+2021-04-08 13:56:06: case.build error 
+ERROR: Variable 'mapmask' from file 'user_nl_datm' has invalid value ['"NOT_SET"', '"NOT_SET"', '"NOT_SET"', '"NOT_SET"'].
+ ---------------------------------------------------
+2021-04-08 13:58:21: case.build starting 
+ ---------------------------------------------------
+2021-04-08 13:59:35: case.build error 
+ERROR: BUILD FAIL: clm.buildlib failed, cat /groups/chopinsong/CTSM_projects/1x1pt_US-UMB-hist/bld/lnd.bldlog.210408-135821
+ ---------------------------------------------------
+2021-04-11 12:42:46: case.setup starting 
+ ---------------------------------------------------
+2021-04-11 12:42:47: case.setup success 
+ ---------------------------------------------------
+2021-04-11 12:43:46: build.clean starting 
+ ---------------------------------------------------
+2021-04-11 12:43:50: build.clean success 
+ ---------------------------------------------------
+2021-04-11 12:44:01: case.build starting 
+ ---------------------------------------------------
+2021-04-11 12:45:11: case.build error 
+ERROR: BUILD FAIL: clm.buildlib failed, cat /groups/chopinsong/CTSM_projects/1x1pt_US-UMB-hist/bld/lnd.bldlog.210411-124401
+ ---------------------------------------------------
+2021-04-11 12:59:20: build.clean starting 
+ ---------------------------------------------------
+2021-04-11 12:59:24: build.clean success 
+ ---------------------------------------------------
+2021-04-11 12:59:28: case.build starting 
+ ---------------------------------------------------
+CESM version is ctsm5.1.dev020
+Processing externals description file : Externals.cfg
+Processing externals description file : Externals_CLM.cfg
+Processing externals description file : Externals_CISM.cfg
+Processing externals description file : .gitmodules
+Processing submodules description file : .gitmodules
+Processing externals description file : .gitmodules
+Processing submodules description file : .gitmodules
+Checking status of externals: clm, fates, ptclm, mosart, mizuroute, cime, rtm, cism, source_cism, cdeps, fox, cmeps, nems/lib/parallelio, nems/lib/genf90, doc-builder, 
+ M  ./cime
+        modified sandbox, on branch_tags/cime5.8.32_a02
+    ./cime/src/drivers/nuopc/
+        clean sandbox, on 76540383e4bd37142814812903fc2eed4a1b39e1
+    ./cime/src/drivers/nuopc/nems/lib/ParallelIO
+        clean sandbox, on pio2_4_4
+    ./cime/src/drivers/nuopc/nems/lib/genf90
+        clean sandbox, on genf90_140121
+    ./components/cdeps
+        clean sandbox, on 45b7a85823da1d187fe500d1be6e96bbcd1dff2e
+    ./components/cdeps/fox
+        clean sandbox, on 7b9488446b193192dd3f0378541e71099cb4e8a8
+    ./components/cism
+        clean sandbox, on cism2_1_69
+    ./components/cism/source_cism
+        clean sandbox, on f1a88d6bbe3bb5e2e8817f91aed6de87227f4bb7
+    ./components/mizuRoute
+        clean sandbox, on 34723c2e4df7caa16812770f8d53ebc83fa22360
+    ./components/mosart
+        clean sandbox, on mosart1_0_38
+    ./components/rtm
+        clean sandbox, on rtm1_0_73
+e-o ./doc/doc-builder
+        -, not checked out --> v1.0.5
+    ./src/fates
+        clean sandbox, on sci.1.30.0_api.8.0.0
+ M  ./tools/PTCLM
+        modified sandbox, on PTCLM2_20200121
+2021-04-11 13:01:01: case.build success 
+ ---------------------------------------------------
+2021-04-11 13:07:39: xmlchange success <command> ./xmlchange JOB_WALLCLOCK_TIME=01:00:00  </command>
+ ---------------------------------------------------
+2021-04-11 13:51:31: xmlchange success <command> ./xmlchange RUN_TYPE=branch  </command>
+ ---------------------------------------------------
+2021-04-11 15:12:39: xmlchange success <command> ./xmlchange RUN_REFDATE=1998-12-31  </command>
+ ---------------------------------------------------
+2021-04-11 15:23:29: case.submit starting 
+ ---------------------------------------------------
+2021-04-11 15:23:33: case.submit success case.run:3905250.head1.cm.cluster
+ ---------------------------------------------------
+2021-04-11 15:23:37: case.run starting 
+ ---------------------------------------------------
+2021-04-11 15:23:40: model execution starting 
+ ---------------------------------------------------
+2021-04-11 15:23:41: model execution error 
+ERROR: Command: 'mpirun  -np 1 /groups/chopinsong/CTSM_projects/1x1pt_US-UMB-hist/bld/cesm.exe   >> cesm.log.$LID 2>&1 ' failed with error '' from dir '/groups/chopinsong/CTSM_projects/1x1pt_US-UMB-hist/run'
+ ---------------------------------------------------
+2021-04-11 15:23:41: case.run error 
+ERROR: RUN FAIL: Command 'mpirun  -np 1 /groups/chopinsong/CTSM_projects/1x1pt_US-UMB-hist/bld/cesm.exe   >> cesm.log.$LID 2>&1 ' failed
+See log file for details: /groups/chopinsong/CTSM_projects/1x1pt_US-UMB-hist/run/cesm.log.3905250.head1.cm.cluster.210411-152337
+ ---------------------------------------------------
+2021-04-11 15:25:55: xmlchange success <command> ./xmlchange DEBUG=TRUE  </command>
+ ---------------------------------------------------
+2021-04-11 15:26:05: build.clean starting 
+ ---------------------------------------------------
+2021-04-11 15:26:09: build.clean success 
+ ---------------------------------------------------
+2021-04-11 15:26:13: case.build starting 
+ ---------------------------------------------------
+CESM version is ctsm5.1.dev020
+Processing externals description file : Externals.cfg
+Processing externals description file : Externals_CLM.cfg
+Processing externals description file : Externals_CISM.cfg
+Processing externals description file : .gitmodules
+Processing submodules description file : .gitmodules
+Processing externals description file : .gitmodules
+Processing submodules description file : .gitmodules
+Checking status of externals: clm, fates, ptclm, mosart, mizuroute, cime, rtm, cism, source_cism, cdeps, fox, cmeps, nems/lib/parallelio, nems/lib/genf90, doc-builder, 
+ M  ./cime
+        modified sandbox, on branch_tags/cime5.8.32_a02
+    ./cime/src/drivers/nuopc/
+        clean sandbox, on 76540383e4bd37142814812903fc2eed4a1b39e1
+    ./cime/src/drivers/nuopc/nems/lib/ParallelIO
+        clean sandbox, on pio2_4_4
+    ./cime/src/drivers/nuopc/nems/lib/genf90
+        clean sandbox, on genf90_140121
+    ./components/cdeps
+        clean sandbox, on 45b7a85823da1d187fe500d1be6e96bbcd1dff2e
+    ./components/cdeps/fox
+        clean sandbox, on 7b9488446b193192dd3f0378541e71099cb4e8a8
+    ./components/cism
+        clean sandbox, on cism2_1_69
+    ./components/cism/source_cism
+        clean sandbox, on f1a88d6bbe3bb5e2e8817f91aed6de87227f4bb7
+    ./components/mizuRoute
+        clean sandbox, on 34723c2e4df7caa16812770f8d53ebc83fa22360
+    ./components/mosart
+        clean sandbox, on mosart1_0_38
+    ./components/rtm
+        clean sandbox, on rtm1_0_73
+e-o ./doc/doc-builder
+        -, not checked out --> v1.0.5
+    ./src/fates
+        clean sandbox, on sci.1.30.0_api.8.0.0
+ M  ./tools/PTCLM
+        modified sandbox, on PTCLM2_20200121
+2021-04-11 15:28:37: case.build success 
+ ---------------------------------------------------
+2021-04-11 15:31:24: case.submit starting 
+ ---------------------------------------------------
+2021-04-11 15:31:27: case.submit success case.run:3905259.head1.cm.cluster
+ ---------------------------------------------------
+2021-04-11 15:31:30: case.run starting 
+ ---------------------------------------------------
+2021-04-11 15:31:34: model execution starting 
+ ---------------------------------------------------
+2021-04-11 15:31:35: model execution error 
+ERROR: Command: 'mpirun  -np 1 /groups/chopinsong/CTSM_projects/1x1pt_US-UMB-hist/bld/cesm.exe   >> cesm.log.$LID 2>&1 ' failed with error '' from dir '/groups/chopinsong/CTSM_projects/1x1pt_US-UMB-hist/run'
+ ---------------------------------------------------
+2021-04-11 15:31:35: case.run error 
+ERROR: RUN FAIL: Command 'mpirun  -np 1 /groups/chopinsong/CTSM_projects/1x1pt_US-UMB-hist/bld/cesm.exe   >> cesm.log.$LID 2>&1 ' failed
+See log file for details: /groups/chopinsong/CTSM_projects/1x1pt_US-UMB-hist/run/cesm.log.3905259.head1.cm.cluster.210411-153130
+ ---------------------------------------------------
+2021-04-12 12:04:46: case.submit starting 
+ ---------------------------------------------------
+2021-04-12 12:04:50: case.submit success case.run:3905909.head1.cm.cluster
+ ---------------------------------------------------
+2021-04-12 12:04:54: case.run starting 
+ ---------------------------------------------------
+2021-04-12 12:04:57: model execution starting 
+ ---------------------------------------------------
+2021-04-12 12:04:59: model execution error 
+ERROR: Command: 'mpirun  -np 1 /groups/chopinsong/CTSM_projects/1x1pt_US-UMB-hist/bld/cesm.exe   >> cesm.log.$LID 2>&1 ' failed with error '' from dir '/groups/chopinsong/CTSM_projects/1x1pt_US-UMB-hist/run'
+ ---------------------------------------------------
+2021-04-12 12:04:59: case.run error 
+ERROR: RUN FAIL: Command 'mpirun  -np 1 /groups/chopinsong/CTSM_projects/1x1pt_US-UMB-hist/bld/cesm.exe   >> cesm.log.$LID 2>&1 ' failed
+See log file for details: /groups/chopinsong/CTSM_projects/1x1pt_US-UMB-hist/run/cesm.log.3905909.head1.cm.cluster.210412-120454
+ ---------------------------------------------------
+2021-04-12 12:09:45: case.submit starting 
+ ---------------------------------------------------
+2021-04-12 12:09:49: case.submit success case.run:3905915.head1.cm.cluster
+ ---------------------------------------------------
+2021-04-12 12:09:53: case.run starting 
+ ---------------------------------------------------
+2021-04-12 12:09:56: model execution starting 
+ ---------------------------------------------------
+2021-04-12 12:09:58: model execution error 
+ERROR: Command: 'mpirun  -np 1 /groups/chopinsong/CTSM_projects/1x1pt_US-UMB-hist/bld/cesm.exe   >> cesm.log.$LID 2>&1 ' failed with error '' from dir '/groups/chopinsong/CTSM_projects/1x1pt_US-UMB-hist/run'
+ ---------------------------------------------------
+2021-04-12 12:09:58: case.run error 
+ERROR: RUN FAIL: Command 'mpirun  -np 1 /groups/chopinsong/CTSM_projects/1x1pt_US-UMB-hist/bld/cesm.exe   >> cesm.log.$LID 2>&1 ' failed
+See log file for details: /groups/chopinsong/CTSM_projects/1x1pt_US-UMB-hist/run/cesm.log.3905915.head1.cm.cluster.210412-120953
+ ---------------------------------------------------
+2021-04-12 12:18:21: case.submit starting 
+ ---------------------------------------------------
+2021-04-12 12:18:25: case.submit success case.run:3905918.head1.cm.cluster
+ ---------------------------------------------------
+2021-04-12 12:18:27: case.run starting 
+ ---------------------------------------------------
+2021-04-12 12:18:29: model execution starting 
+ ---------------------------------------------------
+2021-04-12 12:18:30: model execution error 
+ERROR: Command: 'mpirun  -np 1 /groups/chopinsong/CTSM_projects/1x1pt_US-UMB-hist/bld/cesm.exe   >> cesm.log.$LID 2>&1 ' failed with error '' from dir '/groups/chopinsong/CTSM_projects/1x1pt_US-UMB-hist/run'
+ ---------------------------------------------------
+2021-04-12 12:18:30: case.run error 
+ERROR: RUN FAIL: Command 'mpirun  -np 1 /groups/chopinsong/CTSM_projects/1x1pt_US-UMB-hist/bld/cesm.exe   >> cesm.log.$LID 2>&1 ' failed
+See log file for details: /groups/chopinsong/CTSM_projects/1x1pt_US-UMB-hist/run/cesm.log.3905918.head1.cm.cluster.210412-121827
+ ---------------------------------------------------
+2021-04-12 12:22:40: case.submit starting 
+ ---------------------------------------------------
+2021-04-12 12:22:44: case.submit success case.run:3905921.head1.cm.cluster
+ ---------------------------------------------------
+2021-04-12 12:22:46: case.run starting 
+ ---------------------------------------------------
+2021-04-12 12:22:49: model execution starting 
+ ---------------------------------------------------
+2021-04-12 12:22:51: model execution error 
+ERROR: Command: 'mpirun  -np 1 /groups/chopinsong/CTSM_projects/1x1pt_US-UMB-hist/bld/cesm.exe   >> cesm.log.$LID 2>&1 ' failed with error '' from dir '/groups/chopinsong/CTSM_projects/1x1pt_US-UMB-hist/run'
+ ---------------------------------------------------
+2021-04-12 12:22:51: case.run error 
+ERROR: RUN FAIL: Command 'mpirun  -np 1 /groups/chopinsong/CTSM_projects/1x1pt_US-UMB-hist/bld/cesm.exe   >> cesm.log.$LID 2>&1 ' failed
+See log file for details: /groups/chopinsong/CTSM_projects/1x1pt_US-UMB-hist/run/cesm.log.3905921.head1.cm.cluster.210412-122246
+ ---------------------------------------------------
+2021-04-12 13:25:59: case.submit starting 
+ ---------------------------------------------------
+2021-04-12 13:26:04: case.submit success case.run:3905998.head1.cm.cluster
+ ---------------------------------------------------
+2021-04-12 13:26:07: case.run starting 
+ ---------------------------------------------------
+2021-04-12 13:26:10: model execution starting 
+ ---------------------------------------------------
+2021-04-12 13:26:25: model execution error 
+ERROR: Command: 'mpirun  -np 1 /groups/chopinsong/CTSM_projects/1x1pt_US-UMB-hist/bld/cesm.exe   >> cesm.log.$LID 2>&1 ' failed with error '' from dir '/groups/chopinsong/CTSM_projects/1x1pt_US-UMB-hist/run'
+ ---------------------------------------------------
+2021-04-12 13:26:25: case.run error 
+ERROR: RUN FAIL: Command 'mpirun  -np 1 /groups/chopinsong/CTSM_projects/1x1pt_US-UMB-hist/bld/cesm.exe   >> cesm.log.$LID 2>&1 ' failed
+See log file for details: /groups/chopinsong/CTSM_projects/1x1pt_US-UMB-hist/run/cesm.log.3905998.head1.cm.cluster.210412-132607
+ ---------------------------------------------------
+2021-04-12 13:44:58: xmlchange success <command> ./xmlchange RUN_TYPE=startup  </command>
+ ---------------------------------------------------
+2021-04-12 13:45:58: case.submit starting 
+ ---------------------------------------------------
+2021-04-12 13:46:01: case.submit success case.run:3906002.head1.cm.cluster
+ ---------------------------------------------------
+2021-04-12 13:46:05: case.run starting 
+ ---------------------------------------------------
+2021-04-12 13:46:08: model execution starting 
+ ---------------------------------------------------
+2021-04-12 13:52:12: model execution success 
+ ---------------------------------------------------
+2021-04-12 13:52:12: case.run success 
+ ---------------------------------------------------
+2021-04-12 13:59:09: xmlchange success <command> ./xmlchange JOB_WALLCLOCK_TIME=01:00:00  </command>
+ ---------------------------------------------------
+2021-04-12 13:59:09: xmlchange success <command> ./xmlchange MPILIB=openmpi  </command>
+ ---------------------------------------------------
+2021-04-12 13:59:10: xmlchange success <command> ./xmlchange DIN_LOC_ROOT_CLMFORC=/xdisk/chopinsong/chopinsong/CTSM_inputdata/lnd/clm2/mydatafiles  </command>
+ ---------------------------------------------------
+2021-04-12 13:59:10: xmlchange success <command> ./xmlchange CLM_BLDNML_OPTS=-bgc bgc -mask navy -no-crop  </command>
+ ---------------------------------------------------
+2021-04-12 13:59:11: xmlchange success <command> ./xmlchange CLM_NML_USE_CASE=1850_control  </command>
+ ---------------------------------------------------
+2021-04-12 13:59:11: xmlchange success <command> ./xmlchange RUN_TYPE=startup  </command>
+ ---------------------------------------------------

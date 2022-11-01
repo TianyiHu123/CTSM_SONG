@@ -1,0 +1,542 @@
+2021-04-30 12:46:15: xmlchange success <command> ./xmlchange --force CLM_USRDAT_NAME=1x1pt_US-WKG  </command>
+ ---------------------------------------------------
+2021-04-30 12:46:16: xmlchange success <command> ./xmlchange --force DATM_CLMNCEP_YR_START=2004  </command>
+ ---------------------------------------------------
+2021-04-30 12:46:16: xmlchange success <command> ./xmlchange --force DATM_CLMNCEP_YR_END=2014  </command>
+ ---------------------------------------------------
+2021-04-30 12:46:17: xmlchange success <command> ./xmlchange --force MPILIB=mpi-serial  </command>
+ ---------------------------------------------------
+2021-04-30 12:46:17: xmlchange success <command> ./xmlchange --force ATM_DOMAIN_PATH=/xdisk/chopinsong/tianyihu/PTCLM/mydatafile/1x1pt_US-WKG  </command>
+ ---------------------------------------------------
+2021-04-30 12:46:17: xmlchange success <command> ./xmlchange --force LND_DOMAIN_PATH=/xdisk/chopinsong/tianyihu/PTCLM/mydatafile/1x1pt_US-WKG  </command>
+ ---------------------------------------------------
+2021-04-30 12:46:18: xmlchange success <command> ./xmlchange --force ATM_DOMAIN_FILE=domain.lnd.1x1pt_US-WKG_navy.210328.nc  </command>
+ ---------------------------------------------------
+2021-04-30 12:46:18: xmlchange success <command> ./xmlchange --force LND_DOMAIN_FILE=domain.lnd.1x1pt_US-WKG_navy.210328.nc  </command>
+ ---------------------------------------------------
+2021-04-30 12:46:19: xmlchange success <command> ./xmlchange --force --append CLM_BLDNML_OPTS=-mask navy -no-crop  </command>
+ ---------------------------------------------------
+2021-04-30 12:46:19: xmlchange success <command> ./xmlchange --force CALENDAR=GREGORIAN  </command>
+ ---------------------------------------------------
+2021-04-30 12:46:20: xmlchange success <command> ./xmlchange --force DOUT_S=FALSE  </command>
+ ---------------------------------------------------
+2021-04-30 12:46:20: xmlchange success <command> ./xmlchange --force ATM_NCPL=48  </command>
+ ---------------------------------------------------
+2021-04-30 12:46:21: xmlchange success <command> ./xmlchange --force RUN_STARTDATE=2004-01-01  </command>
+ ---------------------------------------------------
+2021-04-30 12:46:21: xmlchange success <command> ./xmlchange --force DATM_CLMNCEP_YR_ALIGN=2004  </command>
+ ---------------------------------------------------
+2021-04-30 12:46:21: xmlchange success <command> ./xmlchange --force DIN_LOC_ROOT=/xdisk/chopinsong/chopinsong/CTSM_inputdata  </command>
+ ---------------------------------------------------
+2021-04-30 12:46:22: xmlchange success <command> ./xmlchange --force DIN_LOC_ROOT_CLMFORC=/xdisk/chopinsong/tianyihu/PTCLM/mydatafile  </command>
+ ---------------------------------------------------
+2021-04-30 12:48:59: case.setup starting 
+ ---------------------------------------------------
+2021-04-30 12:49:00: case.setup success 
+ ---------------------------------------------------
+2021-04-30 13:59:16: xmlchange success <command> ./xmlchange JOB_WALLCLOCK_TIME=20:00:00  </command>
+ ---------------------------------------------------
+2021-04-30 13:59:17: xmlchange success <command> ./xmlchange CLM_ACCELERATED_SPINUP=on  </command>
+ ---------------------------------------------------
+2021-04-30 13:59:17: xmlchange success <command> ./xmlchange RUN_TYPE=startup  </command>
+ ---------------------------------------------------
+2021-04-30 13:59:18: xmlchange success <command> ./xmlchange RUN_STARTDATE=2005-01-01  </command>
+ ---------------------------------------------------
+2021-04-30 13:59:18: xmlchange success <command> ./xmlchange STOP_N=120  </command>
+ ---------------------------------------------------
+2021-04-30 13:59:19: xmlchange success <command> ./xmlchange STOP_OPTION=nyears  </command>
+ ---------------------------------------------------
+2021-04-30 13:59:19: xmlchange success <command> ./xmlchange STOP_DATE=-999  </command>
+ ---------------------------------------------------
+2021-04-30 13:59:19: xmlchange success <command> ./xmlchange TPROF_TOTAL=1  </command>
+ ---------------------------------------------------
+2021-04-30 13:59:20: xmlchange success <command> ./xmlchange HIST_OPTION=nyears  </command>
+ ---------------------------------------------------
+2021-04-30 13:59:20: xmlchange success <command> ./xmlchange HIST_N=50  </command>
+ ---------------------------------------------------
+2021-04-30 13:59:21: xmlchange success <command> ./xmlchange AVGHIST_OPTION=nyears  </command>
+ ---------------------------------------------------
+2021-04-30 13:59:21: xmlchange success <command> ./xmlchange AVGHIST_N=50  </command>
+ ---------------------------------------------------
+2021-04-30 13:59:22: xmlchange success <command> ./xmlchange MPILIB=openmpi  </command>
+ ---------------------------------------------------
+2021-04-30 13:59:22: xmlchange success <command> ./xmlchange DEBUG=TRUE  </command>
+ ---------------------------------------------------
+2021-04-30 13:59:22: xmlchange success <command> ./xmlchange DATM_CLMNCEP_YR_START=2005  </command>
+ ---------------------------------------------------
+2021-04-30 13:59:23: xmlchange success <command> ./xmlchange DATM_CLMNCEP_YR_END=2010  </command>
+ ---------------------------------------------------
+2021-04-30 13:59:24: xmlchange success <command> ./xmlchange CLM_BLDNML_OPTS=-bgc bgc -mask navy -no-crop  </command>
+ ---------------------------------------------------
+2021-04-30 13:59:24: xmlchange success <command> ./xmlchange CLM_ACCELERATED_SPINUP=off  </command>
+ ---------------------------------------------------
+2021-04-30 13:59:25: xmlchange success <command> ./xmlchange JOB_WALLCLOCK_TIME=07:00:00  </command>
+ ---------------------------------------------------
+2021-04-30 14:05:20: xmlchange success <command> ./xmlchange JOB_WALLCLOCK_TIME=20:00:00  </command>
+ ---------------------------------------------------
+2021-04-30 14:05:20: xmlchange success <command> ./xmlchange CLM_ACCELERATED_SPINUP=on  </command>
+ ---------------------------------------------------
+2021-04-30 14:05:21: xmlchange success <command> ./xmlchange RUN_TYPE=startup  </command>
+ ---------------------------------------------------
+2021-04-30 14:05:21: xmlchange success <command> ./xmlchange RUN_STARTDATE=2005-01-01  </command>
+ ---------------------------------------------------
+2021-04-30 14:05:21: xmlchange success <command> ./xmlchange STOP_N=120  </command>
+ ---------------------------------------------------
+2021-04-30 14:05:22: xmlchange success <command> ./xmlchange STOP_OPTION=nyears  </command>
+ ---------------------------------------------------
+2021-04-30 14:05:22: xmlchange success <command> ./xmlchange STOP_DATE=-999  </command>
+ ---------------------------------------------------
+2021-04-30 14:05:23: xmlchange success <command> ./xmlchange TPROF_TOTAL=1  </command>
+ ---------------------------------------------------
+2021-04-30 14:05:23: xmlchange success <command> ./xmlchange HIST_OPTION=nyears  </command>
+ ---------------------------------------------------
+2021-04-30 14:05:23: xmlchange success <command> ./xmlchange HIST_N=50  </command>
+ ---------------------------------------------------
+2021-04-30 14:05:24: xmlchange success <command> ./xmlchange AVGHIST_OPTION=nyears  </command>
+ ---------------------------------------------------
+2021-04-30 14:05:24: xmlchange success <command> ./xmlchange AVGHIST_N=50  </command>
+ ---------------------------------------------------
+2021-04-30 14:05:25: xmlchange success <command> ./xmlchange MPILIB=openmpi  </command>
+ ---------------------------------------------------
+2021-04-30 14:05:25: xmlchange success <command> ./xmlchange DEBUG=TRUE  </command>
+ ---------------------------------------------------
+2021-04-30 14:05:25: xmlchange success <command> ./xmlchange DATM_CLMNCEP_YR_START=2005  </command>
+ ---------------------------------------------------
+2021-04-30 14:05:26: xmlchange success <command> ./xmlchange DATM_CLMNCEP_YR_END=2010  </command>
+ ---------------------------------------------------
+2021-04-30 14:05:26: xmlchange success <command> ./xmlchange DATM_CLMNCEP_YR_ALIGN=2005  </command>
+ ---------------------------------------------------
+2021-04-30 14:05:27: xmlchange success <command> ./xmlchange CLM_BLDNML_OPTS=-bgc bgc -mask navy -no-crop  </command>
+ ---------------------------------------------------
+2021-04-30 14:05:27: xmlchange success <command> ./xmlchange CLM_ACCELERATED_SPINUP=off  </command>
+ ---------------------------------------------------
+2021-04-30 14:05:28: xmlchange success <command> ./xmlchange JOB_WALLCLOCK_TIME=07:00:00  </command>
+ ---------------------------------------------------
+2021-04-30 14:06:11: xmlchange success <command> ./xmlchange JOB_WALLCLOCK_TIME=20:00:00  </command>
+ ---------------------------------------------------
+2021-04-30 14:06:12: xmlchange success <command> ./xmlchange CLM_ACCELERATED_SPINUP=on  </command>
+ ---------------------------------------------------
+2021-04-30 14:06:12: xmlchange success <command> ./xmlchange RUN_TYPE=startup  </command>
+ ---------------------------------------------------
+2021-04-30 14:06:13: xmlchange success <command> ./xmlchange RUN_STARTDATE=2005-01-01  </command>
+ ---------------------------------------------------
+2021-04-30 14:06:13: xmlchange success <command> ./xmlchange STOP_N=120  </command>
+ ---------------------------------------------------
+2021-04-30 14:06:13: xmlchange success <command> ./xmlchange STOP_OPTION=nyears  </command>
+ ---------------------------------------------------
+2021-04-30 14:06:14: xmlchange success <command> ./xmlchange STOP_DATE=-999  </command>
+ ---------------------------------------------------
+2021-04-30 14:06:14: xmlchange success <command> ./xmlchange TPROF_TOTAL=1  </command>
+ ---------------------------------------------------
+2021-04-30 14:06:15: xmlchange success <command> ./xmlchange HIST_OPTION=nyears  </command>
+ ---------------------------------------------------
+2021-04-30 14:06:15: xmlchange success <command> ./xmlchange HIST_N=50  </command>
+ ---------------------------------------------------
+2021-04-30 14:06:16: xmlchange success <command> ./xmlchange AVGHIST_OPTION=nyears  </command>
+ ---------------------------------------------------
+2021-04-30 14:06:16: xmlchange success <command> ./xmlchange AVGHIST_N=50  </command>
+ ---------------------------------------------------
+2021-04-30 14:06:16: xmlchange success <command> ./xmlchange MPILIB=openmpi  </command>
+ ---------------------------------------------------
+2021-04-30 14:06:17: xmlchange success <command> ./xmlchange DEBUG=TRUE  </command>
+ ---------------------------------------------------
+2021-04-30 14:06:17: xmlchange success <command> ./xmlchange DATM_CLMNCEP_YR_START=2005  </command>
+ ---------------------------------------------------
+2021-04-30 14:06:18: xmlchange success <command> ./xmlchange DATM_CLMNCEP_YR_END=2010  </command>
+ ---------------------------------------------------
+2021-04-30 14:06:19: xmlchange success <command> ./xmlchange CLM_BLDNML_OPTS=-bgc bgc -mask navy -no-crop  </command>
+ ---------------------------------------------------
+2021-04-30 14:06:19: xmlchange success <command> ./xmlchange CLM_ACCELERATED_SPINUP=off  </command>
+ ---------------------------------------------------
+2021-04-30 14:06:20: xmlchange success <command> ./xmlchange JOB_WALLCLOCK_TIME=07:00:00  </command>
+ ---------------------------------------------------
+2021-04-30 14:07:04: xmlchange success <command> ./xmlchange JOB_WALLCLOCK_TIME=20:00:00  </command>
+ ---------------------------------------------------
+2021-04-30 14:07:05: xmlchange success <command> ./xmlchange CLM_ACCELERATED_SPINUP=on  </command>
+ ---------------------------------------------------
+2021-04-30 14:07:05: xmlchange success <command> ./xmlchange RUN_TYPE=startup  </command>
+ ---------------------------------------------------
+2021-04-30 14:07:06: xmlchange success <command> ./xmlchange RUN_STARTDATE=2005-01-01  </command>
+ ---------------------------------------------------
+2021-04-30 14:07:06: xmlchange success <command> ./xmlchange STOP_N=120  </command>
+ ---------------------------------------------------
+2021-04-30 14:07:06: xmlchange success <command> ./xmlchange STOP_OPTION=nyears  </command>
+ ---------------------------------------------------
+2021-04-30 14:07:07: xmlchange success <command> ./xmlchange STOP_DATE=-999  </command>
+ ---------------------------------------------------
+2021-04-30 14:07:07: xmlchange success <command> ./xmlchange TPROF_TOTAL=1  </command>
+ ---------------------------------------------------
+2021-04-30 14:07:08: xmlchange success <command> ./xmlchange HIST_OPTION=nyears  </command>
+ ---------------------------------------------------
+2021-04-30 14:07:08: xmlchange success <command> ./xmlchange HIST_N=50  </command>
+ ---------------------------------------------------
+2021-04-30 14:07:09: xmlchange success <command> ./xmlchange AVGHIST_OPTION=nyears  </command>
+ ---------------------------------------------------
+2021-04-30 14:07:09: xmlchange success <command> ./xmlchange AVGHIST_N=50  </command>
+ ---------------------------------------------------
+2021-04-30 14:07:09: xmlchange success <command> ./xmlchange MPILIB=openmpi  </command>
+ ---------------------------------------------------
+2021-04-30 14:07:10: xmlchange success <command> ./xmlchange DEBUG=TRUE  </command>
+ ---------------------------------------------------
+2021-04-30 14:07:10: xmlchange success <command> ./xmlchange DATM_CLMNCEP_YR_START=2005  </command>
+ ---------------------------------------------------
+2021-04-30 14:07:11: xmlchange success <command> ./xmlchange DATM_CLMNCEP_YR_END=2010  </command>
+ ---------------------------------------------------
+2021-04-30 14:07:11: xmlchange success <command> ./xmlchange CLM_BLDNML_OPTS=-bgc bgc -mask navy -no-crop  </command>
+ ---------------------------------------------------
+2021-04-30 14:07:12: xmlchange success <command> ./xmlchange CLM_ACCELERATED_SPINUP=off  </command>
+ ---------------------------------------------------
+2021-04-30 14:07:12: xmlchange success <command> ./xmlchange JOB_WALLCLOCK_TIME=07:00:00  </command>
+ ---------------------------------------------------
+2021-04-30 14:08:51: xmlchange success <command> ./xmlchange JOB_WALLCLOCK_TIME=20:00:00  </command>
+ ---------------------------------------------------
+2021-04-30 14:08:52: xmlchange success <command> ./xmlchange CLM_ACCELERATED_SPINUP=on  </command>
+ ---------------------------------------------------
+2021-04-30 14:08:52: xmlchange success <command> ./xmlchange RUN_TYPE=startup  </command>
+ ---------------------------------------------------
+2021-04-30 14:08:53: xmlchange success <command> ./xmlchange RUN_STARTDATE=2005-01-01  </command>
+ ---------------------------------------------------
+2021-04-30 14:08:53: xmlchange success <command> ./xmlchange STOP_N=120  </command>
+ ---------------------------------------------------
+2021-04-30 14:08:53: xmlchange success <command> ./xmlchange STOP_OPTION=nyears  </command>
+ ---------------------------------------------------
+2021-04-30 14:08:54: xmlchange success <command> ./xmlchange STOP_DATE=-999  </command>
+ ---------------------------------------------------
+2021-04-30 14:08:54: xmlchange success <command> ./xmlchange TPROF_TOTAL=1  </command>
+ ---------------------------------------------------
+2021-04-30 14:08:55: xmlchange success <command> ./xmlchange HIST_OPTION=nyears  </command>
+ ---------------------------------------------------
+2021-04-30 14:08:55: xmlchange success <command> ./xmlchange HIST_N=50  </command>
+ ---------------------------------------------------
+2021-04-30 14:08:56: xmlchange success <command> ./xmlchange AVGHIST_OPTION=nyears  </command>
+ ---------------------------------------------------
+2021-04-30 14:08:56: xmlchange success <command> ./xmlchange AVGHIST_N=50  </command>
+ ---------------------------------------------------
+2021-04-30 14:08:56: xmlchange success <command> ./xmlchange MPILIB=openmpi  </command>
+ ---------------------------------------------------
+2021-04-30 14:08:57: xmlchange success <command> ./xmlchange DEBUG=TRUE  </command>
+ ---------------------------------------------------
+2021-04-30 14:08:57: xmlchange success <command> ./xmlchange DATM_CLMNCEP_YR_START=2005  </command>
+ ---------------------------------------------------
+2021-04-30 14:08:58: xmlchange success <command> ./xmlchange DATM_CLMNCEP_YR_END=2010  </command>
+ ---------------------------------------------------
+2021-04-30 14:08:58: xmlchange success <command> ./xmlchange CLM_BLDNML_OPTS=-bgc bgc -mask navy -no-crop  </command>
+ ---------------------------------------------------
+2021-04-30 14:08:59: xmlchange success <command> ./xmlchange CLM_ACCELERATED_SPINUP=off  </command>
+ ---------------------------------------------------
+2021-04-30 14:08:59: xmlchange success <command> ./xmlchange JOB_WALLCLOCK_TIME=07:00:00  </command>
+ ---------------------------------------------------
+2021-04-30 14:10:35: xmlchange success <command> ./xmlchange JOB_WALLCLOCK_TIME=20:00:00  </command>
+ ---------------------------------------------------
+2021-04-30 14:10:36: xmlchange success <command> ./xmlchange CLM_ACCELERATED_SPINUP=on  </command>
+ ---------------------------------------------------
+2021-04-30 14:10:36: xmlchange success <command> ./xmlchange RUN_TYPE=startup  </command>
+ ---------------------------------------------------
+2021-04-30 14:10:37: xmlchange success <command> ./xmlchange RUN_STARTDATE=2005-01-01  </command>
+ ---------------------------------------------------
+2021-04-30 14:10:37: xmlchange success <command> ./xmlchange STOP_N=120  </command>
+ ---------------------------------------------------
+2021-04-30 14:10:38: xmlchange success <command> ./xmlchange STOP_OPTION=nyears  </command>
+ ---------------------------------------------------
+2021-04-30 14:10:38: xmlchange success <command> ./xmlchange STOP_DATE=-999  </command>
+ ---------------------------------------------------
+2021-04-30 14:10:38: xmlchange success <command> ./xmlchange TPROF_TOTAL=1  </command>
+ ---------------------------------------------------
+2021-04-30 14:10:39: xmlchange success <command> ./xmlchange HIST_OPTION=nyears  </command>
+ ---------------------------------------------------
+2021-04-30 14:10:39: xmlchange success <command> ./xmlchange HIST_N=50  </command>
+ ---------------------------------------------------
+2021-04-30 14:10:40: xmlchange success <command> ./xmlchange AVGHIST_OPTION=nyears  </command>
+ ---------------------------------------------------
+2021-04-30 14:10:40: xmlchange success <command> ./xmlchange AVGHIST_N=50  </command>
+ ---------------------------------------------------
+2021-04-30 14:10:41: xmlchange success <command> ./xmlchange MPILIB=openmpi  </command>
+ ---------------------------------------------------
+2021-04-30 14:10:41: xmlchange success <command> ./xmlchange DEBUG=TRUE  </command>
+ ---------------------------------------------------
+2021-04-30 14:10:41: xmlchange success <command> ./xmlchange DATM_CLMNCEP_YR_START=2005  </command>
+ ---------------------------------------------------
+2021-04-30 14:10:42: xmlchange success <command> ./xmlchange DATM_CLMNCEP_YR_END=2010  </command>
+ ---------------------------------------------------
+2021-04-30 14:10:43: xmlchange success <command> ./xmlchange CLM_BLDNML_OPTS=-bgc bgc -mask navy -no-crop  </command>
+ ---------------------------------------------------
+2021-04-30 14:10:43: xmlchange success <command> ./xmlchange CLM_ACCELERATED_SPINUP=off  </command>
+ ---------------------------------------------------
+2021-04-30 14:10:44: xmlchange success <command> ./xmlchange JOB_WALLCLOCK_TIME=07:00:00  </command>
+ ---------------------------------------------------
+2021-04-30 14:13:26: xmlchange success <command> ./xmlchange JOB_WALLCLOCK_TIME=20:00:00  </command>
+ ---------------------------------------------------
+2021-04-30 14:13:27: xmlchange success <command> ./xmlchange CLM_ACCELERATED_SPINUP=on  </command>
+ ---------------------------------------------------
+2021-04-30 14:13:27: xmlchange success <command> ./xmlchange RUN_TYPE=startup  </command>
+ ---------------------------------------------------
+2021-04-30 14:13:28: xmlchange success <command> ./xmlchange RUN_STARTDATE=2005-01-01  </command>
+ ---------------------------------------------------
+2021-04-30 14:13:28: xmlchange success <command> ./xmlchange STOP_N=120  </command>
+ ---------------------------------------------------
+2021-04-30 14:13:29: xmlchange success <command> ./xmlchange STOP_OPTION=nyears  </command>
+ ---------------------------------------------------
+2021-04-30 14:13:29: xmlchange success <command> ./xmlchange STOP_DATE=-999  </command>
+ ---------------------------------------------------
+2021-04-30 14:13:29: xmlchange success <command> ./xmlchange TPROF_TOTAL=1  </command>
+ ---------------------------------------------------
+2021-04-30 14:13:30: xmlchange success <command> ./xmlchange HIST_OPTION=nyears  </command>
+ ---------------------------------------------------
+2021-04-30 14:13:30: xmlchange success <command> ./xmlchange HIST_N=50  </command>
+ ---------------------------------------------------
+2021-04-30 14:13:31: xmlchange success <command> ./xmlchange AVGHIST_OPTION=nyears  </command>
+ ---------------------------------------------------
+2021-04-30 14:13:31: xmlchange success <command> ./xmlchange AVGHIST_N=50  </command>
+ ---------------------------------------------------
+2021-04-30 14:13:32: xmlchange success <command> ./xmlchange MPILIB=openmpi  </command>
+ ---------------------------------------------------
+2021-04-30 14:13:32: xmlchange success <command> ./xmlchange DEBUG=TRUE  </command>
+ ---------------------------------------------------
+2021-04-30 14:13:33: xmlchange success <command> ./xmlchange DATM_CLMNCEP_YR_START=2005  </command>
+ ---------------------------------------------------
+2021-04-30 14:13:33: xmlchange success <command> ./xmlchange DATM_CLMNCEP_YR_END=2010  </command>
+ ---------------------------------------------------
+2021-04-30 14:13:33: xmlchange success <command> ./xmlchange DATM_CLMNCEP_YR_ALIGN=2005  </command>
+ ---------------------------------------------------
+2021-04-30 14:13:34: xmlchange success <command> ./xmlchange CLM_BLDNML_OPTS=-bgc bgc -mask navy -no-crop  </command>
+ ---------------------------------------------------
+2021-04-30 14:13:34: xmlchange success <command> ./xmlchange CLM_ACCELERATED_SPINUP=off  </command>
+ ---------------------------------------------------
+2021-04-30 14:13:35: xmlchange success <command> ./xmlchange JOB_WALLCLOCK_TIME=07:00:00  </command>
+ ---------------------------------------------------
+2021-04-30 14:22:39: case.build starting 
+ ---------------------------------------------------
+CESM version is ctsm5.1.dev020-1-g0af316e
+Processing externals description file : Externals.cfg
+Processing externals description file : Externals_CLM.cfg
+Processing externals description file : Externals_CISM.cfg
+Processing externals description file : .gitmodules
+Processing submodules description file : .gitmodules
+Processing externals description file : .gitmodules
+Processing submodules description file : .gitmodules
+Checking status of externals: clm, fates, ptclm, mosart, mizuroute, cime, rtm, cism, source_cism, cdeps, fox, cmeps, nems/lib/parallelio, nems/lib/genf90, doc-builder, 
+ M  ./cime
+        modified sandbox, on branch_tags/cime5.8.32_a02
+    ./cime/src/drivers/nuopc/
+        clean sandbox, on 76540383e4bd37142814812903fc2eed4a1b39e1
+    ./cime/src/drivers/nuopc/nems/lib/ParallelIO
+        clean sandbox, on pio2_4_4
+    ./cime/src/drivers/nuopc/nems/lib/genf90
+        clean sandbox, on genf90_140121
+    ./components/cdeps
+        clean sandbox, on 45b7a85823da1d187fe500d1be6e96bbcd1dff2e
+    ./components/cdeps/fox
+        clean sandbox, on 7b9488446b193192dd3f0378541e71099cb4e8a8
+    ./components/cism
+        clean sandbox, on cism2_1_69
+    ./components/cism/source_cism
+        clean sandbox, on f1a88d6bbe3bb5e2e8817f91aed6de87227f4bb7
+    ./components/mizuRoute
+        clean sandbox, on 34723c2e4df7caa16812770f8d53ebc83fa22360
+    ./components/mosart
+        clean sandbox, on mosart1_0_38
+    ./components/rtm
+        clean sandbox, on rtm1_0_73
+e-o ./doc/doc-builder
+        -, not checked out --> v1.0.5
+    ./src/fates
+        clean sandbox, on sci.1.30.0_api.8.0.0
+ M  ./tools/PTCLM
+        modified sandbox, on PTCLM2_20200121
+2021-04-30 14:25:12: case.build success 
+ ---------------------------------------------------
+2021-04-30 14:27:45: case.submit starting 
+ ---------------------------------------------------
+2021-04-30 14:27:53: case.submit error 
+ERROR: Could not find all inputdata on any server
+ ---------------------------------------------------
+2021-04-30 14:28:57: case.submit starting 
+ ---------------------------------------------------
+2021-04-30 14:29:00: case.submit success case.run:3934421.head1.cm.cluster
+ ---------------------------------------------------
+2021-04-30 14:29:04: case.run starting 
+ ---------------------------------------------------
+2021-04-30 14:29:07: model execution starting 
+ ---------------------------------------------------
+2021-04-30 16:59:48: model execution success 
+ ---------------------------------------------------
+2021-04-30 16:59:48: case.run success 
+ ---------------------------------------------------
+2021-04-30 18:46:49: xmlchange success <command> ./xmlchange JOB_WALLCLOCK_TIME=20:00:00  </command>
+ ---------------------------------------------------
+2021-04-30 18:46:50: xmlchange success <command> ./xmlchange CLM_ACCELERATED_SPINUP=on  </command>
+ ---------------------------------------------------
+2021-04-30 18:46:50: xmlchange success <command> ./xmlchange RUN_TYPE=startup  </command>
+ ---------------------------------------------------
+2021-04-30 18:46:51: xmlchange success <command> ./xmlchange RUN_STARTDATE=2005-01-01  </command>
+ ---------------------------------------------------
+2021-04-30 18:46:51: xmlchange success <command> ./xmlchange STOP_N=120  </command>
+ ---------------------------------------------------
+2021-04-30 18:46:51: xmlchange success <command> ./xmlchange STOP_OPTION=nyears  </command>
+ ---------------------------------------------------
+2021-04-30 18:46:52: xmlchange success <command> ./xmlchange STOP_DATE=-999  </command>
+ ---------------------------------------------------
+2021-04-30 18:46:52: xmlchange success <command> ./xmlchange TPROF_TOTAL=1  </command>
+ ---------------------------------------------------
+2021-04-30 18:46:52: xmlchange success <command> ./xmlchange HIST_OPTION=nyears  </command>
+ ---------------------------------------------------
+2021-04-30 18:46:53: xmlchange success <command> ./xmlchange HIST_N=50  </command>
+ ---------------------------------------------------
+2021-04-30 18:46:53: xmlchange success <command> ./xmlchange AVGHIST_OPTION=nyears  </command>
+ ---------------------------------------------------
+2021-04-30 18:46:54: xmlchange success <command> ./xmlchange AVGHIST_N=50  </command>
+ ---------------------------------------------------
+2021-04-30 18:46:54: xmlchange success <command> ./xmlchange MPILIB=openmpi  </command>
+ ---------------------------------------------------
+2021-04-30 18:46:54: xmlchange success <command> ./xmlchange DEBUG=TRUE  </command>
+ ---------------------------------------------------
+2021-04-30 18:46:55: xmlchange success <command> ./xmlchange DATM_CLMNCEP_YR_START=2005  </command>
+ ---------------------------------------------------
+2021-04-30 18:46:55: xmlchange success <command> ./xmlchange DATM_CLMNCEP_YR_END=2010  </command>
+ ---------------------------------------------------
+2021-04-30 18:46:56: xmlchange success <command> ./xmlchange DATM_CLMNCEP_YR_ALIGN=2005  </command>
+ ---------------------------------------------------
+2021-04-30 18:46:56: xmlchange success <command> ./xmlchange CLM_BLDNML_OPTS=-bgc bgc -mask navy -no-crop  </command>
+ ---------------------------------------------------
+2021-04-30 18:46:56: xmlchange success <command> ./xmlchange CLM_ACCELERATED_SPINUP=off  </command>
+ ---------------------------------------------------
+2021-04-30 18:46:57: xmlchange success <command> ./xmlchange JOB_WALLCLOCK_TIME=07:00:00  </command>
+ ---------------------------------------------------
+2021-04-30 21:45:54: xmlchange success <command> ./xmlchange MPILIB=openmpi  </command>
+ ---------------------------------------------------
+2021-04-30 21:45:55: xmlchange success <command> ./xmlchange DEBUG=TRUE  </command>
+ ---------------------------------------------------
+2021-04-30 21:45:55: xmlchange success <command> ./xmlchange CLM_BLDNML_OPTS=-bgc bgc -mask navy -no-crop  </command>
+ ---------------------------------------------------
+2021-04-30 21:45:56: xmlchange success <command> ./xmlchange DATM_CLMNCEP_YR_START=2005  </command>
+ ---------------------------------------------------
+2021-04-30 21:45:56: xmlchange success <command> ./xmlchange DATM_CLMNCEP_YR_END=2020  </command>
+ ---------------------------------------------------
+2021-04-30 21:45:57: xmlchange success <command> ./xmlchange DATM_CLMNCEP_YR_ALIGN=2005  </command>
+ ---------------------------------------------------
+2021-04-30 21:45:57: xmlchange success <command> ./xmlchange JOB_WALLCLOCK_TIME=03:00:00  </command>
+ ---------------------------------------------------
+2021-04-30 21:45:58: xmlchange success <command> ./xmlchange CLM_ACCELERATED_SPINUP=off  </command>
+ ---------------------------------------------------
+2021-04-30 21:45:58: xmlchange success <command> ./xmlchange RUN_TYPE=startup  </command>
+ ---------------------------------------------------
+2021-04-30 21:45:59: xmlchange success <command> ./xmlchange RUN_STARTDATE=2005-01-01  </command>
+ ---------------------------------------------------
+2021-04-30 21:45:59: xmlchange success <command> ./xmlchange STOP_N=16  </command>
+ ---------------------------------------------------
+2021-04-30 21:45:59: xmlchange success <command> ./xmlchange STOP_OPTION=nyears  </command>
+ ---------------------------------------------------
+2021-04-30 21:46:00: xmlchange success <command> ./xmlchange TPROF_TOTAL=1  </command>
+ ---------------------------------------------------
+2021-04-30 21:46:00: xmlchange success <command> ./xmlchange HIST_OPTION=nyears  </command>
+ ---------------------------------------------------
+2021-04-30 21:46:01: xmlchange success <command> ./xmlchange HIST_N=16  </command>
+ ---------------------------------------------------
+2021-04-30 21:46:01: xmlchange success <command> ./xmlchange AVGHIST_OPTION=nyears  </command>
+ ---------------------------------------------------
+2021-04-30 21:46:02: xmlchange success <command> ./xmlchange AVGHIST_N=16  </command>
+ ---------------------------------------------------
+2021-04-30 22:00:59: xmlchange success <command> ./xmlchange MPILIB=openmpi  </command>
+ ---------------------------------------------------
+2021-04-30 22:00:59: xmlchange success <command> ./xmlchange DEBUG=TRUE  </command>
+ ---------------------------------------------------
+2021-04-30 22:01:00: xmlchange success <command> ./xmlchange CLM_BLDNML_OPTS=-bgc bgc -mask navy -no-crop  </command>
+ ---------------------------------------------------
+2021-04-30 22:01:00: xmlchange success <command> ./xmlchange DATM_CLMNCEP_YR_START=2005  </command>
+ ---------------------------------------------------
+2021-04-30 22:01:00: xmlchange success <command> ./xmlchange DATM_CLMNCEP_YR_END=2020  </command>
+ ---------------------------------------------------
+2021-04-30 22:01:01: xmlchange success <command> ./xmlchange DATM_CLMNCEP_YR_ALIGN=2005  </command>
+ ---------------------------------------------------
+2021-04-30 22:01:01: xmlchange success <command> ./xmlchange JOB_WALLCLOCK_TIME=07:00:00  </command>
+ ---------------------------------------------------
+2021-04-30 22:01:02: xmlchange success <command> ./xmlchange CLM_ACCELERATED_SPINUP=off  </command>
+ ---------------------------------------------------
+2021-04-30 22:01:02: xmlchange success <command> ./xmlchange RUN_TYPE=startup  </command>
+ ---------------------------------------------------
+2021-04-30 22:01:03: xmlchange success <command> ./xmlchange RUN_STARTDATE=2005-01-01  </command>
+ ---------------------------------------------------
+2021-04-30 22:01:03: xmlchange success <command> ./xmlchange STOP_N=120  </command>
+ ---------------------------------------------------
+2021-04-30 22:01:04: xmlchange success <command> ./xmlchange STOP_OPTION=nyears  </command>
+ ---------------------------------------------------
+2021-04-30 22:01:04: xmlchange success <command> ./xmlchange TPROF_TOTAL=1  </command>
+ ---------------------------------------------------
+2021-04-30 22:01:05: xmlchange success <command> ./xmlchange HIST_OPTION=nyears  </command>
+ ---------------------------------------------------
+2021-04-30 22:01:05: xmlchange success <command> ./xmlchange HIST_N=50  </command>
+ ---------------------------------------------------
+2021-04-30 22:01:06: xmlchange success <command> ./xmlchange AVGHIST_OPTION=nyears  </command>
+ ---------------------------------------------------
+2021-04-30 22:01:06: xmlchange success <command> ./xmlchange AVGHIST_N=50  </command>
+ ---------------------------------------------------
+2021-05-02 19:58:55: xmlchange success <command> ./xmlchange ATM_NCPL=24  </command>
+ ---------------------------------------------------
+2021-05-02 19:59:23: build.clean starting 
+ ---------------------------------------------------
+2021-05-02 19:59:27: build.clean success 
+ ---------------------------------------------------
+2021-05-02 19:59:31: case.build starting 
+ ---------------------------------------------------
+2021-05-02 20:00:16: case.build error 
+ERROR: /home/u22/chopinsong/CTSM_SONG/cime/src/build_scripts/buildlib.csm_share FAILED, cat /groups/chopinsong/CTSM_projects/1x1pt_US-WKG_spinup_final_amf/bld/csm_share.bldlog.210502-195931
+ ---------------------------------------------------
+2021-05-02 20:01:17: case.submit starting 
+ ---------------------------------------------------
+2021-05-02 20:01:20: case.submit error 
+ERROR: Build complete is not True please rebuild the model by calling case.build
+ ---------------------------------------------------
+2021-05-02 20:02:54: case.build starting 
+ ---------------------------------------------------
+2021-05-02 20:02:58: case.build error 
+ERROR: /home/u22/chopinsong/CTSM_SONG/cime/src/build_scripts/buildlib.csm_share FAILED, cat /groups/chopinsong/CTSM_projects/1x1pt_US-WKG_spinup_final_amf/bld/csm_share.bldlog.210502-200254
+ ---------------------------------------------------
+2021-05-02 20:05:10: case.build starting 
+ ---------------------------------------------------
+CESM version is ctsm5.1.dev020-1-g0af316e
+Processing externals description file : Externals.cfg
+Processing externals description file : Externals_CLM.cfg
+Processing externals description file : Externals_CISM.cfg
+Processing externals description file : .gitmodules
+Processing submodules description file : .gitmodules
+Processing externals description file : .gitmodules
+Processing submodules description file : .gitmodules
+Checking status of externals: clm, fates, ptclm, mosart, mizuroute, cime, rtm, cism, source_cism, cdeps, fox, cmeps, nems/lib/parallelio, nems/lib/genf90, doc-builder, 
+ M  ./cime
+        modified sandbox, on branch_tags/cime5.8.32_a02
+    ./cime/src/drivers/nuopc/
+        clean sandbox, on 76540383e4bd37142814812903fc2eed4a1b39e1
+    ./cime/src/drivers/nuopc/nems/lib/ParallelIO
+        clean sandbox, on pio2_4_4
+    ./cime/src/drivers/nuopc/nems/lib/genf90
+        clean sandbox, on genf90_140121
+    ./components/cdeps
+        clean sandbox, on 45b7a85823da1d187fe500d1be6e96bbcd1dff2e
+    ./components/cdeps/fox
+        clean sandbox, on 7b9488446b193192dd3f0378541e71099cb4e8a8
+    ./components/cism
+        clean sandbox, on cism2_1_69
+    ./components/cism/source_cism
+        clean sandbox, on f1a88d6bbe3bb5e2e8817f91aed6de87227f4bb7
+    ./components/mizuRoute
+        clean sandbox, on 34723c2e4df7caa16812770f8d53ebc83fa22360
+    ./components/mosart
+        clean sandbox, on mosart1_0_38
+    ./components/rtm
+        clean sandbox, on rtm1_0_73
+e-o ./doc/doc-builder
+        -, not checked out --> v1.0.5
+    ./src/fates
+        clean sandbox, on sci.1.30.0_api.8.0.0
+ M  ./tools/PTCLM
+        modified sandbox, on PTCLM2_20200121
+2021-05-02 20:06:58: case.build success 
+ ---------------------------------------------------
+2021-05-02 20:07:24: case.submit starting 
+ ---------------------------------------------------
+2021-05-02 20:07:27: case.submit success case.run:3935714.head1.cm.cluster
+ ---------------------------------------------------
+2021-05-02 20:07:33: case.run starting 
+ ---------------------------------------------------
+2021-05-02 20:07:37: model execution starting 
+ ---------------------------------------------------

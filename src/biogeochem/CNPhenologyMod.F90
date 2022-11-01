@@ -600,7 +600,7 @@ contains
         leafc_xfer_to_leafc(p)   = t1 * leafc_xfer(p)    
         frootc_xfer_to_frootc(p) = t1 * frootc_xfer(p)   
             
-        leafn_xfer_to_leafn(p)   = t1 * leafn_xfer(p)    
+        leafn_xfer_to_leafn(p)   = t1 * leafn_xfer(p)
         frootn_xfer_to_frootn(p) = t1 * frootn_xfer(p)   
         if (woody(ivt(p)) == 1.0_r8) then   
             livestemc_xfer_to_livestemc(p)   = t1 * livestemc_xfer(p)   
@@ -1329,7 +1329,7 @@ contains
                bglfr(p) = 0._r8
             else
                ! calculate the background litterfall rate (bglfr)
-               ! in units 1/s, based on leaf longevity (yrs) and correction for long growing season
+              ! in units 1/s, based on leaf longevity (yrs) and correction for long growing season
 
                bglfr(p) = (1._r8/(leaf_long(ivt(p))*dayspyr*secspday))*lgsf(p)
             end if

@@ -599,18 +599,9 @@ program mksurfdat
     call mkglacier (ldomain, mapfname=map_fglacier, datfname=mksrf_fglacier, &
          ndiag=ndiag, zero_out=all_urban.or.all_veg, glac_o=pctgla)
 
-    ! Make glacier region ID [glacier_region] from [fglacierregion] dataset
-    !========revised by Yang Song for the machine that coult not mapping the
-    !following high resolution data======================
-    !mksrf_GlacierRegion_10x10min_nomask_c170616.nc
-    !==========================================================
-    if(all_veg)then
-    glacier_region=0
-    else
     call mkglacierregion (ldomain, mapfname=map_fglacierregion, &
          datfname=mksrf_fglacierregion, ndiag=ndiag, &
          glacier_region_o = glacier_region)
-    endif
     ! Make soil texture [pctsand, pctclay]  [fsoitex]
 
     call mksoiltex (ldomain, mapfname=map_fsoitex, datfname=mksrf_fsoitex, &
@@ -1144,8 +1135,7 @@ program mksurfdat
        ntim = 0
        do 
           ! Read input pft data
-
-          read(nfdyn, '(A195,1x,I4)', iostat=ier) string, year
+           read(nfdyn, '(A195,1x,I4)', iostat=ier) string, year
           if (ier /= 0) exit
           !
           ! If pft fraction override is set, than intrepret string as PFT and harvesting override values
@@ -1163,6 +1153,7 @@ program mksurfdat
           else
              fname = string
 	     write(6,*)'input pft dynamic dataset for year ', year, ' is : ', trim(fname)
+             
              read(nfdyn, '(A195,1x,I4)', iostat=ier) fhrvname, year2
              if ( year2 /= year ) then
                 write(6,*) subname, ' error: year for harvest not equal to year for PFT files'

@@ -213,6 +213,7 @@ if [ "$gridfile" != "default" ]; then
 else
     if [ "$res" = "default" ]; then
        res=$default_res
+       echo "res=default_res is $res"
     fi
 
     QUERYARGS="-res $res -options lmask=nomask"
@@ -276,7 +277,12 @@ if [ "$phys" = "clm4_5" ]; then
            "0.9x1.25_GRDC" \
            "360x720cru_cruncep" \
            "1km-merge-10min_HYDRO1K-merge-nomask" \
-          )
+	   "3x3min_MODIS-wCsp" \
+           "10x10min_nomask"   \
+           "10x10min_IGBPmergeICESatGIS" \		
+	   "3x3min_GLOBE-Gardner" \
+  	   "3x3min_GLOBE-Gardner-mergeGIS")		
+#           "128x256_nomask") #Add by Tianyi
 
 else
     echo "ERROR: Unknown value for phys: $phys"
@@ -313,11 +319,15 @@ do
    # Determine extra information about the source grid file
    SRC_EXTRA_ARGS[nfile]=""
    SRC_LRGFIL[nfile]=`$QUERY -var scripgriddata_lrgfile_needed $QUERYARGS`
+   echo "SRC_LRGFIL[nfile],${SRC_LRGFIL[nfile]}"
    SRC_TYPE[nfile]=`$QUERY -var scripgriddata_type $QUERYARGS`
+   echo "SRC_TYPE[nfile],${SRC_TYPE[nfile]}"
    if [ "${SRC_TYPE[nfile]}" = "UGRID" ]; then
        # For UGRID, we need extra information: the meshname variable
        src_meshname=`$QUERY -var scripgriddata_meshname $QUERYARGS`
        SRC_EXTRA_ARGS[nfile]="${SRC_EXTRA_ARGS[nfile]} --src_meshname $src_meshname"
+       echo "src_meshname,$src_meshname"
+       echo "SRC_EXTRA_ARGS[nfile],${SRC_EXTRA_ARGS[nfile]}"      
    fi
 
    nfile=nfile+1
@@ -337,9 +347,40 @@ case $hostname in
   ##UA-ocelote !add by Yang Song
   #==============================
   #login[0-9]* | r*) !login node for non-batch running
-  $hostname | r*) #HPC node for batch running
-  echo "UA-ocelote test"
-  . /cm/local/apps/environment-modules/4.0.0/Modules/init/sh
+  #(ocelote)* | r*) #HPC node for batch running
+  #echo "UA-ocelote test"
+  #. /cm/local/apps/environment-modules/4.0.0/Modules/init/sh
+  #if [ -z "$REGRID_PROC" ]; then
+  #   REGRID_PROC=28
+  #fi
+  #if [[ $REGRID_PROC > 1 ]]; then
+  #      mpi=openmpi
+  #else
+  #      mpi=uni
+  #fi
+  #echo "REGRID_PROC=$REGRID_PROC"
+  #export ESMFMKFILE=/home/u22/chopinsong/esmf/DEFAULTINSTALLDIR/lib/libg/Linux.gfortran.64.openmpi.default/esmf.mk
+  #echo "ESMFMKFILE=$ESMFMKFILE"
+  #export ESMFBIN_PATH=/home/u22/chopinsong/esmf/DEFAULTINSTALLDIR/bin
+  #echo "ESMF_NETCDF=$ESMF_NETCDF" 
+ 
+  #if [ -z "$ESMFBIN_PATH" ]; then
+  #   ESMFBIN_PATH=/home/u22/chopinsong/esmf/DEFAULTINSTALLDIR/bin
+  #   echo "ESMFBIN_PATH DEFINE=$ESMFBION_PATH"
+  #fi
+  #if [ -z "$MPIEXEC" ]; then
+     #MPIEXEC="mpiexec_mpt -np $REGRID_PROC"
+  #   MPIEXEC="mpirun -np $REGRID_PROC"
+  #   echo "MPIEXEC define=$MPIEXEC"
+  #fi
+  #;;
+  #==============================
+  ##UA-PUMA ! add by YangSong
+  #==============================
+  wentletrap* | r* )
+           
+  echo "UA-puma test"
+  . /opt/ohpc/admin/lmod/lmod/init/sh #revised by Yang Song 
   if [ -z "$REGRID_PROC" ]; then
      REGRID_PROC=28
   fi
@@ -349,21 +390,19 @@ case $hostname in
         mpi=uni
   fi
   echo "REGRID_PROC=$REGRID_PROC"
-  export ESMFMKFILE=/home/u22/chopinsong/esmf/DEFAULTINSTALLDIR/lib/libg/Linux.gfortran.64.openmpi.default/esmf.mk
+  export ESMFMKFILE=/home/u22/chopinsong/software/esmf-8.3.0/INSTALL/lib/libO/Linux.gfortran.64.openmpi.default/esmf.mk
   echo "ESMFMKFILE=$ESMFMKFILE"
-  export ESMFBIN_PATH=/home/u22/chopinsong/esmf/DEFAULTINSTALLDIR/bin
-  echo "ESMF_NETCDF=$ESMF_NETCDF" 
- 
+  export ESMFBIN_PATH=/home/u22/chopinsong/software/esmf-8.3.0/INSTALL/bin/binO
   if [ -z "$ESMFBIN_PATH" ]; then
-     ESMFBIN_PATH=/home/u22/chopinsong/esmf/DEFAULTINSTALLDIR/bin
+     ESMFBIN_PATH=/home/u22/chopinsong/software/esmf-8.3.0/INSTALL/bin/binO
      echo "ESMFBIN_PATH DEFINE=$ESMFBION_PATH"
   fi
   if [ -z "$MPIEXEC" ]; then
-     #MPIEXEC="mpiexec_mpt -np $REGRID_PROC"
      MPIEXEC="mpirun -np $REGRID_PROC"
      echo "MPIEXEC define=$MPIEXEC"
   fi
   ;;
+
 
   ##cheyenne
   cheyenne* | r* )
@@ -464,7 +503,7 @@ fi
 # batch file that calls this script interactively - you cannot submit
 # this script to the batch system
 
-interactive="NO" #add by Yang Song
+interactive="NO" #add by Yang Song to use mpirun
 if [ "$interactive" = "NO" ]; then
    echo "Running in batch mode using MPI"
    if [ -z "$MPIEXEC" ]; then
@@ -484,7 +523,7 @@ else
 fi
 
 #revised by Yang Song 
-ESMF_REGRID="$ESMFBIN_PATH/bing/Linux.gfortran.64.openmpi.default/ESMF_RegridWeightGen"
+ESMF_REGRID="$ESMFBIN_PATH/Linux.gfortran.64.openmpi.default/ESMF_RegridWeightGen"
 echo "esmf_regrid: $ESMF_REGRID"
 if [ ! -x "$ESMF_REGRID" ]; then
     echo "ESMF_RegridWeightGen does NOT exist in ESMF binary directory: $ESMFBIN_PATH\n"
@@ -525,6 +564,8 @@ until ((nfile>${#INGRID[*]})); do
    # most extreme large file support needed by either the source file
    # or the destination file.
    if [ "$DST_LRGFIL" = "netcdf4" ] || [ "${SRC_LRGFIL[nfile]}" = "netcdf4" ]; then
+       echo "DST_LRGFIL1 = $DST_LRGFIL"
+       echo "SRC_LRGFIL = ${SRC_LRGFIL[nfile]}"
        lrgfil="--netcdf4"
    elif [ "$DST_LRGFIL" = "64bit_offset" ] || [ "${SRC_LRGFIL[nfile]}" = "64bit_offset" ]; then
        lrgfil="--64bit_offset"

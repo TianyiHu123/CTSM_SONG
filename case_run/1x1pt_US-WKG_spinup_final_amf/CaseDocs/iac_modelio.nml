@@ -1,0 +1,13 @@
+&modelio
+  diri = "/groups/chopinsong/CTSM_projects/1x1pt_US-WKG_spinup_final_amf/bld/iac"
+  diro = "/groups/chopinsong/CTSM_projects/1x1pt_US-WKG_spinup_final_amf/run"
+  logfile = "iac.log.3935714.head1.cm.cluster.210502-200733"
+/
+&pio_inparm
+  pio_netcdf_format = "64bit_offset"
+  pio_numiotasks = -99
+  pio_rearranger = 1
+  pio_root = 1
+  pio_stride = 28
+  pio_typename = "netcdf"
+/

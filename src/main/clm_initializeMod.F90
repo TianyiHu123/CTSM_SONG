@@ -389,7 +389,6 @@ contains
     ! Initialize daylength from the previous time step (needed so prev_dayl can be set correctly)
     ! ------------------------------------------------------------------------
 
-    call t_startf('init_orbd')
 
     calday = get_curr_calday()
     call shr_orb_decl( calday, eccen, mvelpp, lambm0, obliqr, declin, eccf )
@@ -554,7 +553,7 @@ contains
     reset_dynbal_baselines_lake_columns = .false.
     write(iulog,*)'finidat',trim(finidat)
     write(iulog,*)'finidat_interp_source',trim(finidat_interp_source)
-    write(iulog,*)'nsrStartup',nsrStartup
+    write(iulog,*)'nsrStartup',nsrStartup,nsrContinue,nsrBranch,nsrest
     if (nsrest == nsrStartup) then
 
        if (finidat == ' ') then

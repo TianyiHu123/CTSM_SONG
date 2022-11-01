@@ -1,0 +1,137 @@
+2022-07-17 14:55:04: xmlchange success <command> ./xmlchange --force CLM_USRDAT_NAME=1x1pt_US-UMB  </command>
+ ---------------------------------------------------
+2022-07-17 14:55:05: xmlchange success <command> ./xmlchange --force DATM_CLMNCEP_YR_START=1999  </command>
+ ---------------------------------------------------
+2022-07-17 14:55:05: xmlchange success <command> ./xmlchange --force DATM_CLMNCEP_YR_END=2006  </command>
+ ---------------------------------------------------
+2022-07-17 14:55:05: xmlchange success <command> ./xmlchange --force MPILIB=mpi-serial  </command>
+ ---------------------------------------------------
+2022-07-17 14:55:05: xmlchange success <command> ./xmlchange --force ATM_DOMAIN_PATH=/groups/chopinsong/CTSM_projects/PTCLM/1x1pt_US-UMB  </command>
+ ---------------------------------------------------
+2022-07-17 14:55:05: xmlchange success <command> ./xmlchange --force LND_DOMAIN_PATH=/groups/chopinsong/CTSM_projects/PTCLM/1x1pt_US-UMB  </command>
+ ---------------------------------------------------
+2022-07-17 14:55:06: xmlchange success <command> ./xmlchange --force ATM_DOMAIN_FILE=domain.lnd.1x1pt_US-UMB_navy.220717.nc  </command>
+ ---------------------------------------------------
+2022-07-17 14:55:06: xmlchange success <command> ./xmlchange --force LND_DOMAIN_FILE=domain.lnd.1x1pt_US-UMB_navy.220717.nc  </command>
+ ---------------------------------------------------
+2022-07-17 14:55:06: xmlchange success <command> ./xmlchange --force --append CLM_BLDNML_OPTS=-mask navy -no-crop  </command>
+ ---------------------------------------------------
+2022-07-17 14:55:06: xmlchange success <command> ./xmlchange --force CALENDAR=GREGORIAN  </command>
+ ---------------------------------------------------
+2022-07-17 14:55:06: xmlchange success <command> ./xmlchange --force DOUT_S=FALSE  </command>
+ ---------------------------------------------------
+2022-07-17 14:55:06: xmlchange success <command> ./xmlchange --force ATM_NCPL=24  </command>
+ ---------------------------------------------------
+2022-07-17 14:55:07: xmlchange success <command> ./xmlchange --force RUN_STARTDATE=1999-01-01  </command>
+ ---------------------------------------------------
+2022-07-17 14:55:07: xmlchange success <command> ./xmlchange --force DATM_CLMNCEP_YR_ALIGN=1999  </command>
+ ---------------------------------------------------
+2022-07-17 14:55:07: xmlchange success <command> ./xmlchange --force DIN_LOC_ROOT=/xdisk/chopinsong/chopinsong/CTSM_inputdata  </command>
+ ---------------------------------------------------
+2022-07-17 14:55:07: xmlchange success <command> ./xmlchange --force DIN_LOC_ROOT_CLMFORC=/groups/chopinsong/CTSM_projects/PTCLM  </command>
+ ---------------------------------------------------
+2022-07-17 14:59:20: xmlchange success <command> ./xmlchange MPILIB=openmpi  </command>
+ ---------------------------------------------------
+2022-07-17 14:59:20: xmlchange success <command> ./xmlchange DEBUG=TRUE  </command>
+ ---------------------------------------------------
+2022-07-17 14:59:20: xmlchange success <command> ./xmlchange CLM_BLDNML_OPTS=-bgc bgc -mask navy -no-crop  </command>
+ ---------------------------------------------------
+2022-07-17 14:59:21: xmlchange success <command> ./xmlchange DATM_CLMNCEP_YR_START=1999  </command>
+ ---------------------------------------------------
+2022-07-17 14:59:21: xmlchange success <command> ./xmlchange DATM_CLMNCEP_YR_END=2006  </command>
+ ---------------------------------------------------
+2022-07-17 14:59:21: xmlchange success <command> ./xmlchange DATM_CLMNCEP_YR_ALIGN=1999  </command>
+ ---------------------------------------------------
+2022-07-17 14:59:21: xmlchange success <command> ./xmlchange ATM_NCPL=24  </command>
+ ---------------------------------------------------
+2022-07-17 14:59:21: xmlchange success <command> ./xmlchange JOB_WALLCLOCK_TIME=01:00:00  </command>
+ ---------------------------------------------------
+2022-07-17 14:59:21: xmlchange success <command> ./xmlchange CLM_ACCELERATED_SPINUP=on  </command>
+ ---------------------------------------------------
+2022-07-17 14:59:22: xmlchange success <command> ./xmlchange RUN_TYPE=startup  </command>
+ ---------------------------------------------------
+2022-07-17 14:59:22: xmlchange success <command> ./xmlchange RUN_STARTDATE=1999-01-01  </command>
+ ---------------------------------------------------
+2022-07-17 14:59:22: xmlchange success <command> ./xmlchange STOP_N=120  </command>
+ ---------------------------------------------------
+2022-07-17 14:59:22: xmlchange success <command> ./xmlchange STOP_OPTION=nyears  </command>
+ ---------------------------------------------------
+2022-07-17 14:59:22: xmlchange success <command> ./xmlchange TPROF_TOTAL=1  </command>
+ ---------------------------------------------------
+2022-07-17 14:59:22: xmlchange success <command> ./xmlchange HIST_OPTION=nyears  </command>
+ ---------------------------------------------------
+2022-07-17 14:59:23: xmlchange success <command> ./xmlchange HIST_N=50  </command>
+ ---------------------------------------------------
+2022-07-17 14:59:23: xmlchange success <command> ./xmlchange AVGHIST_OPTION=nyears  </command>
+ ---------------------------------------------------
+2022-07-17 14:59:23: xmlchange success <command> ./xmlchange AVGHIST_N=50  </command>
+ ---------------------------------------------------
+2022-07-17 14:59:48: case.setup starting 
+ ---------------------------------------------------
+2022-07-17 14:59:49: case.setup success 
+ ---------------------------------------------------
+2022-07-17 15:02:00: xmlchange success <command> ./xmlchange JOB_WALLCLOCK_TIME=01:00:00  </command>
+ ---------------------------------------------------
+2022-07-17 15:02:13: case.build starting 
+ ---------------------------------------------------
+2022-07-17 15:05:01: case.build error 
+ERROR: BUILD FAIL: clm.buildlib failed, cat /groups/chopinsong/CTSM_projects/1x1pt_US-UMB_spinup_testcase/bld/lnd.bldlog.220717-150213
+ ---------------------------------------------------
+2022-07-17 15:08:51: build.clean starting 
+ ---------------------------------------------------
+2022-07-17 15:08:54: build.clean success 
+ ---------------------------------------------------
+2022-07-17 15:09:02: build.clean starting 
+ ---------------------------------------------------
+2022-07-17 15:09:03: build.clean success 
+ ---------------------------------------------------
+2022-07-17 15:09:11: case.build starting 
+ ---------------------------------------------------
+2022-07-17 15:13:11: case.build error 
+ERROR: BUILD FAIL: clm.buildlib failed, cat /groups/chopinsong/CTSM_projects/1x1pt_US-UMB_spinup_testcase/bld/lnd.bldlog.220717-150911
+ ---------------------------------------------------
+2022-07-17 15:26:38: build.clean starting 
+ ---------------------------------------------------
+2022-07-17 15:26:42: build.clean success 
+ ---------------------------------------------------
+2022-07-17 15:26:46: case.build starting 
+ ---------------------------------------------------
+CESM version is ctsm5.1.dev020-1-g0af316e
+Processing externals description file : Externals.cfg
+Processing externals description file : Externals_CLM.cfg
+Processing externals description file : Externals_CISM.cfg
+Processing externals description file : .gitmodules
+Processing submodules description file : .gitmodules
+Processing externals description file : .gitmodules
+Processing submodules description file : .gitmodules
+Checking status of externals: clm, fates, ptclm, mosart, mizuroute, cime, rtm, cism, source_cism, cdeps, fox, cmeps, nems/lib/parallelio, nems/lib/genf90, doc-builder, 
+ M  ./cime
+        modified sandbox, on branch_tags/cime5.8.32_a02
+    ./cime/src/drivers/nuopc/
+        clean sandbox, on 76540383e4bd37142814812903fc2eed4a1b39e1
+    ./cime/src/drivers/nuopc/nems/lib/ParallelIO
+        clean sandbox, on pio2_4_4
+    ./cime/src/drivers/nuopc/nems/lib/genf90
+        clean sandbox, on genf90_140121
+    ./components/cdeps
+        clean sandbox, on 45b7a85823da1d187fe500d1be6e96bbcd1dff2e
+    ./components/cdeps/fox
+        clean sandbox, on 7b9488446b193192dd3f0378541e71099cb4e8a8
+    ./components/cism
+        clean sandbox, on cism2_1_69
+    ./components/cism/source_cism
+        clean sandbox, on f1a88d6bbe3bb5e2e8817f91aed6de87227f4bb7
+    ./components/mizuRoute
+        clean sandbox, on 34723c2e4df7caa16812770f8d53ebc83fa22360
+    ./components/mosart
+        clean sandbox, on mosart1_0_38
+    ./components/rtm
+        clean sandbox, on rtm1_0_73
+e-o ./doc/doc-builder
+        -, not checked out --> v1.0.5
+    ./src/fates
+        clean sandbox, on sci.1.30.0_api.8.0.0
+ M  ./tools/PTCLM
+        modified sandbox, on PTCLM2_20200121
+2022-07-17 15:31:49: case.build success 
+ ---------------------------------------------------

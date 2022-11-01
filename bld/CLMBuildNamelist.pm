@@ -1938,9 +1938,10 @@ sub setup_logic_create_crop_landunit {
   if ( &value_is_true($nl_flags->{'use_fates'}) && &value_is_true($nl->get_value($var)) ) {
      $log->fatal_error( "$var is true and yet use_fates is being set, which contradicts that (use_fates requires $var to be .false." );
   }
-  if ( (! &value_is_true($nl_flags->{'use_fates'})) && (! &value_is_true($nl->get_value($var))) ) {
-     $log->fatal_error( "$var is false which is ONLY allowed when FATES is being used" );
-  }
+#-------commented by Tianyihu for RainMan  
+#  if ( (! &value_is_true($nl_flags->{'use_fates'})) && (! &value_is_true($nl->get_value($var))) ) {
+#     $log->fatal_error( "$var is false which is ONLY allowed when FATES is being used" );
+#  }
 }
 
 #-------------------------------------------------------------------------------

@@ -1,0 +1,13 @@
+&modelio
+  diri = "/groups/chopinsong/CTSM_project/1x1pt_US-WKG_spinup_puma/bld/esp"
+  diro = "/groups/chopinsong/CTSM_project/1x1pt_US-WKG_spinup_puma/run"
+  logfile = "esp.log.210614-100746"
+/
+&pio_inparm
+  pio_netcdf_format = ""
+  pio_numiotasks = -99
+  pio_rearranger = -99
+  pio_root = -99
+  pio_stride = -99
+  pio_typename = "nothing"
+/

@@ -24,7 +24,7 @@
       <valid_values/>
       <desc>Override the batch submit command this job. Do not include executable or dependencies</desc>
     </entry>
-    <entry id="JOB_WALLCLOCK_TIME" value="05:00:00">
+    <entry id="JOB_WALLCLOCK_TIME" value="05H:00M:00S">
       <type>char</type>
       <valid_values/>
       <desc>The machine wallclock setting.  Default determined in

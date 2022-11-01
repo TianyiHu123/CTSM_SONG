@@ -1,0 +1,11 @@
+fsurdat = '/xdisk/chopinsong/tianyihu/PTCLM/mydatafile/1x1pt_US-WKG/surfdata_1x1pt_US-WKG_hist_78pfts_CMIP6_simyr2000_c210328.nc'
+hist_empty_htapes = .true.
+hist_fincl1 = 'GPP','ER','SR','TOTVEGC','TOTSOMC','TLAI','HTOP','AGNPP','BGNPP','TOTLITC'
+hist_fincl2 = 'GPP','ER','SR','TOTVEGC','TOTSOMC','TLAI','HTOP','AGNPP','BGNPP','TOTLITC'
+hist_fincl3 = 'TV','TSOI_10CM','H2OSOI','QFLX_EVAP_TOT','QVEGE','QVEGT','QSOIL'
+hist_fincl4 = 'TV','TSOI_10CM','H2OSOI','QFLX_EVAP_TOT','QVEGE','QVEGT','QSOIL'
+hist_fincl5 = 'QSOIL','QDRIP','QTOPSOIL','QINFL','CQOVER','QDRAI','QRUNOFF','QSOIL','RAIN_FROM_ATM'
+hist_dov2xy = .true., .false.,.true.,.false.,.true.
+hist_type2d_pertape = ' ', 'PFTS',' ', 'PFTS',' '
+hist_nhtfrq = -24,-24,-24,-24,-24
+hist_mfilt  = 365,365,365,365,365

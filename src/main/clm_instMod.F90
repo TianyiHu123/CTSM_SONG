@@ -261,7 +261,7 @@ contains
 
     ! Initialize vertical data components 
 
-    all initVertical(bounds,               &
+    call initVertical(bounds,               &
          glc_behavior, &
          snow_depth_col(begc:endc),              &
          urbanparams_inst%thick_wall(begl:endl), &

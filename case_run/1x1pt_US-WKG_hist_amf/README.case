@@ -1,0 +1,48 @@
+2021-04-30 18:03:37: ./create_newcase --user-mods-dir /xdisk/chopinsong/chopinsong/CTSM_inputdata/lnd/clm2/mydatafiles//1x1pt_US-WKG --case /home/u22/chopinsong/CTSM_SONG/case_run/1x1pt_US-WKG_hist_amf --res CLM_USRDAT --compset I1PtClm51SpRs --run-unsupported --mach UA-ocelote -q standard
+ ---------------------------------------------------
+2021-04-30 18:03:37: Compset longname is 2000_DATM%1PT_CLM51%SP_SICE_SOCN_SROF_SGLC_SWAV_SIAC_SESP
+ ---------------------------------------------------
+2021-04-30 18:03:37: Compset specification file is /home/u22/chopinsong/CTSM_SONG/cime_config/config_compsets.xml
+ ---------------------------------------------------
+2021-04-30 18:03:37: Pes     specification file is /home/u22/chopinsong/CTSM_SONG/cime_config/config_pes.xml
+ ---------------------------------------------------
+2021-04-30 18:03:37: Forcing is 1972-2004
+ ---------------------------------------------------
+2021-04-30 18:03:37: Using None coupler instances
+ ---------------------------------------------------
+2021-04-30 18:03:37: Component ATM is  Data driven ATM single point tower site data set 
+ ---------------------------------------------------
+2021-04-30 18:03:37: ATM_GRID is CLM_USRDAT
+ ---------------------------------------------------
+2021-04-30 18:03:37: Component LND is clm5.1:Satellite phenology:
+ ---------------------------------------------------
+2021-04-30 18:03:37: LND_GRID is CLM_USRDAT
+ ---------------------------------------------------
+2021-04-30 18:03:37: Component ICE is Stub ice component
+ ---------------------------------------------------
+2021-04-30 18:03:37: ICE_GRID is null
+ ---------------------------------------------------
+2021-04-30 18:03:37: Component OCN is Stub ocn component
+ ---------------------------------------------------
+2021-04-30 18:03:37: OCN_GRID is null
+ ---------------------------------------------------
+2021-04-30 18:03:37: Component ROF is Stub river component
+ ---------------------------------------------------
+2021-04-30 18:03:37: ROF_GRID is null
+ ---------------------------------------------------
+2021-04-30 18:03:37: Component GLC is Stub glacier (land ice) component
+ ---------------------------------------------------
+2021-04-30 18:03:37: GLC_GRID is null
+ ---------------------------------------------------
+2021-04-30 18:03:37: Component WAV is Stub wave component
+ ---------------------------------------------------
+2021-04-30 18:03:37: WAV_GRID is null
+ ---------------------------------------------------
+2021-04-30 18:03:37: Component IAC is Stub iac component
+ ---------------------------------------------------
+2021-04-30 18:03:37: IAC_GRID is null
+ ---------------------------------------------------
+2021-04-30 18:03:37: Component ESP is Stub external system processing (ESP) component
+ ---------------------------------------------------
+2021-04-30 18:03:37: ESP_GRID is None
+ ---------------------------------------------------

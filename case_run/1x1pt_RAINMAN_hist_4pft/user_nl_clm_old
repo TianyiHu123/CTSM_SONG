@@ -1,0 +1,22 @@
+! user_nl_clm namelist options written by PTCLMmkdata:
+! /var/spool/slurm/d/job1492676/slurm_script --ctsm_root /home/u32/tianyihu/CTSM_SONG -s RainManSR -d /xdisk/chopinsong/chopinsong/CTSM_inputdata --crop --map_gdate 210715 --mksurfdata_opts -urban_skip_abort_on_invalid_data_check --mydatadir=/groups/chopinsong/CTSM_tianyi/PTCLM/mydatafile/Rainman_4pftnocrop_aftran 
+ fsurdat = '/groups/chopinsong/CTSM_tianyi/PTCLM/mydatafile/Rainman_4pftnocrop_aftran/1x1pt_RainManSR/surfdata_1x1pt_RainManSR_hist_78pfts_CMIP6_simyr2000_c210715.nc'
+ hist_nhtfrq = 0
+ hist_mfilt  = 1200
+hist_empty_htapes = .true.
+hist_fincl1 = 'GPP:A','ER:A','SR:A','RR:A','TOTVEGC:A','TOTSOMC:A','TLAI:A','HTOP:A','AGNPP:A','BGNPP:A','TOTLITC:A','Vcmx25Z:A','Jmx25Z:A'
+hist_fincl2 = 'GPP:A','RR:A','TOTVEGC:A','TLAI:A','HTOP:A','AGNPP:A','BGNPP:A','CPOOL:A','PSNSUN_TO_CPOOL:A','PSNSHADE_TO_CPOOL:A'
+hist_fincl3 = 'TV:A','TSOI_10CM:A','H2OSOI:A','QFLX_EVAP_TOT:A','QVEGE:A','QVEGT:A','QSOIL:A'
+hist_fincl4 = 'TV:A','H2OSOI:A','QFLX_EVAP_TOT:A','QVEGE:A','QVEGT:A','QSOIL:A'
+hist_fincl5 = 'QSOIL:A','QDRIP:A','QTOPSOIL:A','QINFL:A','QOVER:A','QDRAI:A','QRUNOFF:A','RAIN_FROM_ATM:A','FGEV:A','FCTR:A'
+hist_fincl6 = 'ONSET_SWI','ONSET_FDD','TSOI:A','ONSET_GDD','ANNAVG_T2M','OFFSET_FDD','OFFSET_SWI','ONSET_GDDFLAG','ONSET_FLAG','OFFSET_FLAG','ONSET_COUNTER','OFFSET_COUNTER','DORMANT_FLAG','T10'
+hist_fincl7 = 'DAYL','SOILPSI:A'
+hist_dov2xy = .true., .false.,.true.,.false.,.true.,.false.,.true.
+hist_type1d_pertape = ' ', 'PFTS',' ', 'PFTS',' ','PFTS',' '
+hist_nhtfrq = -24,-24,-24,-24,-24,-24,-24
+hist_mfilt  = 1000,1000,1000,1000,1000,1000,1000
+use_init_interp = .true.
+create_crop_landunit=.false.
+use_fertilizer = .false.
+constrain_stress_deciduous_onset = .false.
+finidat='/home/u32/tianyihu/CTSM_SONG/case_run/1x1_Rainman_4pftnocrop_aftr_histS1/1x1_Rainman_4pftnocrop_hist.clm2.r.2019-11-01-00000.nc'

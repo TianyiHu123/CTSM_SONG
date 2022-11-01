@@ -1,0 +1,54 @@
+2021-06-14 11:08:49: case.setup starting 
+ ---------------------------------------------------
+2021-06-14 11:08:49: case.setup error 
+ERROR: module command /opt/ohpc/admin/lmod/lmod/libexec/lmod python load /opt/ohpc/pub/modulefiles/gnu8/8.3.0 /opt/ohpc/pub/moduledeps/gnu8/hdf5/1.10.5 /opt/ohpc/pub/moduledeps/gnu8/openmpi3/3.1.4 /opt/ohpc/pub/moduledeps/gnu8-openmpi3/netcdf/4.7.1 /opt/ohpc/pub/moduledeps/gnu8-openmpi3/netcdf-fortran/4.5.2 failed with message:
+/bin/sh: /opt/ohpc/admin/lmod/lmod/libexec/lmod: No such file or directory
+ ---------------------------------------------------
+2021-06-14 11:11:45: case.setup starting 
+ ---------------------------------------------------
+2021-06-14 11:11:53: case.setup error 
+ERROR: module command /opt/ohpc/admin/lmod/lmod/libexec/lmod python load /opt/ohpc/pub/modulefiles/gnu8/8.3.0 /opt/ohpc/pub/moduledeps/gnu8/hdf5/1.10.5 /opt/ohpc/pub/moduledeps/gnu8/openmpi3/3.1.4 /opt/ohpc/pub/moduledeps/gnu8-openmpi3/netcdf/4.7.1 /opt/ohpc/pub/moduledeps/gnu8-openmpi3/netcdf-fortran/4.5.2 failed with message:
+Lmod has detected the following error: The following module(s) are unknown: "/opt/ohpc/pub/modulefiles/gnu8/8.3.0"
+
+Please check the spelling or version number. Also try "module spider ..."
+It is also possible your cache file is out-of-date; it may help to try:
+  $ module --ignore-cache load "/opt/ohpc/pub/modulefiles/gnu8/8.3.0"
+
+Also make sure that all modulefiles written in TCL start with the string #%Module
+ ---------------------------------------------------
+2021-06-14 11:19:10: case.setup starting 
+ ---------------------------------------------------
+2021-06-14 11:19:13: case.setup error 
+ERROR: module command /opt/ohpc/admin/lmod/lmod/libexec/lmod python --ignore-cache load /opt/ohpc/pub/modulefiles/gnu8/8.3.0 failed with message:
+Lmod has detected the following error: The following module(s) are unknown: "/opt/ohpc/pub/modulefiles/gnu8/8.3.0"
+
+Please check the spelling or version number. Also try "module spider ..."
+It is also possible your cache file is out-of-date; it may help to try:
+  $ module --ignore-cache load "/opt/ohpc/pub/modulefiles/gnu8/8.3.0"
+
+Also make sure that all modulefiles written in TCL start with the string #%Module
+ ---------------------------------------------------
+2021-06-14 11:20:24: case.setup starting 
+ ---------------------------------------------------
+2021-06-14 11:20:31: case.setup error 
+ERROR: module command /opt/ohpc/admin/lmod/lmod/libexec/lmod python load /opt/ohpc/pub/moduledeps/gnu8/hdf5/1.10.5 /opt/ohpc/pub/moduledeps/gnu8/openmpi3/3.1.4 /opt/ohpc/pub/moduledeps/gnu8-openmpi3/netcdf/4.7.1 /opt/ohpc/pub/moduledeps/gnu8-openmpi3/netcdf-fortran/4.5.2 failed with message:
+Lmod has detected the following error: The following module(s) are unknown: "/opt/ohpc/pub/moduledeps/gnu8/hdf5/1.10.5"
+
+Please check the spelling or version number. Also try "module spider ..."
+It is also possible your cache file is out-of-date; it may help to try:
+  $ module --ignore-cache load "/opt/ohpc/pub/moduledeps/gnu8/hdf5/1.10.5"
+
+Also make sure that all modulefiles written in TCL start with the string #%Module
+ ---------------------------------------------------
+2021-06-14 11:40:16: case.setup starting 
+ ---------------------------------------------------
+2021-06-14 11:40:24: case.setup error 
+ERROR: module command /opt/ohpc/admin/lmod/lmod/libexec/lmod python load /opt/ohpc/pub/modulefiles/gnu8/8.3.0 /opt/ohpc/pub/moduledeps/gnu8/hdf5/1.10.5 /opt/ohpc/pub/moduledeps/gnu8/openmpi3/3.1.4 /opt/ohpc/pub/moduledeps/gnu8-openmpi3/netcdf/4.7.1 /opt/ohpc/pub/moduledeps/gnu8-openmpi3/netcdf-fortran/4.5.2 failed with message:
+Lmod has detected the following error: The following module(s) are unknown: "/opt/ohpc/pub/modulefiles/gnu8/8.3.0"
+
+Please check the spelling or version number. Also try "module spider ..."
+It is also possible your cache file is out-of-date; it may help to try:
+  $ module --ignore-cache load "/opt/ohpc/pub/modulefiles/gnu8/8.3.0"
+
+Also make sure that all modulefiles written in TCL start with the string #%Module
+ ---------------------------------------------------

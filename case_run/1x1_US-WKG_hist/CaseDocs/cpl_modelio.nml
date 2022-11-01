@@ -1,0 +1,13 @@
+&modelio
+  diri = "/groups/chopinsong/CTSM_tianyi/1x1_US-WKG_hist_amf/bld/cpl"
+  diro = "/groups/chopinsong/CTSM_tianyi/1x1_US-WKG_hist_amf/run"
+  logfile = "cpl.log.3918009.head1.cm.cluster.210419-112001"
+/
+&pio_inparm
+  pio_netcdf_format = "64bit_offset"
+  pio_numiotasks = -99
+  pio_rearranger = 1
+  pio_root = 1
+  pio_stride = 28
+  pio_typename = "netcdf"
+/

@@ -1,7 +1,7 @@
 &modelio
   diri = "/groups/chopinsong/CTSM_projects/1x1pt_US-UMB-spinup2/bld/ice"
   diro = "/groups/chopinsong/CTSM_projects/1x1pt_US-UMB-spinup2/run"
-  logfile = "ice.log.3881552.head1.cm.cluster.210321-004854"
+  logfile = "ice.log.210408-145653"
 /
 &pio_inparm
   pio_netcdf_format = "64bit_offset"

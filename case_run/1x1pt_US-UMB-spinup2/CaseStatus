@@ -271,3 +271,21 @@ See log file for details: /groups/chopinsong/CTSM_projects/1x1pt_US-UMB-spinup2/
  ---------------------------------------------------
 2021-03-21 02:59:44: case.run success 
  ---------------------------------------------------
+2021-04-08 14:02:56: build.clean starting 
+ ---------------------------------------------------
+2021-04-08 14:03:00: build.clean success 
+ ---------------------------------------------------
+2021-04-08 14:03:06: case.build starting 
+ ---------------------------------------------------
+2021-04-08 14:04:18: case.build error 
+ERROR: BUILD FAIL: clm.buildlib failed, cat /groups/chopinsong/CTSM_projects/1x1pt_US-UMB-spinup2/bld/lnd.bldlog.210408-140306
+ ---------------------------------------------------
+2021-04-08 14:56:44: build.clean starting 
+ ---------------------------------------------------
+2021-04-08 14:56:48: build.clean success 
+ ---------------------------------------------------
+2021-04-08 14:56:53: case.build starting 
+ ---------------------------------------------------
+2021-04-08 14:58:08: case.build error 
+ERROR: BUILD FAIL: clm.buildlib failed, cat /groups/chopinsong/CTSM_projects/1x1pt_US-UMB-spinup2/bld/lnd.bldlog.210408-145653
+ ---------------------------------------------------

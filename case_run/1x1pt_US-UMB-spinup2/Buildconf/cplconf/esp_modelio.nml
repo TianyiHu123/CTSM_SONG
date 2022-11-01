@@ -1,7 +1,7 @@
 &modelio
   diri = "/groups/chopinsong/CTSM_projects/1x1pt_US-UMB-spinup2/bld/esp"
   diro = "/groups/chopinsong/CTSM_projects/1x1pt_US-UMB-spinup2/run"
-  logfile = "esp.log.3881552.head1.cm.cluster.210321-004854"
+  logfile = "esp.log.210408-145653"
 /
 &pio_inparm
   pio_netcdf_format = ""

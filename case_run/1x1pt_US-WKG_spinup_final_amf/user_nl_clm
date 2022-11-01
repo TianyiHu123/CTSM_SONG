@@ -1,0 +1,13 @@
+! user_nl_clm namelist options written by PTCLMmkdata:
+! ./PTCLMmkdata --ctsm_root ../../ -s US-WKG -d /xdisk/chopinsong/chopinsong/CTSM_inputdata --map_gdate 210328 --mksurfdata_opts -urban_skip_abort_on_invalid_data_check --mydatadir=/xdisk/chopinsong/tianyihu/PTCLM/mydatafile/ --pftgrid --soilgrid 
+ fsurdat = '/xdisk/chopinsong/tianyihu/PTCLM/mydatafile/1x1pt_US-WKG/surfdata_1x1pt_US-WKG_hist_78pfts_CMIP6_simyr2000_c210328.nc'
+ hist_nhtfrq = 0,0
+ hist_mfilt  = 1440,1440
+ hist_fincl2 = 'PBOT','PSurf','QBOT','Q2M','RH','RH2M','TG','TSA','Tair','FSDS','SWdown','RAIN','Rainf','WIND','Wind'
+ finidat = "/home/u22/chopinsong/CTSM_SONG/case_run/1x1pt_US-WKG_spinup_final_amf/1x1pt_US-WKG_spinup_amf.clm2.r.2125-01-01-00000.nc" 
+hist_nhtfrq = 0,0
+hist_mfilt  = 1440,1440
+finidat='/home/u22/chopinsong/CTSM_SONG/case_run/1x1pt_US-WKG_hist_amf/1x1pt_US-WKG_spinup_final_amf.clm2.r.2125-01-01-00000.nc'
+hist_nhtfrq = 0,0
+hist_mfilt  = 1440,1440
+finidat='/home/u22/chopinsong/CTSM_SONG/case_run/1x1pt_US-WKG_spinup_final_amf/1x1pt_US-WKG_spinup_amf.clm2.r.2125-01-01-00000.nc'

@@ -16,9 +16,15 @@ begin
    ;
    ; Setup the namelist query script
    ;
-   csmdata  = getenv("CSMDATA");
-   clmroot  = getenv("CLM_ROOT");
+   ;csmdata  = getenv("CSMDATA");
+   csmdata = "/xdisk/chopinsong/chopinsong/CTSM_inputdata"
+   print("csmdata is "+csmdata);
+   ;clmroot  = getenv("CLM_ROOT");
+   clmroot = "/home/u22/chopinsong/CTSM_SONG"
+   print("clmroot is "+clmroot);
+   ;hgrid ="global";
    hgrid    = getenv("HGRID");          ; Get horizontal grid to use from env variable
+   print("HGRID is"+hgrid);
    querynml = "bld/queryDefaultNamelist.pl -silent -justvalue ";
    if ( .not. ismissing(csmdata) )then
       querynml = querynml+" -csmdata "+csmdata;

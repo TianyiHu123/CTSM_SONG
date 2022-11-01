@@ -90,7 +90,7 @@
       Reference case for hybrid or branch runs
     </desc>
     </entry>
-    <entry id="RUN_REFDATE" value="0001-01-01">
+    <entry id="RUN_REFDATE" value="1998-12-31">
       <type>char</type>
       <desc>
       Reference date for hybrid or branch runs (yyyy-mm-dd)
@@ -253,7 +253,7 @@
       timing tests.
     </desc>
     </entry>
-    <entry id="JOB_IDS" value="case.run:3881979.head1.cm.cluster">
+    <entry id="JOB_IDS" value="case.run:3906002.head1.cm.cluster">
       <type>char</type>
       <desc>List of job ids for most recent case.submit</desc>
     </entry>
@@ -1107,7 +1107,7 @@
       <valid_values>TRUE,FALSE</valid_values>
       <desc>determine if per ice thickness category fields are passed from ice to ocean - DO NOT EDIT (set by POP build-namelist)</desc>
     </entry>
-    <entry id="CCSM_BGC" value="none">
+    <entry id="CCSM_BGC" value="CO2A">
       <type>char</type>
       <valid_values>none,CO2A,CO2B,CO2C</valid_values>
       <desc>Activates additional CO2-related fields to be exchanged between components. Possible values are:
@@ -1497,7 +1497,7 @@ data (see cime issue #3653 -- https://github.com/ESMCI/cime/issues/3653).
       <type>char</type>
       <desc>CLM build-namelist options</desc>
     </entry>
-    <entry id="CLM_CO2_TYPE" value="constant">
+    <entry id="CLM_CO2_TYPE" value="diagnostic">
       <type>char</type>
       <valid_values>constant,diagnostic,prognostic</valid_values>
       <desc>Determines how CLM will determine where CO2 is set.

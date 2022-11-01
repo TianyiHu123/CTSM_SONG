@@ -33,7 +33,7 @@ begin
 ;=======================================================================;
 
 ; GLOBAL EXAMPLE
- caseid = "1x1pt_US-UMB-hist"
+ caseid = "1x1pt_US-WKG_spinup_amf"
  username = "chopinsong"
  annual_hist = True
  region = "SPT"              ; Global, Arctic, or SPT (single point)
@@ -82,8 +82,10 @@ begin
 
   if (annual_hist) then
     fls                       = systemfunc("ls " + data_dir + caseid+".clm?.h0.*-*-*-*"+".nc")
+    print("filename1:"+data_dir + caseid+".clm?.h0.*-*-*-*"+".nc")
   else
     fls                       = systemfunc("ls " + data_dir + caseid+".clm?.h0.*-*"+".nc")
+    print("filename2:"+data_dir + caseid+".clm?.h0.*-*"+".nc")
   end if
   flsdims                   = dimsizes(fls)
 

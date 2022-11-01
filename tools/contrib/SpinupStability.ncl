@@ -33,11 +33,11 @@ begin
 ;=======================================================================;
 
 ; GLOBAL EXAMPLE
- caseid = "1x1pt_US-UMB-spinup2"
+ caseid = "1x1pt_US-WKG_spinup_amf"
  username = "chopinsong"
- annual_hist = True
+ annual_hist = False
  region = "SPT"              ; Global, Arctic, or SPT (single point)
- subper = 1                    ; Subsampling period in years
+ subper = 20                   ; Subsampling period in years
 
 ; SPT (single point) EXAMPLE
 ;  caseid = "RainMANPTS_BgcCropCru"
@@ -198,12 +198,19 @@ begin
     units                     = "Pg C"
   end if
   secinyr                   = 60.*60.*24.*365.
+  print("lat="+lat)
+  print("lon="+lon)
+  print("landfrac="+landfrac)
+  print("aream="+aream)
+  print("landarea="+landarea)
 
 ; TOTECOSYSC
   if (region .eq. "SPT") then
     landareaC                 = conform_dims(dimsizes(totecosysc),landarea,(/1/)) ;(/1/))   ; conforming dimensions of landarea to totecosysc
+    print("landarea_SPT"+landarea)
   else
     landareaC                 = conform_dims(dimsizes(totecosysc),landarea,(/1,2/)) ; conforming dimensions of landarea to totecosysc
+    print("landarea_noSPT"+landarea)
   end if
   totecosysc_area           = totecosysc*landareaC                                ; correcting totecosysc for total land area
   totecosysc_Xg             = totecosysc_area*gtoXg                               ; g to Xg
