@@ -110,4 +110,4 @@ core.*
 Depends
 
 #temporal removing track
-/cime/src/drivers/nuopc
+/case_run/

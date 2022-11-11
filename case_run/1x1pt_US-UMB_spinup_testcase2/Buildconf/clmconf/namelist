@@ -1,9 +1,0 @@
-&comp_inparm 
-
- fsurdat = '/groups/chopinsong/CTSM_projects/PTCLM/1x1pt_US-UMB/surfdata_1x1pt_US-UMB_hist_78pfts_CMIP6_simyr2000_c220717.nc'
-
- hist_nhtfrq = 0
-
- hist_mfilt  = 1200
-
-/ 

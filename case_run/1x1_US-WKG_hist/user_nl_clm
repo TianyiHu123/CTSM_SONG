@@ -1,6 +1,0 @@
-! user_nl_clm namelist options written by PTCLMmkdata:
-! ./PTCLMmkdata --ctsm_root ../../ -s US-WKG -d /xdisk/chopinsong/chopinsong/CTSM_inputdata --map_gdate 210328 --mksurfdata_opts -urban_skip_abort_on_invalid_data_check --mydatadir=/xdisk/chopinsong/tianyihu/PTCLM/mydatafile/ --pftgrid --soilgrid 
- fsurdat = '/xdisk/chopinsong/tianyihu/PTCLM/mydatafile/1x1pt_US-WKG/surfdata_1x1pt_US-WKG_hist_78pfts_CMIP6_simyr2000_c210328.nc'
- hist_nhtfrq = 0
- hist_mfilt  = 1200
-finidat='/home/u32/tianyihu/CTSM_SONG/case_run/1x1_US-WKG_hist_amf/1x1_US-WKG_final_amf.clm2.r.2155-01-01-00000.nc'

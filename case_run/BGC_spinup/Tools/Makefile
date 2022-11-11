@@ -1,1 +1,0 @@
-/home/u22/chopinsong/CTSM_SONG/cime/scripts/Tools/Makefile
