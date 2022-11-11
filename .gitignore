@@ -108,3 +108,6 @@ core.*
 *.log !run.log
 *.pyc
 Depends
+
+#temporal removing track
+/cime/src/drivers/nuopc

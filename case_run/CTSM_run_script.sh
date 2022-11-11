@@ -80,9 +80,9 @@ export compset="I1PtClm50SpRs"
 # Project_folder: Folder of this Project Case in $CTSM/case_run
 # Case_folder: Folder of this case
 # CASE_SRC: Folder of Modified Source Code and other files needed
-export CASE_NAME="SRG_test2"
-export Project_folder="Bioclimate"
-export Run_folder="1x1pt_RainManSR"
+export CASE_NAME="Control_test2"
+export Project_folder="Biochar"
+export Run_folder="1x1pt_FtColl"
 export Case_folder="${CTSM_folder}/case_run/${Project_folder}/${Run_folder}"
 #(1)if using revised code from a specific case (e.g., specific code that implemented PSIImax-temperature
 # relationship, set case_revised_src==1; and then give the specific pathway where the case specific source code
@@ -100,42 +100,42 @@ fi
 
 #Surface_data: Pathway of surface data folder
 export Surface_data="${OUTPUT_folder}/PTCLM/mydatafile"
-export Surface_data_spinup="${Surface_data}/Rainman_srgpft/1x1pt_RainManSR"
-export Surface_data_final="${Surface_data}/Rainman_srgpft/1x1pt_RainManSR"
-export Surface_data_hist="${Surface_data}/Rainman_srgpft/1x1pt_RainManSR"
-export fsurf_data="surfdata_1x1pt_RainManSR_hist_78pfts_CMIP6_simyr2000_c211127.nc"
-export fatmdomain="domain.lnd.1x1pt_RainManSR_navy.211127.nc"
-export Forcing="/home/u32/tianyihu/data/Rainman/S1"
+export Surface_data_spinup="${Surface_data}/FtCol1/1x1pt_FtColl"
+export Surface_data_final="${Surface_data}/FtCol1/1x1pt_FtColl"
+export Surface_data_hist="${Surface_data}/FtCol1/1x1pt_FtColl"
+export fsurf_data="surfdata_1x1pt_FtCol1_hist_78pfts_CMIP6_simyr2000_c221107.nc"
+export fatmdomain="domain.lnd.1x1pt_FtColl_navy.221107.nc"
+export Forcing="/home/u8/sdwilson/data/FtCol1"
 
 #XML Options
-export RUN_STARTDATE_spinup="2009-01-01"
+export RUN_STARTDATE_spinup="2013-01-01"
 
 export STOP_N_spinup=1
 export RUN_TYPE_spinup=startup
 export STOP_OPTION_spinup=nyears
-export DATM_CLMNCEP_YR_START_spinup=2009
-export DATM_CLMNCEP_YR_END_spinup=2013
-export DATM_CLMNCEP_YR_ALIGN_spinup=2009
+export DATM_CLMNCEP_YR_START_spinup=2013
+export DATM_CLMNCEP_YR_END_spinup=2014
+export DATM_CLMNCEP_YR_ALIGN_spinup=2013
 export JOB_WALLCLOCK_TIME_spinup=00:20:00
 export walltime_spinup=00:20:00
 
-export RUN_STARTDATE_final="2009-01-01"
+export RUN_STARTDATE_final="2013-01-01"
 export STOP_OPTION_final=nyears
 export STOP_N_final=1
 export RUN_TYPE_final=startup
-export DATM_CLMNCEP_YR_START_final=2009
-export DATM_CLMNCEP_YR_END_final=2013
-export DATM_CLMNCEP_YR_ALIGN_final=2009
+export DATM_CLMNCEP_YR_START_final=2013
+export DATM_CLMNCEP_YR_END_final=2014
+export DATM_CLMNCEP_YR_ALIGN_final=2013
 export JOB_WALLCLOCK_TIME_final=00:20:00
 export walltime_final=00:20:00
 
-export RUN_STARTDATE_hist="2009-01-01"
+export RUN_STARTDATE_hist="2013-01-01"
 export STOP_OPTION_hist=nmonths
 export STOP_N_hist=1
 export RUN_TYPE_hist=startup
-export DATM_CLMNCEP_YR_START_hist=2009
-export DATM_CLMNCEP_YR_END_hist=2021
-export DATM_CLMNCEP_YR_ALIGN_hist=2009
+export DATM_CLMNCEP_YR_START_hist=2013
+export DATM_CLMNCEP_YR_END_hist=2014
+export DATM_CLMNCEP_YR_ALIGN_hist=2013
 export JOB_WALLCLOCK_TIME_hist=00:10:00
 export walltime_hist=00:10:00
 

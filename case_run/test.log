@@ -6,9 +6,10 @@ case_revised_src=0
 =================Setting env variable over====================
 
 ====================Create Case folder========================
+mkdir: created directory ‘/home/u22/chopinsong/CTSM_SONG/case_run/Biochar/1x1pt_FtColl’
 ==============================================================
 ==================Creating spinup case===========================
-create_newcase --user-mods-dir /groups/chopinsong/CTSM_projects/PTCLM/mydatafile/Rainman_srgpft/1x1pt_RainManSR --case /home/u22/chopinsong/CTSM_SONG/case_run/Bioclimate/1x1pt_RainManSR/1x1_SRG_test2_spinup     --compset I1PtClm50SpRs --res CLM_USRDAT --machine UA-puma -q standard
+create_newcase --user-mods-dir /groups/chopinsong/CTSM_projects/PTCLM/mydatafile/FtCol1/1x1pt_FtColl --case /home/u22/chopinsong/CTSM_SONG/case_run/Biochar/1x1pt_FtColl/1x1_Control_test2_spinup     --compset I1PtClm50SpRs --res CLM_USRDAT --machine UA-puma -q standard
 Compset longname is 2000_DATM%1PT_CLM50%SP_SICE_SOCN_SROF_SGLC_SWAV
 Compset specification file is /home/u22/chopinsong/CTSM_SONG/cime_config/config_compsets.xml
 Automatically adding SIAC to compset
@@ -40,16 +41,19 @@ Pes comments: none
  Components in compset are: ['datm', 'clm', 'sice', 'socn', 'srof', 'sglc', 'swav', 'siac', 'sesp'] 
 Using project from config_machines.xml: none
 No charge_account info available, using value from PROJECT
-cesm model version found: ctsm5.1.dev020-1-g0af316e
+cesm model version found: ctsm5.1.dev020-5-gaecf40a
 Batch_system_type is slurm
 job is case.run USER_REQUESTED_WALLTIME None USER_REQUESTED_QUEUE standard WALLTIME_FORMAT %HH:%MM:%SS
 job is case.st_archive USER_REQUESTED_WALLTIME None USER_REQUESTED_QUEUE None WALLTIME_FORMAT %HH:%MM:%SS
- Creating Case directory /home/u22/chopinsong/CTSM_SONG/case_run/Bioclimate/1x1pt_RainManSR/1x1_SRG_test2_spinup
-Adding user mods directory /groups/chopinsong/CTSM_projects/PTCLM/mydatafile/Rainman_srgpft/1x1pt_RainManSR
+ Creating Case directory /home/u22/chopinsong/CTSM_SONG/case_run/Biochar/1x1pt_FtColl/1x1_Control_test2_spinup
+Adding user mods directory /groups/chopinsong/CTSM_projects/PTCLM/mydatafile/FtCol1/1x1pt_FtColl
+Adding SourceMod to case /home/u22/chopinsong/CTSM_SONG/case_run/Biochar/1x1pt_FtColl/1x1_Control_test2_spinup/SourceMods/src.datm/namelist_defaults_datm.xml
+RUN: /home/u22/chopinsong/CTSM_SONG/case_run/Biochar/1x1pt_FtColl/1x1_Control_test2_spinup/shell_commands
+FROM: /home/u22/chopinsong/CTSM_SONG/case_run/Biochar/1x1pt_FtColl/1x1_Control_test2_spinup
 =====================Copy Source Code to each case======================
 ========================================================================
 ==================Creating final case===========================
-create_newcase --user-mods-dir /groups/chopinsong/CTSM_projects/PTCLM/mydatafile/Rainman_srgpft/1x1pt_RainManSR --case /home/u22/chopinsong/CTSM_SONG/case_run/Bioclimate/1x1pt_RainManSR/1x1_SRG_test2_final     --compset I1PtClm50SpRs --res CLM_USRDAT --machine UA-puma -q standard
+create_newcase --user-mods-dir /groups/chopinsong/CTSM_projects/PTCLM/mydatafile/FtCol1/1x1pt_FtColl --case /home/u22/chopinsong/CTSM_SONG/case_run/Biochar/1x1pt_FtColl/1x1_Control_test2_final     --compset I1PtClm50SpRs --res CLM_USRDAT --machine UA-puma -q standard
 Compset longname is 2000_DATM%1PT_CLM50%SP_SICE_SOCN_SROF_SGLC_SWAV
 Compset specification file is /home/u22/chopinsong/CTSM_SONG/cime_config/config_compsets.xml
 Automatically adding SIAC to compset
@@ -81,16 +85,19 @@ Pes comments: none
  Components in compset are: ['datm', 'clm', 'sice', 'socn', 'srof', 'sglc', 'swav', 'siac', 'sesp'] 
 Using project from config_machines.xml: none
 No charge_account info available, using value from PROJECT
-cesm model version found: ctsm5.1.dev020-1-g0af316e
+cesm model version found: ctsm5.1.dev020-5-gaecf40a
 Batch_system_type is slurm
 job is case.run USER_REQUESTED_WALLTIME None USER_REQUESTED_QUEUE standard WALLTIME_FORMAT %HH:%MM:%SS
 job is case.st_archive USER_REQUESTED_WALLTIME None USER_REQUESTED_QUEUE None WALLTIME_FORMAT %HH:%MM:%SS
- Creating Case directory /home/u22/chopinsong/CTSM_SONG/case_run/Bioclimate/1x1pt_RainManSR/1x1_SRG_test2_final
-Adding user mods directory /groups/chopinsong/CTSM_projects/PTCLM/mydatafile/Rainman_srgpft/1x1pt_RainManSR
+ Creating Case directory /home/u22/chopinsong/CTSM_SONG/case_run/Biochar/1x1pt_FtColl/1x1_Control_test2_final
+Adding user mods directory /groups/chopinsong/CTSM_projects/PTCLM/mydatafile/FtCol1/1x1pt_FtColl
+Adding SourceMod to case /home/u22/chopinsong/CTSM_SONG/case_run/Biochar/1x1pt_FtColl/1x1_Control_test2_final/SourceMods/src.datm/namelist_defaults_datm.xml
+RUN: /home/u22/chopinsong/CTSM_SONG/case_run/Biochar/1x1pt_FtColl/1x1_Control_test2_final/shell_commands
+FROM: /home/u22/chopinsong/CTSM_SONG/case_run/Biochar/1x1pt_FtColl/1x1_Control_test2_final
 =====================Copy Source Code to each case======================
 ========================================================================
 ==================Creating hist case===========================
-create_newcase --user-mods-dir /groups/chopinsong/CTSM_projects/PTCLM/mydatafile/Rainman_srgpft/1x1pt_RainManSR --case /home/u22/chopinsong/CTSM_SONG/case_run/Bioclimate/1x1pt_RainManSR/1x1_SRG_test2_hist     --compset I1PtClm50SpRs --res CLM_USRDAT --machine UA-puma -q standard
+create_newcase --user-mods-dir /groups/chopinsong/CTSM_projects/PTCLM/mydatafile/FtCol1/1x1pt_FtColl --case /home/u22/chopinsong/CTSM_SONG/case_run/Biochar/1x1pt_FtColl/1x1_Control_test2_hist     --compset I1PtClm50SpRs --res CLM_USRDAT --machine UA-puma -q standard
 Compset longname is 2000_DATM%1PT_CLM50%SP_SICE_SOCN_SROF_SGLC_SWAV
 Compset specification file is /home/u22/chopinsong/CTSM_SONG/cime_config/config_compsets.xml
 Automatically adding SIAC to compset
@@ -122,16 +129,19 @@ Pes comments: none
  Components in compset are: ['datm', 'clm', 'sice', 'socn', 'srof', 'sglc', 'swav', 'siac', 'sesp'] 
 Using project from config_machines.xml: none
 No charge_account info available, using value from PROJECT
-cesm model version found: ctsm5.1.dev020-1-g0af316e
+cesm model version found: ctsm5.1.dev020-5-gaecf40a
 Batch_system_type is slurm
 job is case.run USER_REQUESTED_WALLTIME None USER_REQUESTED_QUEUE standard WALLTIME_FORMAT %HH:%MM:%SS
 job is case.st_archive USER_REQUESTED_WALLTIME None USER_REQUESTED_QUEUE None WALLTIME_FORMAT %HH:%MM:%SS
- Creating Case directory /home/u22/chopinsong/CTSM_SONG/case_run/Bioclimate/1x1pt_RainManSR/1x1_SRG_test2_hist
-Adding user mods directory /groups/chopinsong/CTSM_projects/PTCLM/mydatafile/Rainman_srgpft/1x1pt_RainManSR
+ Creating Case directory /home/u22/chopinsong/CTSM_SONG/case_run/Biochar/1x1pt_FtColl/1x1_Control_test2_hist
+Adding user mods directory /groups/chopinsong/CTSM_projects/PTCLM/mydatafile/FtCol1/1x1pt_FtColl
+Adding SourceMod to case /home/u22/chopinsong/CTSM_SONG/case_run/Biochar/1x1pt_FtColl/1x1_Control_test2_hist/SourceMods/src.datm/namelist_defaults_datm.xml
+RUN: /home/u22/chopinsong/CTSM_SONG/case_run/Biochar/1x1pt_FtColl/1x1_Control_test2_hist/shell_commands
+FROM: /home/u22/chopinsong/CTSM_SONG/case_run/Biochar/1x1pt_FtColl/1x1_Control_test2_hist
 =====================Copy Source Code to each case======================
 ========================================================================
 ======================Go to accelerated spinup case=========================
-/home/u22/chopinsong/CTSM_SONG/case_run/Bioclimate/1x1pt_RainManSR/1x1_SRG_test2_spinup
+/home/u22/chopinsong/CTSM_SONG/case_run/Biochar/1x1pt_FtColl/1x1_Control_test2_spinup
 ======================Accelerated spinup case set up=========================
 Setting Environment PNetCDF=/opt/ohpc/pub/libs/gnu8/openmpi3/pnetcdf/1.12.0
 Setting Environment PNETCDF=/opt/ohpc/pub/libs/gnu8/openmpi3/pnetcdf/1.12.0
@@ -176,11 +186,12 @@ Job size: 0
 All job finished
 =======================Accelerated spinup JOB Successed==========================
 ====================== Go to final spinup case============================
-/home/u22/chopinsong/CTSM_SONG/case_run/Bioclimate/1x1pt_RainManSR/1x1_SRG_test2_final
+/home/u22/chopinsong/CTSM_SONG/case_run/Biochar/1x1pt_FtColl/1x1_Control_test2_final
 
 ================Final spinup case build namelist setting===========
 ====================Go to historical run=======================
-/home/u22/chopinsong/CTSM_SONG/case_run/Bioclimate/1x1pt_RainManSR/1x1_SRG_test2_hist
+/home/u22/chopinsong/CTSM_SONG/case_run/Biochar/1x1pt_FtColl/1x1_Control_test2_hist
 
 =====================Historical build case namelist setting======================
+‘/home/u22/chopinsong/CTSM_SONG/case_run/datm.streams.txt.co2tseries’ -> ‘//groups/chopinsong/CTSM_projects/Biochar/1x1pt_FtColl/Control_test2/1x1_Control_test2_hist/run/’
 ====================Finish All Three Cases======================
