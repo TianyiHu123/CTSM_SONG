@@ -1045,10 +1045,10 @@ contains
     rDateIn = dDateIn + secIn/spd                 ! dDateIn + fraction of a day
 
     if(strm%nFiles>1)then
-      write(300000,*) mDateIn,strm%nFiles, yrFirst,yrAlign,mYear,nYears,dYear,dDateIn, rDateIn,dDateF, dDateL
+      !write(300000,*) mDateIn,strm%nFiles, yrFirst,yrAlign,mYear,nYears,dYear,dDateIn, rDateIn,dDateF, dDateL
     endif
     if(strm%yearAlign ==1750)then
-      write(300001,*) mDateIn,strm%nFiles,yrFirst,yrAlign,mYear,nYears,dYear,dDateIn, rDateIn,dDateF, dDateL
+      !write(300001,*) mDateIn,strm%nFiles,yrFirst,yrAlign,mYear,nYears,dYear,dDateIn, rDateIn,dDateF, dDateL
     endif
 
        write(s_logunit,*) 'tcx fbd1 ',mYear,dYear,dDateIn,rDateIn
@@ -1115,10 +1115,10 @@ contains
        write(s_logunit,*) 'tcx fbd3 ',rDateIn,rDatelvd,rDategvd,k,n
        call shr_sys_flush(s_logunit)
     if(strm%nFiles>1)then
-      write(300002,*) mDateIn,rDateIn,rDatelvd,rDategvd,k,n,strm%found_lvd,strm%found_gvd
+      !write(300002,*) mDateIn,rDateIn,rDatelvd,rDategvd,k,n,strm%found_lvd,strm%found_gvd
     endif
     if(strm%yearAlign ==1750)then
-      write(300003,*) mDateIn,rDateIn,rDatelvd,rDategvd,k,n,strm%found_lvd,strm%found_gvd
+      !write(300003,*) mDateIn,rDateIn,rDatelvd,rDategvd,k,n,strm%found_lvd,strm%found_gvd
     endif
     !-----------------------------------------------------------
     ! dateIn < rDatelvd

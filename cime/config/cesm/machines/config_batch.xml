@@ -209,12 +209,12 @@
     <directives>
       <directive>--account=chopinsong</directive>
       <directive>--nodes={{ num_nodes }}</directive>
-      <directive>--ntasks-per-cpu={{ tasks_per_node }}</directive>
+      <directive>--ntasks-per-node={{ tasks_per_node }}</directive>
       <directive>--mem-per-cpu={{ total_tasks }}gb</directive>
     </directives>
     <queues>
       <queue walltimemax="04:00:00" strict="true" nodemin="1"  nodemax="400">windfall</queue>
-      <queue walltimemax="04:00:00" strict="true" nodemin="1"  nodemax="348" default="true">standard</queue>
+      <queue walltimemax="04:00:00" strict="true" nodemin="1"  nodemax="236" default="true">standard</queue>
       <queue walltimemax="00:10:00" strict="true" nodemin="1"  nodemax="2">debug</queue>
       <queue walltimemax="12:00:00" strict="true" nodemin="1"  nodemax="52">high_priority</queue>
       <queue walltimemax="12:00:00" strict="true" nodemin="1"  nodemax="348">qualified</queue>

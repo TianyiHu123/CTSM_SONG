@@ -1018,9 +1018,9 @@ CONTAINS
           a2x%rAttr(krc,n) = max(0.0_R8, a2x%rAttr(krc,n)*(         frac) )
           a2x%rAttr(krl,n) = max(0.0_R8, a2x%rAttr(krl,n)*(         frac) )
 
-          write(300007,*)CurrentYMD,CurrentTOD,lsize,n,a2x%rAttr(kptem,n),a2x%rAttr(ksc,n),a2x%rAttr(ksl,n),a2x%rAttr(krc,n),a2x%rAttr(krl,n),&
-          a2x%rAttr(kshum,n),a2x%rAttr(kswndr,n),a2x%rAttr(kswvdr,n),a2x%rAttr(kswndf,n),a2x%rAttr(kswvdf,n),a2x%rAttr(klwdn,n),a2x%rAttr(ku,n),&
-          a2x%rAttr(kv,n)                
+          !write(300007,*)CurrentYMD,CurrentTOD,lsize,n,a2x%rAttr(kptem,n),a2x%rAttr(ksc,n),a2x%rAttr(ksl,n),a2x%rAttr(krc,n),a2x%rAttr(krl,n),&
+          !a2x%rAttr(kshum,n),a2x%rAttr(kswndr,n),a2x%rAttr(kswvdr,n),a2x%rAttr(kswndf,n),a2x%rAttr(kswvdf,n),a2x%rAttr(klwdn,n),a2x%rAttr(ku,n),&
+          !a2x%rAttr(kv,n)                
        enddo
 
     end select

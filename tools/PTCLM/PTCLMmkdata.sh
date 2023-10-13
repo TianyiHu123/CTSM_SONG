@@ -6,9 +6,9 @@ cd /home/u22/chopinsong/CTSM_SONG/tools/PTCLM
 export CTSMDATA="/xdisk/chopinsong/chopinsong/CTSM_inputdata"
 export CTSM_ROOT="/home/u22/chopinsong/CTSM_SONG"
 export NCARG_ROOT="/opt/ohpc/pub/apps/ncl_ncarg/6.6.2/"
-export outputdatapath="/groups/chopinsong/CTSM_projects/PTCLM"
-export sitename='US-UMB'
-export datagdate=221028
+export outputdatapath="/xdisk/chopinsong/chopinsong/PTCLM"
+export sitename='US-Ho1'
+export datagdate=221207
 
 ##=======example 1: extract pft and soil information from global data + general crop + allow no urban data check case=======================
 #./PTCLMsublist --ctsm_root=${CTSM_ROOT} -l $sitename -d $CTSMDATA --account=chopinsong --mach=$machine -o "--map_gdate $datagdate --mksurfdata_opts -urban_skip_abort_on_invalid_data_check --no-crop --pftgrid --soilgrid --mydatadir=$outputdatapath"
