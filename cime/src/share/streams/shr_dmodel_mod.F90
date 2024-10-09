@@ -1508,6 +1508,7 @@ CONTAINS
              n = n + 1
              Xdst(i,j) = AVg%rAttr(nlon,n)
              Ydst(i,j) = AVg%rAttr(nlat,n)
+             !write(logunit,*) 'test_yangsong',j,i,n,Xdst(i,j),Ydst(i,j),nlon,nlat,nygD,nxgD
              if (abs(AVg%rAttr(nmsk,n)) < 0.5_R8) Mdst(i,j) = 0
           enddo
        enddo
@@ -1519,6 +1520,7 @@ CONTAINS
     !--- set map ---
 
     if (my_task == master_task) then
+       !write(logunit,*) "test2_yangsong",trim(name),trim(type),trim(algo),trim(mask),trim(vect)
        call shr_map_mapSet(shrmap,Xsrc,Ysrc,Msrc,Xdst,Ydst,Mdst, &
             trim(name),trim(type),trim(algo),trim(mask),trim(vect))
        deallocate(Xsrc,Ysrc,Msrc)

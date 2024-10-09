@@ -4,7 +4,6 @@
 #                                                  Aug/5/2010
 #
 # Convert the transition years files to landuse_timeseries text files.
-#
 use Cwd;
 use strict;
 use English;
@@ -18,7 +17,7 @@ my $maxlen    = 125;
 my $numharv   = 5;
 my $numgraz   = 1;
 my $nbreak    = 5*2;
-my $numarray  = 1 + $nbreak + $numharv + $numgraz + 2 - 1;
+my $numarray  = 1 + $nbreak + $numharv + $numgraz + 2 - 1 ;
 my @hd_pftarr;
 my @hd_hrvarr;
 my @hd_grzarr;
@@ -31,7 +30,7 @@ sub parse_header {
 
   my @harray    = split( /,/, $header );
   if ( $#harray != $numarray ) {
-     die "** Number of elements in line is incorrect: $#harray should be: $numarray\n";
+     die "** Number of elements in line is incorrect 2: $#harray should be: $numarray\n";
   }
   if ( (my $hyear = shift( @harray )) ne "trans_year" ) {
      die "** First header element is NOT trans_year as expected: $hyear\n";
@@ -75,7 +74,8 @@ sub parse_pft {
        }
        if ( ! defined($endit) ) { $frcline   .= $pftarray[$i]; }
        $sum     = $sum + $pftarray[$i];
-       if ( $pftarray[$j] < 0 || $pftarray[$j] > 16 ) {
+       #revised by Yang Song: changing from 16 PFTs to 78 PFTS      
+       if ( $pftarray[$j] < 0 || $pftarray[$j] > 78 ) {
           die "** PFT index is out of range: $pftarray[$j]\n";
        }
        $expect = "pft_c$n";
@@ -183,7 +183,7 @@ my $year      = undef;
 while( my $line = <$fh> ) {
    my @array   = split( /,/, $line );
    if ( $#array != $numarray ) {
-      die "** Number of elements in line is incorrect: $#array\n";
+      die "** Number of elements in line is incorrect 1: $#array\n";
    }
    $year    = shift( @array );
    #

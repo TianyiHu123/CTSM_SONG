@@ -13,6 +13,7 @@ program mksurfdat
 !
 ! !USES:
     use shr_kind_mod       , only : r8 => shr_kind_r8, r4 => shr_kind_r4
+    use shr_sys_mod     , only : shr_sys_flush
     use fileutils          , only : opnfil, getavu
     use mklaiMod           , only : mklai
     use mkpctPftTypeMod    , only : pct_pft_type, get_pct_p2l_array, get_pct_l2g_array, update_max_array
@@ -80,7 +81,11 @@ program mksurfdat
     character(len=256) :: fdyndat           ! dynamic landuse data file name
     character(len=256) :: fname             ! generic filename
     character(len=256) :: fhrvname          ! generic harvest filename
+    character(len=256) :: line              ! full land use string add by YangSong
+    character(len=256)   :: year_str          ! string of year add by YangSong
+    character(len=4)   :: year_str2
     character(len=256) :: string            ! string read in
+    INTEGER  :: idx,i                         ! the position of the last ">" add by Yang Song
     integer  :: t1                          ! timer
     real(r8),parameter :: p5  = 0.5_r8      ! constant
     real(r8),parameter :: p25 = 0.25_r8     ! constant
@@ -1128,33 +1133,93 @@ program mksurfdat
        ! Read in each dynamic pft landuse dataset
 
        nfdyn = getavu(); call opnfil (mksrf_fdynuse, nfdyn, 'f')
-
+       write(6,*) "test1_landuse", mksrf_fdynuse, nfdyn      
        pctnatpft_max = pctnatpft
        pctcft_max = pctcft
-
+       write(6,*) "test2_landuse"
        ntim = 0
        do 
           ! Read input pft data
-           read(nfdyn, '(A195,1x,I4)', iostat=ier) string, year
-          if (ier /= 0) exit
-          !
+           !read(nfdyn, '(A195,1x,I4)', iostat=ier) string, year
+           !===================================================================
+           !Origininal code is not flexible in format to
+           !read text file, and ouput 0 year. The code is improved by Yang Song
+           !to enable reading strings with different length and split year and
+           !crop management informaiton 
+           !====================================================================
+           read(nfdyn, '(A)',iostat=ier) line
+           write(6,*) "test3_line=",line 
+           if (ier /= 0) exit
+        
+           idx=0
+           do i=LEN_TRIM(line), 1, -1
+              if(line(i:i) == '>')then
+                  idx = i
+                  exit
+              endif
+           enddo           
+
+           string=line(1:idx)
+           year_str=trim(line(idx+1:))
+           idx=0
+           do i=1, LEN_TRIM(year_str), 1
+              if(year_str(i:i) >= "0".and.year_str(i:i)<='9' )then
+                  idx = i
+                  exit
+              endif
+           enddo
+           year_str2=year_str(idx:(idx+3))
+
+           WRITE(6,*)'YEAR_str2=',year_str2,'string=',string
+           read(year_str2,*) year
+           
           ! If pft fraction override is set, than intrepret string as PFT and harvesting override values
           !
           if ( all_veg )then
              fname = ' '
              fhrvname  = ' '
+             write(6,*) "test3_landuse:in the loop of all_veg:mkfpt_parse_oride"
              call mkpft_parse_oride(string)
+             write(6,*) "test3_landuse:in the loop of all_veg:mkharvest_parse_oride"
              call mkharvest_parse_oride(string)
 	     write(6, '(a, i4, a)') 'PFT and harvesting values for year ', year, ' :'
              write(6, '(a, a)') '    ', trim(string)
-          !
           ! Otherwise intrepret string as a filename with PFT and harvesting values in it
           !
           else
              fname = string
 	     write(6,*)'input pft dynamic dataset for year ', year, ' is : ', trim(fname)
              
-             read(nfdyn, '(A195,1x,I4)', iostat=ier) fhrvname, year2
+             !read(nfdyn, '(A195,1x,I4)', iostat=ier) fhrvname, year2
+             !=========================================================
+             !The following code is improved by Yang Song for flexiblly reading
+             !string and split year number and crop management string
+             !===============================================================
+             read(nfdyn, '(A)',iostat=ier) line
+             write(6,*) "test3_line(not_all_veg)=",line
+             if (ier /= 0) exit
+
+             idx=0
+             do i=LEN_TRIM(line), 1, -1
+               if(line(i:i) == '>')then
+                   idx = i
+                   exit
+               endif
+             enddo
+
+             fhrvname=line(1:idx)
+             year_str=trim(line(idx+1:))
+           
+             idx=0
+             do i=1, LEN_TRIM(year_str), 1
+                if(year_str(i:i) >= "0".and.year_str(i:i)<='9' )then
+                    idx = i
+                    exit
+                endif
+             enddo
+             year_str2=year_str(idx:(idx+3))
+             read(year_str2,*) year2
+
              if ( year2 /= year ) then
                 write(6,*) subname, ' error: year for harvest not equal to year for PFT files'
                 call abort()
@@ -1163,12 +1228,12 @@ program mksurfdat
           ntim = ntim + 1
 
           ! Create pctpft data at model resolution
-          
+           write(6,*) "test4_landuse:before mkpft" 
           call mkpft(ldomain, mapfname=map_fpft, fpft=fname, &
                ndiag=ndiag, pctlnd_o=pctlnd_pft_dyn, pctnatpft_o=pctnatpft, pctcft_o=pctcft )
 
           ! Create harvesting data at model resolution
-
+           write(6,*) "test5_landuse:before mkharvest" 
           call mkharvest( ldomain, mapfname=map_fharvest, datfname=fhrvname, &
                ndiag=ndiag, harvdata=harvdata )
 
@@ -1206,7 +1271,7 @@ program mksurfdat
           if (num_cft > 0) then
              call check_ret(nf_inq_varid(ncid, 'PCT_CFT', varid), subname)
              call ncd_put_time_slice(ncid, varid, ntim, get_pct_p2l_array(pctcft))
-          end if
+         end if
 
           call harvdata%getFieldsIdx( harvind1D, harvind2D )
           do k = 1, harvdata%num1Dfields()

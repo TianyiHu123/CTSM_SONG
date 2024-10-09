@@ -32,7 +32,7 @@ class batchque:
                'cheyenne'   :"-l select=3:ncpus=1:mpiprocs=1:mem=109GB -q regular -V -m ae -j oe ", \
                'edison'     :"-l nodes=1:ppn=1 -q regular -V -m ae -j oe ", \
                'UA-ocelote' :"-l select=1:ncpus=28:mem=168gb -q standard ",
-	       'UA-puma'    :"--nodes=1 --ntasks=28 --mem-per-cpu=4gb --partition=standard" }
+	       'UA-puma'    :"--nodes=1 --ntasks=36 --mem-per-cpu=5gb --partition=standard" }
    # batch submission command
    bsub      = { 'yellowstone':"bsub",   'cheyenne':"qsub"         , 'edison':"qsub"	,'UA-ocelote':"qsub", 'UA-puma':"sbatch " }
    # Option to give file for standard output

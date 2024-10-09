@@ -541,7 +541,7 @@ EOF
      if ( ("-" eq substr($sim_year, 4, 1)) || ("-" eq substr($sim_year, 3, 1)) ) {
        # range of years for transient run
        if ( ! $definition->is_valid_value( "sim_year_range", "'$sim_year'" ) ) {
-         print "** Invalid simulation simulation year range: $sim_year\n";
+         print "** Invalid simulation simulation year range: $sim_year, definition: $definition\n";
          usage();
        }
      } else {

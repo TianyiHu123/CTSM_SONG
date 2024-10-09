@@ -1,8 +1,9 @@
 ; NCL script
 ; SpinupStability_v8.ncl
 ; Script to examine stability of spinup simulation.
-; This version operates on either monthly mean or multi-annual mean multi-variable history files 
+; This version operates on either monthly mean or multi-annual mean multi-variable history files
 ; Keith Oleson, Jan 2019
+; Revised by Yang Song Oct 2023 for increasing fexibility of applying the script for netcdf output with monthly frequency.
 ; $NCARG_ROOT=/cm/shared/uaapps/ncl_ncarg/6.4.0/
 load "$NCARG_ROOT/lib/ncarg/nclscripts/csm/gsn_code.ncl"
 load "$NCARG_ROOT/lib/ncarg/nclscripts/csm/gsn_csm.ncl"
@@ -33,24 +34,27 @@ begin
 ;=======================================================================;
 
 ; GLOBAL EXAMPLE
- caseid = "1x1pt_US-WKG_spinup_amf"
- username = "chopinsong"
- annual_hist = True
- region = "SPT"              ; Global, Arctic, or SPT (single point)
- subper = 1                    ; Subsampling period in years
+; caseid = "1x1pt_US-WKG_spinup_amf"
+; username = "chopinsong"
+; annual_hist = True          ;True for netcdf is ogranized by year.
+; netcdf_freq = "month"       ;month: data frequency is monthly within each year
+; region = "SPT"              ; Global, Arctic, or SPT (single point)
+; subper = 1                    ; Subsampling period in years
 
 ; SPT (single point) EXAMPLE
-;  caseid = "RainMANPTS_BgcCropCru"
-;  username = "chopinsong"
-;  annual_hist = False
-;  region = "SPT"                 ; Global, Arctic, or SPT (single point)
-;  subper = 20                    ; Subsampling period in years
+  caseid = "control_final"
+  username = "chopinsong"
+  annual_hist = True          ;True for netcdf is ogranized by year.
+  netcdf_freq = "month"          ;month: data frequency is monthly within each year
+  region = "SPT"                 ; Global, Arctic, or SPT (single point)
+  subper = 1                   ; Subsampling period in years
 
   do_plot = True
 ; do_plot = False
 ;=======================================================================;
-   data_dir = "/groups/"+username+"/CTSM_projects/"+caseid+"/run/"
-;  data_dir = "/groups/"+username+"/CTSM_projects/archive/"+caseid+"/lnd/hist/"
+;  data_dir = "/xdisk/"+username+"/pjneri/CTSM_patrick/US-UMB_Trial/CONTRL11/US-UMB/1x1_US-UMB_spinup/run/"
+  data_dir = "/groups/"+username+"/CTSM_projects/Omics_soilbgc/1x1pt_SRER/control/control_final/run/"
+; data_dir = "/groups/"+username+"/CTSM_projects/archive/"+caseid+"/lnd/hist/"
   if ( systemfunc("test -d "+data_dir+"; echo $?" ) .ne. 0 )then
      print( "Input directory does not exist or not found: "+data_dir );
      print( "Make sure username and caseid and base directory is set correctly" )
@@ -82,40 +86,51 @@ begin
 
   if (annual_hist) then
     fls                       = systemfunc("ls " + data_dir + caseid+".clm?.h0.*-*-*-*"+".nc")
-    print("filename1:"+data_dir + caseid+".clm?.h0.*-*-*-*"+".nc")
+    print("filename1:"+fls)
   else
     fls                       = systemfunc("ls " + data_dir + caseid+".clm?.h0.*-*"+".nc")
-    print("filename2:"+data_dir + caseid+".clm?.h0.*-*"+".nc")
+    print("filename2:"+fls)
   end if
   flsdims                   = dimsizes(fls)
-
+  print("flsdims="+flsdims)
   if (annual_hist) then
+   if (netcdf_freq .eq. "month")then
+    lstfile          = addfiles(fls,"r")
+   else
     lstfile                   = addfile(fls(flsdims-1),"r")
+   end if
   else
     lstfile                   = addfile(fls(flsdims-12),"r")  ;last month (DEC) of any year has mdate for next year
                                                               ;so grab JAN of last year
   end if
 
-  if (annual_hist) then
-    lstyrdim                = dimsizes(lstfile->mcdate)
-    mcdate_lst              = lstfile->mcdate(lstyrdim-1)
+  if (annual_hist)then
+    ListSetType(lstfile,"cat")
+    tdate = lstfile[:]->mcdate
+    print("mcdate="+tdate)
+    lstyrdim  = dimsizes(tdate)
+    print("lstyrdim="+lstyrdim)
+    if (netcdf_freq .eq. "month")then
+       mcdate_lst           = tdate(lstyrdim-2)
+    else
+       mcdate_lst           = tdate(lstyrdim)
+    end if
   else
-    mcdate_lst              = lstfile->mcdate
+    mcdate_lst              = tdate(lstyrdim)
   end if
   lstyr                     = toint(mcdate_lst)/10000
+  print("lstyr="+lstyr)
 
-  fstfile                   = addfile(fls(0),"r")
-  if (annual_hist) then
-    mcdate_fst              = fstfile->mcdate(0)
-  else
-    mcdate_fst              = fstfile->mcdate
-  end if
+  mcdate_fst              = tdate(0)
   fstyr                     = toint(mcdate_fst)/10000
-
+  print("fstyr="+fstyr)
+  
   yearplt                   = ispan(fstyr,lstyr,subper)
   yearpltrev                = yearplt(::-1)
   year                      = ispan(fstyr,lstyr,subper) - fstyr
   nyrs                      = dimsizes(year)
+  print("nyrs="+nyrs)
+  print("year="+year)
   if (subper .eq. 1) then
     yearpltmid                = ispan(fstyr+subper/2,yearplt(nyrs-2),subper)
   else
@@ -127,7 +142,6 @@ begin
   do i = 0,nyrs-1
     monstr(i*12:i*12+11)    = ispan(year(i)*12,year(i)*12+11,1)
   end do
-
 ; Add the data files together
   if (annual_hist) then
     data                    = addfiles(fls, "r")
@@ -138,6 +152,63 @@ begin
 
 ; Convert to annual means if required
   if (annual_hist) then
+   if (netcdf_freq .eq. "month") then
+     print("netcdf is organized by year, and each year netcdf file include monnthly data")
+     totecosysc_in              = data[:]->TOTECOSYSC
+     totsomc_in               = data[:]->TOTSOMC
+     tlai_in               = data[:]->TLAI
+     totvegc_in            = data[:]->TOTVEGC
+     gpp_in                = data[:]->GPP
+    if (isfilevar(data[0],"TWS")) then
+      tws_in                = data[:]->TWS
+    else
+      tws_in                   = gpp_in
+      tws_in                   = tws_in@_FillValue
+    end if
+  
+    if (isfilevar(data[0],"H2OSNO")) then
+      h2osno_in             = data[:]->H2OSNO
+    else
+      h2osno_in               = tws_in
+      h2osno_in                = h2osno_in@_FillValue
+    end if
+    
+    ;print("tlai_test="+tlai_in)
+    datadims                   = dimsizes(totecosysc_in)
+    print("datadims="+datadims)
+    totecosysc                    = new((/nyrs,1/),typeof(totecosysc_in))
+    totsomc                       = new((/nyrs,1/),typeof(totsomc_in))
+    totvegc                       = new((/nyrs,1/),typeof(totvegc_in))
+    tlai                          = new((/nyrs,1/),typeof(tlai_in))
+    gpp	                          = new((/nyrs,1/),typeof(gpp_in))
+    tws			          = new((/nyrs,1/),typeof(tws_in))
+    h2osno                        = new((/nyrs,1/),typeof(h2osno_in))
+    data_test = dimsizes(totecosysc)
+    print("data_test="+data_test)     
+
+    do i=0,nyrs-1
+      if (i .eq. 0)then
+        k=0
+        j=10
+      else
+        k=(i-1)*12+11
+        j=k+11
+      end if
+      totecosysc(i,0)=dim_avg_n(totecosysc_in(k:j,0),0)
+      totsomc(i,0)=dim_avg_n(totsomc_in(k:j,0),0)
+      totvegc(i,0)=dim_avg_n(totvegc_in(k:j,0),0)
+      totsomc(i,0)=dim_avg_n(totsomc_in(k:j,0),0)  
+      tlai(i,0)=dim_avg_n(tlai_in(k:j,0),0)
+      gpp(i,0)=dim_avg_n(gpp_in(k:j,0),0)
+      tws(i,0)=dim_avg_n(tws_in(k:j,0),0) 
+      h2osno(i,0)=dim_avg_n(h2osno_in(k:j,0),0)
+    end do
+    print("totvegc dimension"+dimsizes(totvegc))
+
+    ;print("new lai test="+tlai)
+
+   else
+    print("netcdf file is organized by year, and each year netcdf file include yearly data")
     if (region .eq. "SPT") then
       totecosysc              = data[:]->TOTECOSYSC(year,:)
       totsomc                 = data[:]->TOTSOMC(year,:)
@@ -165,7 +236,10 @@ begin
         h2osno                = h2osno@_FillValue
       end if
     end if
+   end if
+    print("TLAI in annual_hist="+tlai)
   else
+    print("netcdf is organized by month, and each year netcdf file has monnthly data")
     totecosysc              = month_to_annual(data[:]->TOTECOSYSC,1)
     totsomc                 = month_to_annual(data[:]->TOTSOMC,1)
     totvegc                 = month_to_annual(data[:]->TOTVEGC,1)
@@ -183,7 +257,10 @@ begin
       h2osno                = tws
       h2osno                = h2osno@_FillValue
     end if
+    print("TLAI in monthly output="+tlai)
   end if
+  time                      = data[0]->time
+  ntimestep                 = dimsizes(time)
   lat                       = data[0]->lat
   nlat                      = dimsizes(lat)
   lon                       = data[0]->lon
@@ -200,6 +277,8 @@ begin
     units                     = "Pg C"
   end if
   secinyr                   = 60.*60.*24.*365.
+  print("latitude is"+nlat)
+  print("longitude is"+nlon)
 
 ; TOTECOSYSC
   if (region .eq. "SPT") then
@@ -214,11 +293,13 @@ begin
   else
     totecosysc_glob           = dim_sum_n(totecosysc_Xg, (/1,2/))                   ; sums over all latitudes
   end if
+  ;print("totecosysc_glob="+totecosysc_glob)
   totecosysc_glob!0         = "year"                                              
   totecosysc_glob&year      = yearplt                                             
   totecosysc_glob_del       = new(nyrs-1,"float")
   do i = 0,nyrs-2
     totecosysc_glob_del(i)  = (totecosysc_glob(i+1) - totecosysc_glob(i))/subper
+    ;print("delta change in totecosys_glob="+totecosysc_glob_del(i))
   end do
   totecosysc_glob_del!0     = "year"
   totecosysc_glob_del&year  = yearpltmid
@@ -789,5 +870,4 @@ begin
   print ("Finish Time: "+systemfunc("date") )
   print ("=========================================")
   print ("Successfully ran the script")
-
 end

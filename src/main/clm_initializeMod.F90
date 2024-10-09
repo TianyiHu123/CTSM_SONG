@@ -6,7 +6,7 @@ module clm_initializeMod
   use shr_kind_mod    , only : r8 => shr_kind_r8
   use shr_sys_mod     , only : shr_sys_flush
   use shr_log_mod     , only : errMsg => shr_log_errMsg
-  use spmdMod         , only : masterproc
+  use spmdMod         , only : masterproc,mpicom
   use decompMod       , only : bounds_type, get_proc_bounds, get_proc_clumps, get_clump_bounds
   use abortutils      , only : endrun
   use clm_varctl      , only : nsrest, nsrStartup, nsrContinue, nsrBranch
@@ -348,6 +348,7 @@ contains
     integer               :: begp, endp
     integer               :: begc, endc
     integer               :: begl, endl
+    integer               :: ier
     real(r8), pointer     :: data2dptr(:,:) ! temp. pointers for slicing larger arrays
     character(len=32)     :: subname = 'initialize2'
     !----------------------------------------------------------------------
@@ -551,9 +552,22 @@ contains
     is_cold_start = .false.
     is_interpolated_start = .false.
     reset_dynbal_baselines_lake_columns = .false.
-    write(iulog,*)'finidat',trim(finidat)
-    write(iulog,*)'finidat_interp_source',trim(finidat_interp_source)
-    write(iulog,*)'nsrStartup',nsrStartup,nsrContinue,nsrBranch,nsrest
+    call mpi_barrier(mpicom,ier) 
+    if(masterproc)then
+        write(iulog,*)'finidat',trim(finidat)
+        call shr_sys_flush(iulog)
+    endif
+    !call mpi_barrier(mpicom,ier)
+    if(masterproc) then
+       write(iulog,*)'finidat_interp_source',trim(finidat_interp_source)
+       call shr_sys_flush(iulog)
+    endif
+    !call mpi_barrier(mpicom,ier)
+    if(masterproc) then
+       write(iulog,*)'nsrStartup',nsrStartup,nsrContinue,nsrBranch,nsrest
+       call shr_sys_flush(iulog)
+    endif
+    !call mpi_barrier(mpicom,ier)
     if (nsrest == nsrStartup) then
 
        if (finidat == ' ') then
@@ -561,31 +575,35 @@ contains
              is_cold_start = .true.
              if (masterproc) then
                 write(iulog,*)'Using cold start initial conditions '
+                call shr_sys_flush(iulog)
              end if
           else
              if (masterproc) then
                 write(iulog,*)'Interpolating initial conditions from ',trim(finidat_interp_source),&
-                     ' and creating new initial conditions ', trim(finidat_interp_dest)
+                    ' and creating new initial conditions ', trim(finidat_interp_dest)
+                call shr_sys_flush(iulog)
              end if
           end if
        else
           if (masterproc) then
              write(iulog,*)'Reading initial conditions from ',trim(finidat)
+             call shr_sys_flush(iulog)
           end if
           call getfil( finidat, fnamer, 0 )
           call restFile_read(bounds_proc, fnamer, glc_behavior, &
                reset_dynbal_baselines_lake_columns = reset_dynbal_baselines_lake_columns)
        end if
-
+       call mpi_barrier(mpicom,ier)
     else if ((nsrest == nsrContinue) .or. (nsrest == nsrBranch)) then
 
        if (masterproc) then
           write(iulog,*)'Reading restart file ',trim(fnamer)
+          call shr_sys_flush(iulog)
        end if
        call restFile_read(bounds_proc, fnamer, glc_behavior, &
             reset_dynbal_baselines_lake_columns = reset_dynbal_baselines_lake_columns)
     end if
-
+    call mpi_barrier(mpicom,ier)
     ! ------------------------------------------------------------------------
     ! If appropriate, create interpolated initial conditions
     ! ------------------------------------------------------------------------

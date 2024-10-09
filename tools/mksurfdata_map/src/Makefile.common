@@ -340,9 +340,16 @@ ifeq ($(UNAMES),Linux)
      FFLAGS := $(FFLAGS)  -fopenmp
      LDFLAGS := $(LDFLAGS)  -fopenmp
    endif
+   
+    #add by Yang Song to implement debug mode 10/23/2023
+   ifneq ($(OPT),TRUE)
+      FFLAGS = -g -O0
+    else
+      FFLAGS = -O
+   endif
    #FFLAGS += -c -I$(INC_NETCDF) $(CPPDEFS) $(cpp_path)
    #CFLAGS += $(cpp_path) 
-   FFLAGS   := -c -fno-second-underscore $(CPPDEF) $(cpp_path) -I$(MOD_NETCDF) \
+   FFLAGS  += -c -fno-second-underscore $(CPPDEF) $(cpp_path) -I$(MOD_NETCDF) \
                -fno-range-check
    CFLAGS  += $(CPPDEF) $(cpp_path)
    #LDFLAGS += -L$(LIB_NETCDF) -lnetcdf -lnetcdff

@@ -23,8 +23,8 @@ module mkharvestMod
 ! !PUBLIC DATA MEMBERS:
 
   public :: harvestDataType
-  integer, private, parameter :: numharv =  9  ! number of harvest and grazing fields
-
+  !integer, private, parameter :: numharv =  9  ! number of harvest and grazing fields
+  integer, private, parameter :: numharv =  6  ! number of harvest and grazing fields; revised by Yang Song
   type :: harvestDataType
      private
      real(r8), pointer :: data1D(:,:)            ! Input 1D data
@@ -73,22 +73,22 @@ module mkharvestMod
                                                         'HARVEST_SH1            ',  &
                                                         'HARVEST_SH2            ',  &
                                                         'HARVEST_SH3            ',  &
-                                                        'GRAZING                ',  &
-                                                        'FERTNITRO_CFT          ',  &
-                                                        'UNREPRESENTED_PFT_LULCC',  &
-                                                        'UNREPRESENTED_CFT_LULCC'   &
-                                                      /)
+                                                        'GRAZING                '/)!,  & revised by Yang Song changing dimension from 9 to 6
+                                                        !'FERTNITRO_CFT          ',  &
+                                                        !'UNREPRESENTED_PFT_LULCC',  &
+                                                        !'UNREPRESENTED_CFT_LULCC'   &
+                                                      !/)
   character(len=harlen), parameter  :: harvest_const_fieldnames(numharv) = (/ &
                                                         'CONST_HARVEST_VH1      ',  &
                                                         'CONST_HARVEST_VH2      ',  &
                                                         'CONST_HARVEST_SH1      ',  &
                                                         'CONST_HARVEST_SH2      ',  &
                                                         'CONST_HARVEST_SH3      ',  &
-                                                        'CONST_GRAZING          ',  &
-                                                        'CONST_FERTNITRO_CFT    ',  &
-                                                        'UNREPRESENTED_PFT_LULCC',  &
-                                                        'UNREPRESENTED_CFT_LULCC'   &
-                                                      /)
+                                                        'CONST_GRAZING          '/)!,  & revised by Yang Song changing dimension from 9 to 6
+                                                        !'CONST_FERTNITRO_CFT    ',  &
+                                                        !'UNREPRESENTED_PFT_LULCC',  &
+                                                        !'UNREPRESENTED_CFT_LULCC'   &
+                                                      !/)
   character(len=CL), parameter :: string_undef = 'UNSET'
   real(r8),          parameter :: real_undef   = -999.99
   character(len=CL), save :: harvest_longnames(numharv) = string_undef
@@ -1052,6 +1052,7 @@ subroutine mkharvest_parse_oride( string )
 !
 ! !USES:
    use shr_string_mod, only: shr_string_betweenTags
+   use shr_sys_mod     , only : shr_sys_flush
 ! !ARGUMENTS:
    character(len=256), intent(IN) :: string  ! String to parse with harvest and grazing data
 !
@@ -1071,6 +1072,7 @@ subroutine mkharvest_parse_oride( string )
   character(len=*), parameter :: graz_start = "<graz>"
   character(len=*), parameter :: graz_end   = "</graz>"
   character(len=*), parameter :: subname = 'mkharvest_parse_oride'
+  integer :: i, ier
 !-----------------------------------------------------------------------
   call shr_string_betweenTags( string, harv_start, harv_end, substring, rc )
   if ( rc /= 0 )then
@@ -1078,15 +1080,18 @@ subroutine mkharvest_parse_oride( string )
      call abort()
   end if
   read(substring,*) oride_harv(1:numharv-1)
+  
   call shr_string_betweenTags( string, graz_start, graz_end, substring, rc )
   if ( rc /= 0 )then
      write(6,*) subname//'Trouble finding grazing start end tags'
      call abort()
   end if
   read(substring,*) oride_harv(numharv)
+  write(6,*) "oride_harv=", oride_harv(1:numharv)
+  
   if ( harvest_fieldnames(numharv) /= 'GRAZING' )then
-     write(6,*) subname, ' grazing is NOT last field as was expected'
-     call abort()
+      write(6,*) subname, ' grazing is NOT last field as was expected'
+      call abort()
   end if
 
 !-----------------------------------------------------------------------

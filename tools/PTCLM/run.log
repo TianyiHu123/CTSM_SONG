@@ -1,33 +1,33 @@
 /home/u22/chopinsong/CTSM_SONG/tools/PTCLM
-Submitted batch job 5157815
+Submitted batch job 5761999
 test1:./PTCLMsublist 
 test2:./PTCLMsublist
 test1:./PTCLMsublist --ctsm_root=/home/u22/chopinsong/CTSM_SONG 
 test2:--ctsm_root=/home/u22/chopinsong/CTSM_SONG
 test1:./PTCLMsublist --ctsm_root=/home/u22/chopinsong/CTSM_SONG -l 
 test2:-l
-test1:./PTCLMsublist --ctsm_root=/home/u22/chopinsong/CTSM_SONG -l US-UMB 
-test2:US-UMB
-test1:./PTCLMsublist --ctsm_root=/home/u22/chopinsong/CTSM_SONG -l US-UMB -d 
+test1:./PTCLMsublist --ctsm_root=/home/u22/chopinsong/CTSM_SONG -l US-Ho1 
+test2:US-Ho1
+test1:./PTCLMsublist --ctsm_root=/home/u22/chopinsong/CTSM_SONG -l US-Ho1 -d 
 test2:-d
-test1:./PTCLMsublist --ctsm_root=/home/u22/chopinsong/CTSM_SONG -l US-UMB -d /xdisk/chopinsong/chopinsong/CTSM_inputdata 
+test1:./PTCLMsublist --ctsm_root=/home/u22/chopinsong/CTSM_SONG -l US-Ho1 -d /xdisk/chopinsong/chopinsong/CTSM_inputdata 
 test2:/xdisk/chopinsong/chopinsong/CTSM_inputdata
-test1:./PTCLMsublist --ctsm_root=/home/u22/chopinsong/CTSM_SONG -l US-UMB -d /xdisk/chopinsong/chopinsong/CTSM_inputdata --account=chopinsong 
+test1:./PTCLMsublist --ctsm_root=/home/u22/chopinsong/CTSM_SONG -l US-Ho1 -d /xdisk/chopinsong/chopinsong/CTSM_inputdata --account=chopinsong 
 test2:--account=chopinsong
-test1:./PTCLMsublist --ctsm_root=/home/u22/chopinsong/CTSM_SONG -l US-UMB -d /xdisk/chopinsong/chopinsong/CTSM_inputdata --account=chopinsong --mach=UA-puma 
+test1:./PTCLMsublist --ctsm_root=/home/u22/chopinsong/CTSM_SONG -l US-Ho1 -d /xdisk/chopinsong/chopinsong/CTSM_inputdata --account=chopinsong --mach=UA-puma 
 test2:--mach=UA-puma
-test1:./PTCLMsublist --ctsm_root=/home/u22/chopinsong/CTSM_SONG -l US-UMB -d /xdisk/chopinsong/chopinsong/CTSM_inputdata --account=chopinsong --mach=UA-puma -o 
+test1:./PTCLMsublist --ctsm_root=/home/u22/chopinsong/CTSM_SONG -l US-Ho1 -d /xdisk/chopinsong/chopinsong/CTSM_inputdata --account=chopinsong --mach=UA-puma -o 
 test2:-o
-test1:./PTCLMsublist --ctsm_root=/home/u22/chopinsong/CTSM_SONG -l US-UMB -d /xdisk/chopinsong/chopinsong/CTSM_inputdata --account=chopinsong --mach=UA-puma -o --map_gdate 221028 --no-crop --pftgrid --soilgrid --mydatadir=/groups/chopinsong/CTSM_projects/PTCLM 
-test2:--map_gdate 221028 --no-crop --pftgrid --soilgrid --mydatadir=/groups/chopinsong/CTSM_projects/PTCLM
-('test3', <optparse.OptionGroup instance at 0x7fc9b5f96560>)
-('test_stdout', <open file 'pwd', mode 'r' at 0x7fc9b5f63780>)
+test1:./PTCLMsublist --ctsm_root=/home/u22/chopinsong/CTSM_SONG -l US-Ho1 -d /xdisk/chopinsong/chopinsong/CTSM_inputdata --account=chopinsong --mach=UA-puma -o --map_gdate 221201 --no-crop --pftgrid --soilgrid --mydatadir=/groups/chopinsong/CTSM_projects/PTCLM 
+test2:--map_gdate 221201 --no-crop --pftgrid --soilgrid --mydatadir=/groups/chopinsong/CTSM_projects/PTCLM
+('test3', <optparse.OptionGroup instance at 0x7f4cffc2b560>)
+('test_stdout', <open file 'pwd', mode 'r' at 0x7f4cffbf8780>)
 ('test_cwd', '/home/u22/chopinsong/CTSM_SONG/tools/PTCLM')
-('test_clog', <open file '/home/u22/chopinsong/CTSM_SONG/tools/PTCLM/ChangeLog', mode 'r' at 0x7fc9b5b460c0>)
-('test4', '--map_gdate 221028 --no-crop --pftgrid --soilgrid --mydatadir=/groups/chopinsong/CTSM_projects/PTCLM')
+('test_clog', <open file '/home/u22/chopinsong/CTSM_SONG/tools/PTCLM/ChangeLog', mode 'r' at 0x7f4cff7db0c0>)
+('test4', '--map_gdate 221201 --no-crop --pftgrid --soilgrid --mydatadir=/groups/chopinsong/CTSM_projects/PTCLM')
 Submit a list of sites to the batch queue
 
-Submit for site: US-UMB
+Submit for site: US-Ho1
 
-./PTCLMmkdata --ctsm_root /home/u22/chopinsong/CTSM_SONG -s US-UMB -d /xdisk/chopinsong/chopinsong/CTSM_inputdata --map_gdate 221028 --no-crop --pftgrid --soilgrid --mydatadir=/groups/chopinsong/CTSM_projects/PTCLM
+./PTCLMmkdata --ctsm_root /home/u22/chopinsong/CTSM_SONG -s US-Ho1 -d /xdisk/chopinsong/chopinsong/CTSM_inputdata --map_gdate 221201 --no-crop --pftgrid --soilgrid --mydatadir=/groups/chopinsong/CTSM_projects/PTCLM
 finish running

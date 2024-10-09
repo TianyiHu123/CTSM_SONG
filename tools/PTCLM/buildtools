@@ -12,11 +12,11 @@
 # CIME_ROOT:        To build with a separate root to CIME scripts set the
 #                   env variable CIME_ROOT to the root directory to use.
 #
-
+# Added debug mode by Yang Song Oct/24/2023
 pwd=`pwd`
 host=`hostname`
 echo "Build clm tools for PTCLM on "$host""
-
+debug_mode=1 #1- debug mode 0-optimization mode
 #
 # Get path to root
 #
@@ -185,7 +185,12 @@ for dir in ${dirs[*]}; do
       #$cmd
    fi
    $gmake clean
-   cmd="$gmake OPT=TRUE SMP=TRUE -j $parcmp COMPILER=$compiler OS=Linux MPILIB=openmpi $toolsmake"
+   if [ "$debug_mode" =~ 0 ];then
+      cmd="$gmake OPT=TRUE SMP=TRUE -j $parcmp COMPILER=$compiler OS=Linux MPILIB=openmpi $toolsmake"
+   else
+      # DEBUG complier mode add by Yang Song
+      cmd="$gmake OPT=FALSE SMP=TRUE -j $parcmp COMPILER=$compiler OS=Linux MPILIB=openmpi DEBUG=-g $toolsmake"
+   fi
    echo "$cmd"
    $cmd
    if [ $? != 0 ]; then
