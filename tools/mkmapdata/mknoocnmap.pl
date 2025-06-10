@@ -11,7 +11,13 @@ use strict;
 use English;
 use IO::File;
 use Getopt::Long;
+#=======Added when using local_ncl by Yang Song======
+use FindBin;
+use lib "$FindBin::Bin";     # Add current script directory to module path
+use NCLUtils qw(run_ncl_with_env);
 
+
+#
 #
 # Global constants
 #
@@ -267,22 +273,29 @@ if ( $cwd ne $scrdir ) {
 my $grid1   = "$datdir/SCRIPgrid_${name}_nomask_c${cdate}.nc";
 my $cmdenv  = "env S_LAT=$S_lat W_LON=$W_lon N_LAT=$N_lat E_LON=$E_lon " . 
              "NX=$nx NY=$ny PTNAME=$name GITDES=$GITDES $print ";
-
 my $cmd     = "$cmdenv GRIDFILE=$grid1 ncl $scrdir/../mkmapgrids/mkscripgrid.ncl";
+#my $envvars = "$cmdenv GRIDFILE=$grid1";
+#my $nclscript = "$scrdir/../mkmapgrids/mkscripgrid.ncl";
+
 if ( $printlev > 0 ) {
    print "Create land SCRIP gridfile\n";
    print "Execute: $cmd\n";
 }
-system( $cmd );
+#system( $cmd );
+run_ncl_with_env($cmd);  #Revised by Yang Song
 
 # ocean grid...
 my $grid2 = "$datdir/SCRIPgrid_${name}_noocean_c${cdate}.nc";
 my $cmd    = "$cmdenv GRIDFILE=$grid2 IMASK=0 ncl $scrdir/../mkmapgrids/mkscripgrid.ncl";
+#my $envvars = "$cmdenv GRIDFILE=$grid2 IMASK=0";
+#my $nclscript = "$scrdir/../mkmapgrids/mkscripgrid.ncl";
+
 if ( $printlev > 0 ) {
    print "Create ocean SCRIP gridfile\n";
    print "Execute: $cmd\n";
 }
-system( $cmd );
+#system( $cmd );
+run_ncl_with_env($cmd); #Revised by Yang Song
 
 # Now create a unity mapping between the two...
 # Note reversal of grid1 & grid2, because we want an ocean -> land
@@ -290,12 +303,15 @@ system( $cmd );
 my $mapfile = "$datdir/map_${name}_noocean_to_${name}_nomask_aave_da_${cdate}.nc";
 my $cmd = "env GRIDFILE1=$grid2 GRIDFILE2=$grid1 MAPFILE=$mapfile " .
           "GITDES=$GITDES $print ncl $scrdir/mkunitymap.ncl";
+#my $envvars = "env GRIDFILE1=$grid2 GRIDFILE2=$grid1 MAPFILE=$mapfile GITDES=$GITDES $print";
+#my $nclscript = "$scrdir/mkunitymap.ncl";
 
 if ( $printlev > 0 ) {
   print "Create unity mapping file between the two gridfile\n";
   print "Execute: $cmd\n";
 }
-system( $cmd );
+#system( $cmd );
+run_ncl_with_env($cmd);  #Revised by Yang Song
 
 if ( $printlev > 0 ) {
   print "\n\nSuccessfully created grid/mapping files for single-point\n";

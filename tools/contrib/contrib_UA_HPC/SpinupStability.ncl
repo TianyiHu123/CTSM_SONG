@@ -42,7 +42,8 @@ begin
 ; subper = 1                    ; Subsampling period in years
 
 ; SPT (single point) EXAMPLE
-  caseid = "control_final"
+  siteid = "Omics_soilbgc/1x1pt_US-UMB/test8"
+  caseid = "test8_spinup"
   username = "chopinsong"
   annual_hist = True          ;True for netcdf is ogranized by year.
   netcdf_freq = "month"          ;month: data frequency is monthly within each year
@@ -53,8 +54,9 @@ begin
 ; do_plot = False
 ;=======================================================================;
 ;  data_dir = "/xdisk/"+username+"/pjneri/CTSM_patrick/US-UMB_Trial/CONTRL11/US-UMB/1x1_US-UMB_spinup/run/"
-  data_dir = "/groups/"+username+"/CTSM_projects/Omics_soilbgc/1x1pt_SRER/control/control_final/run/"
-; data_dir = "/groups/"+username+"/CTSM_projects/archive/"+caseid+"/lnd/hist/"
+;  data_dir = "/groups/"+username+"/CTSM_projects/Omics_soilbgc/1x1pt_SRER/control/control_final/run/"
+   data_dir = "/groups/"+username+"/CTSM_projects/"+siteid+"/archive/"+caseid+"/lnd/hist/"
+
   if ( systemfunc("test -d "+data_dir+"; echo $?" ) .ne. 0 )then
      print( "Input directory does not exist or not found: "+data_dir );
      print( "Make sure username and caseid and base directory is set correctly" )

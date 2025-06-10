@@ -5,10 +5,15 @@ pwd
 cd /home/u22/chopinsong/CTSM_SONG/tools/PTCLM
 export CTSMDATA="/xdisk/chopinsong/chopinsong/CTSM_inputdata"
 export CTSM_ROOT="/home/u22/chopinsong/CTSM_SONG"
-export NCARG_ROOT="/opt/ohpc/pub/apps/ncl_ncarg/6.6.2/"
 export outputdatapath="/xdisk/chopinsong/chopinsong/PTCLM"
-export sitename='GUAN'
-export datagdate=240902
+export REGRID_PROC=28
+export sitename='US-UMB'
+export datagdate=250609
+
+#eval "$(micromamba shell hook --shell bash)"
+#micromamba activate /home/u22/chopinsong/.local/share/mamba/envs/ncl_env
+#export NCARG_ROOT="/home/u22/chopinsong/.local/share/mamba/envs/ncl_env"
+#export PATH=$NCARG_ROOT/bin:$PATH
 
 ##=======example 1: extract pft and soil information from global data + general crop + allow no urban data check case=======================
 #./PTCLMsublist --ctsm_root=${CTSM_ROOT} -l $sitename -d $CTSMDATA --account=chopinsong --mach=$machine -o "--map_gdate $datagdate --mksurfdata_opts -urban_skip_abort_on_invalid_data_check --no-crop --pftgrid --soilgrid --mydatadir=$outputdatapath"

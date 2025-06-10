@@ -371,7 +371,12 @@ siteDir = ptclm_dir+"/"+"PTCLM_sitedata"
 #get lat/lon, start/end years from sitedata file
 if plev>0: print( "\nOpen Site data file: "+siteDir+"/"+sitedata+"\n" )
 sitepath = siteDir+"/"+sitedata
-AFdatareader = csv.reader(open(sitepath, "rb"))
+#============================================
+#Revised by Yang Song to adapt to Python 3:
+#==============================================
+#AFdatareader = csv.reader(open(sitepath, "rb"))
+AFdatareader = csv.reader(open(sitepath, "r", encoding="utf-8"))
+
 if ( mysite == "list" ):  plev = 2
 found=False
 for row in AFdatareader:
@@ -533,10 +538,13 @@ os.chdir(data_dir)
 if plev>0: print( "Creating map file for a point with no ocean" )
 print( "lat="+str(lat) )
 ptstr = str(lat)+","+str(lon)
-if ( os.system( "which ncl" ) != 0 ): error( "ncl is NOT in path" )  # check for ncl
+
+
+#if ( os.system( "which ncl" ) != 0 ): error( "ncl is NOT in path" )  # check for ncl
 system(mkmapdat_dir+"/mknoocnmap.pl -p "+ptstr+" -name "+clmres+" > "+data_dir+"/mknoocnmap.log")
 mapfile = find_filename_created( data_dir+"/map_"+clmres+"_noocean_to_"+clmres+"_"+"nomask_aave_da_*.nc", "mapfile" )
 scripgridfile  = find_filename_created( data_dir+"/SCRIPgrid_"+clmres+"_nomask_c*.nc", "scripgridfile" )
+
 
 ############### make domain file needed by datm ####################################################
 if plev>0: print( "Creating data domain" )
@@ -572,11 +580,17 @@ else:
 if (options.pftgrid == False):
     if plev>0: print( "Replacing PFT information in surface data file" )
     os.chdir(siteDir)
-    AFdatareader = csv.reader(open(pftdata, "rb"))
+#============================================
+# Revised by Yang Song to adpat to python3
+#=============================================
+   # AFdatareader = csv.reader(open(pftdata, "rb"))
+    AFdatareader = csv.reader(open(pftdata, "r", encoding="utf-8"))
+
     os.chdir(data_dir)
     pft_frac=[0,0,0,0,0]
     pft_code=[0,0,0,0,0]
     found=0
+
     for row in AFdatareader:
         if plev>1: print( " site = %9s" % row[0] )
         if row[0] == mysite:
@@ -606,7 +620,12 @@ if (options.soilgrid == False):
     #soil information
     os.chdir(siteDir)
     if plev>0: print( "Replacing soil information in surface data file" )
-    AFdatareader = csv.reader(open(soildata, "rb"))
+#===================================================
+#Revised by Yang Song to adapt to python3
+#===================================================
+    #AFdatareader = csv.reader(open(soildata, "rb"))
+    AFdatareader = csv.reader(open(soildata, "r", encoding="utf-8"))
+
     os.chdir(data_dir)
     found=0
     for row in AFdatareader:

@@ -69,7 +69,7 @@ if [[ "$host" =~ cheyenne ]] || [[ "$host" =~ r[0-9]+i[0-9]+n[0-9]+ ]]|| [[ "$ho
   module load $compiler
   module load mkl
   module load netcdf
-  module load ncl
+#  module load ncl
 #===================================================================
 #UA-ocelote machine added by Yang Song
 #==================================================================
@@ -101,16 +101,18 @@ elif [[ "$host" =~ r*u*n*|wentletrap ]] || [[ "$host" =~ r[0-9] ]] ;then
   parcmp=8
   machine="UA-puma"
   compiler="gnu"
-  export netcdf_FORTRAN="/opt/ohpc/pub/libs/gnu8/openmpi3/netcdf-fortran/4.5.2"
-  export NETCDF="/opt/ohpc/pub/libs/gnu8/openmpi3/netcdf/4.7.1"
-  export NETCDF_C_PATH="/opt/ohpc/pub/libs/gnu8/openmpi3/netcdf/4.7.1"
-  export NETCDF_FORTRAN_PATH="/opt/ohpc/pub/libs/gnu8/openmpi3/netcdf-fortran/4.5.2"
-  export NETCDF_PATH="/opt/ohpc/pub/libs/gnu8/openmpi3/netcdf/4.7.1"
-  export HDF5="/opt/ohpc/pub/libs/gnu8/openmpi3/hdf5/1.10.5"
-  export PYTHON="/usr/bin/python"
+  export netcdf_FORTRAN="/opt/ohpc/pub/libs/gnu13/openmpi5/netcdf-fortran/4.6.1"
+  export NETCDF="/opt/ohpc/pub/libs/gnu13/openmpi5/netcdf/4.9.2"
+  export NETCDF_C_PATH="/opt/ohpc/pub/libs/gnu13/openmpi5/netcdf/4.9.2"
+  export NETCDF_FORTRAN_PATH="/opt/ohpc/pub/libs/gnu13/openmpi5/netcdf-fortran/4.6.1"
+  export NETCDF_PATH="/opt/ohpc/pub/libs/gnu13/openmpi5/netcdf/4.9.2"
+  export HDF5="/opt/ohpc/pub/libs/gnu13/openmpi5/hdf5/1.14.0"
+  export PYTHON="/usr/bin/python3"
   export PATH="${PATH}:/usr/bin"
   export PATH_modshare="${PATH_modshare}:/usr/bin"
-  export NCARG_ROOT="/opt/ohpc/pub/apps/ncl_ncarg/6.6.2/"
+#  export PATH_modshare="${PATH_modshare}:~/.local/share/mamba/envs/ncl_env/bin"
+#  export PATH="${PATH}:${PATH_modshare}"
+#  export NCARG_ROOT="/opt/ohpc/pub/apps/ncl_ncarg/6.6.2/"
   toolsmake="USER_FC=gfortran USER_FCTYP=gfortran USER_CC=gcc USER_LINKER=gfortran"
 #===========================================================================
 
@@ -185,7 +187,7 @@ for dir in ${dirs[*]}; do
       #$cmd
    fi
    $gmake clean
-   if [ "$debug_mode" =~ 0 ];then
+   if [[ "$debug_mode" =~ 0 ]];then #Yang Song:change the format
       cmd="$gmake OPT=TRUE SMP=TRUE -j $parcmp COMPILER=$compiler OS=Linux MPILIB=openmpi $toolsmake"
    else
       # DEBUG complier mode add by Yang Song

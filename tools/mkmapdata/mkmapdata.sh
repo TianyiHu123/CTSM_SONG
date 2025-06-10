@@ -27,6 +27,7 @@
 # REGRID_PROC -- Number of MPI processors to use
 #
 #----------------------------------------------------------------------
+
 echo $0
 dir=${0%/*}
 if [ "$dir" = "$0" ];then
@@ -384,10 +385,12 @@ case $hostname in
   if [ -z "$REGRID_PROC" ]; then
      REGRID_PROC=28
   fi
-  if [[ $REGRID_PROC > 1 ]]; then
+  if [[ $REGRID_PROC -gt 1 ]]; then
         mpi=openmpi
+	echo "openmpi"
   else
         mpi=uni
+	echo "uni"
   fi
   echo "REGRID_PROC=$REGRID_PROC"
   export ESMFMKFILE=/home/u22/chopinsong/software/esmf-8.3.0/INSTALL/lib/libO/Linux.gfortran.64.openmpi.default/esmf.mk
@@ -614,7 +617,13 @@ until ((nfile>${#INGRID[*]})); do
       # check for duplicate mapping weights
       newfile="rmdups_${OUTFILE[nfile]}"
       runcmd "rm -f $newfile"
-      runcmd "env MAPFILE=${OUTFILE[nfile]} NEWMAPFILE=$newfile ncl $dir/rmdups.ncl"
+      #============use local ncl added by Yang Song==============================
+      #runcmd "env MAPFILE=${OUTFILE[nfile]} NEWMAPFILE=$newfile ncl $dir/rmdups.ncl"
+      runcmd bash -c 'eval "$(micromamba shell hook --shell=bash)" && \
+      micromamba activate /home/u22/chopinsong/.local/share/mamba/envs/ncl_env && \
+      env MAPFILE=${OUTFILE[nfile]} NEWMAPFILE=$newfile ncl $dir/rmdups.ncl && \
+      micromamba deactivate'
+
       if [ -f "$newfile" ]; then
          runcmd "mv $newfile ${OUTFILE[nfile]}"
       fi

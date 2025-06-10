@@ -331,7 +331,12 @@ ifeq ($(UNAMES),Linux)
   ifeq ($(USER_FCTYP),gfortran)
    CPPDEF := -DCESMCOUPLED -DFORTRANUNDERSCORE -DNO_R16 -DCPRGNU
    CFLAGS :=  -std=gnu99
-   FFLAGS :=   -fconvert=big-endian -ffree-line-length-none -ffixed-line-length-none 
+   #==================================================== 
+   #Revised by Tianyi Hu after puma updated with gfotran
+   #====================================================
+   #FFLAGS :=   -fconvert=big-endian -ffree-line-length-none -ffixed-line-length-none 
+   
+   FFLAGS :=   -fconvert=big-endian -ffree-line-length-none -ffixed-line-length-none -fallow-argument-mismatch -fallow-invalid-boz
 
    CPPDEFS := $(CPPDEFS)  -DFORTRANUNDERSCORE -DNO_R16 -DCPRGNU
     
@@ -349,8 +354,16 @@ ifeq ($(UNAMES),Linux)
    endif
    #FFLAGS += -c -I$(INC_NETCDF) $(CPPDEFS) $(cpp_path)
    #CFLAGS += $(cpp_path) 
+
+   #==================================================== 
+   #Revised by Tianyi Hu after puma updated with gfotran
+   #====================================================   
+   #FFLAGS  += -c -fno-second-underscore $(CPPDEF) $(cpp_path) -I$(MOD_NETCDF) \
+   #            -fno-range-check
    FFLAGS  += -c -fno-second-underscore $(CPPDEF) $(cpp_path) -I$(MOD_NETCDF) \
-               -fno-range-check
+               -fno-range-check -fallow-argument-mismatch -fallow-invalid-boz
+
+
    CFLAGS  += $(CPPDEF) $(cpp_path)
    #LDFLAGS += -L$(LIB_NETCDF) -lnetcdf -lnetcdff
   endif

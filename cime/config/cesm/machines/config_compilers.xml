@@ -182,7 +182,7 @@ using a fortran linker.
   </LDFLAGS>
 </compiler>
 
-<compiler COMPILER="gnu">
+<compiler MACH="noen" COMPILER="gnu">
   <CFLAGS>
     <base> -std=gnu99 </base>
     <append compile_threaded="TRUE"> -fopenmp </append>
@@ -1097,7 +1097,7 @@ using a fortran linker.
   <SUPPORTS_CXX>TRUE</SUPPORTS_CXX>
 </compiler>
 
-<compiler MACH="UA-puma" COMPILER="gnu">
+<compiler MACH="UA-puma-old" COMPILER="gnu">
   <CFLAGS>
     <base> -std=gnu99 </base>
     <append compile_threaded="TRUE"> -fopenmp </append>
@@ -1149,6 +1149,65 @@ using a fortran linker.
   <SFC> gfortran </SFC>
   <SUPPORTS_CXX>TRUE</SUPPORTS_CXX>
 </compiler>
+
+
+<compiler MACH="UA-puma" COMPILER="gnu">
+  <CFLAGS>
+    <base> -std=gnu99 </base>
+    <append compile_threaded="TRUE"> -fopenmp </append>
+    <append DEBUG="TRUE"> -g -Wall -Og -fbacktrace -ffpe-trap=overflow -fcheck=bounds -fallow-argument-mismatch -fallow-invalid-boz </append>
+
+    <append DEBUG="FALSE"> -O </append>
+  </CFLAGS>
+  <CPPDEFS>
+    <!-- http://gcc.gnu.org/onlinedocs/gfortran/ -->
+    <append> -DFORTRANUNDERSCORE -DNO_R16 -DCPRGNU</append>
+  </CPPDEFS>
+  <CXX_LINKER>FORTRAN</CXX_LINKER>
+  <FC_AUTO_R8>
+    <base> -fdefault-real-8 </base>
+  </FC_AUTO_R8>
+  <FFLAGS>
+    <!-- -ffree-line-length-none and -ffixed-line-length-none need to be in FFLAGS rather than in FIXEDFLAGS/FREEFLAGS
+                                           so that these are passed to cmake builds (cmake builds don't use FIXEDFLAGS and FREEFLAGS). -->
+    <base>  -fconvert=big-endian -ffree-line-length-none -ffixed-line-length-none </base>
+    <append compile_threaded="TRUE"> -fopenmp </append>
+    <!-- Ideally, we would also have 'invalid' in the ffpe-trap list. But at
+                                             least with some versions of gfortran (confirmed with 5.4.0, 6.3.0 and
+         7.1.0), gfortran's isnan (which is called in cime via the
+         CPRGNU-specific shr_infnan_isnan) causes a floating point exception
+         when called on a signaling NaN. -->
+    <append DEBUG="TRUE"> -g -Wall -Og -fbacktrace -ffpe-trap=overflow -fcheck=bounds -fallow-argument-mismatch -fallow-invalid-boz </append>
+    <append DEBUG="FALSE"> -O </append>
+  </FFLAGS>
+  <FFLAGS_NOOPT>
+    <base> -O0 </base>
+  </FFLAGS_NOOPT>
+  <FIXEDFLAGS>
+    <base>  -ffixed-form </base>
+  </FIXEDFLAGS>
+  <FREEFLAGS>
+    <base> -ffree-form </base>
+  </FREEFLAGS>
+  <HAS_F2008_CONTIGUOUS>FALSE</HAS_F2008_CONTIGUOUS>
+  <LDFLAGS>
+    <append compile_threaded="TRUE"> -fopenmp </append>
+  </LDFLAGS>
+  <NETCDF_PATH>/opt/ohpc/pub/libs/gnu13/openmpi5/netcdf/4.9.2</NETCDF_PATH>
+  <NETCDF_FORTRAN_PATH>/opt/ohpc/pub/libs/gnu13/openmpi5/netcdf-fortran/4.6.1</NETCDF_FORTRAN_PATH>
+  <SLIBS>
+    <append>-L$(NETCDF_FORTRAN_PATH)/lib -lnetcdff -L$(NETCDF_PATH)/lib -lnetcdf -L$(HDF5_DIR)/lib -lhdf5_hl -lhdf5 -L$(SCALAPACK_DIR)/lib -lscalapack -L$(OPENBLAS_DIR)/lib -lopenblas</append>
+  </SLIBS>
+  <MPICC> mpicc  </MPICC>
+  <MPICXX> mpicxx </MPICXX>
+  <MPIFC> mpif90 </MPIFC>
+  <SCC> gcc </SCC>
+  <SCXX> g++ </SCXX>
+  <SFC> gfortran </SFC>
+  <SUPPORTS_CXX>TRUE</SUPPORTS_CXX>
+</compiler>
+
+
 
 
 <compiler MACH="homebrew" COMPILER="gnu">

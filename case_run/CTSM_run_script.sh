@@ -64,9 +64,9 @@ Monitor_job() {
 echo "begin: spinup, final, hist"
 echo "================== Setting script running options================="
 case_revised_src=0
-case_running_spinup=(1 1 1)
+case_running_spinup=(0 0 0)
 case_running_final=(0 0 0)
-case_running_hist=(0 0 0)
+case_running_hist=(1 1 1)
 
 echo "=================== Setting env variable ====================="
 export machine="UA-puma"
@@ -80,9 +80,9 @@ export compset="I1PtClm50SpRs"
 # Project_folder: Folder of this Project Case in $CTSM/case_run
 # Case_folder: Folder of this case
 # CASE_SRC: Folder of Modified Source Code and other files needed
-export CASE_NAME="test4"
+export CASE_NAME="test8"
 export Project_folder="Omics_soilbgc"
-export Run_folder="1x1pt_GUAN"
+export Run_folder="1x1pt_US-UMB"
 export Case_folder="${CTSM_folder}/case_run/${Project_folder}/${Run_folder}"
 #(1)if using revised code from a specific case (e.g., specific code that implemented PSIImax-temperature
 # relationship, set case_revised_src==1; and then give the specific pathway where the case specific source code
@@ -103,39 +103,43 @@ export Surface_data="/xdisk/chopinsong/chopinsong/PTCLM"
 export Surface_data_spinup="${Surface_data}/${Run_folder}"
 export Surface_data_final="${Surface_data}/${Run_folder}"
 export Surface_data_hist="${Surface_data}/${Run_folder}"
-export fsurf_data="surfdata_${Run_folder}_hist_16pfts_Irrig_CMIP6_simyr2000_c240613.nc"
-export fatmdomain="domain.lnd.${Run_folder}_navy.240613.nc"
+export fsurf_data="surfdata_${Run_folder}_hist_78pfts_CMIP6_simyr2000_c250609.nc"
+export fatmdomain="domain.lnd.${Run_folder}_navy.250609.nc"
 export Forcing="/xdisk/chopinsong/chopinsong/NCAR-NEON/datm"
+#export Forcing="/groups/chopinsong/CTSM_projects/PTCLM/CLM1PT_data"
 
 #XML Options
-export RUN_STARTDATE_spinup="2019-01-01"
+export RUN_STARTDATE_spinup="2000-01-01"
 
-export STOP_N_spinup=-999
+export STOP_N_spinup=10
+export HIST_N_spinup=1
 export RUN_TYPE_spinup=startup
-export STOP_OPTION_spinup=date
-export DATM_CLMNCEP_YR_START_spinup=2019
-export DATM_CLMNCEP_YR_END_spinup=2022
-export DATM_CLMNCEP_YR_ALIGN_spinup=2019
+export STOP_OPTION_spinup=nyears
+export DATM_CLMNCEP_YR_START_spinup=2000
+export DATM_CLMNCEP_YR_END_spinup=2005
+export DATM_CLMNCEP_YR_ALIGN_spinup=2000
 export JOB_WALLCLOCK_TIME_spinup=03:00:00
 export walltime_spinup=03:00:00
 
-export RUN_STARTDATE_final="2019-01-01"
+export RUN_STARTDATE_final="2000-01-01"
 export STOP_OPTION_final=nyears
-export STOP_N_final=390
+export STOP_N_final=10
+export HIST_N_final=1
 export RUN_TYPE_final=startup
-export DATM_CLMNCEP_YR_START_final=2019
-export DATM_CLMNCEP_YR_END_final=2022
-export DATM_CLMNCEP_YR_ALIGN_final=2019
+export DATM_CLMNCEP_YR_START_final=2000
+export DATM_CLMNCEP_YR_END_final=2005
+export DATM_CLMNCEP_YR_ALIGN_final=2000
 export JOB_WALLCLOCK_TIME_final=03:00:00
 export walltime_final=03:00:00
 
-export RUN_STARTDATE_hist="2019-01-01"
+export RUN_STARTDATE_hist="2000-01-01"
 export STOP_OPTION_hist=nyears
 export STOP_N_hist=6
+export HIST_N_hist=1
 export RUN_TYPE_hist=startup
-export DATM_CLMNCEP_YR_START_hist=2019
-export DATM_CLMNCEP_YR_END_hist=2022
-export DATM_CLMNCEP_YR_ALIGN_hist=2019
+export DATM_CLMNCEP_YR_START_hist=2000
+export DATM_CLMNCEP_YR_END_hist=2005
+export DATM_CLMNCEP_YR_ALIGN_hist=2000
 export JOB_WALLCLOCK_TIME_hist=00:30:00
 export walltime_hist=00:30:00
 
@@ -203,13 +207,13 @@ echo "=================set namelist variables for accelerated spinup case buildi
 ./xmlchange RUN_STARTDATE=${RUN_STARTDATE_spinup}
 ./xmlchange STOP_N=${STOP_N_spinup}
 ./xmlchange STOP_OPTION=${STOP_OPTION_spinup}
-./xmlchange STOP_DATE=20210630
+#./xmlchange STOP_DATE=20210630
 #Instataneous output
-./xmlchange HIST_OPTION=nmonths
-./xmlchange HIST_N=6
+./xmlchange HIST_OPTION=${STOP_OPTION_spinup}
+./xmlchange HIST_N=${HIST_N_spinup}
 #driver average history file frequency 
-./xmlchange AVGHIST_OPTION=nmonths
-./xmlchange AVGHIST_N=6
+./xmlchange AVGHIST_OPTION=${STOP_OPTION_spinup}
+./xmlchange AVGHIST_N=${HIST_N_spinup}
 ./xmlchange MPILIB=openmpi
 ./xmlchange DEBUG=TRUE
 ./xmlchange CLM_BLDNML_OPTS="${BLDNML_OPTS}"
@@ -297,11 +301,11 @@ echo "================Final spinup case build namelist setting==========="
 ./xmlchange CLM_ACCELERATED_SPINUP="off"
 ./xmlchange ATM_NCPL=48
 #Instataneous output
-./xmlchange HIST_OPTION=nyears
-./xmlchange HIST_N=390
+./xmlchange HIST_OPTION=${STOP_OPTION_final}
+./xmlchange HIST_N=${HIST_N_final}
 #driver average history file frequency 
-./xmlchange AVGHIST_OPTION=nyears
-./xmlchange AVGHIST_N=390
+./xmlchange AVGHIST_OPTION=${STOP_OPTION_final}
+./xmlchange AVGHIST_N=${HIST_N_final}
 ./xmlchange MPILIB=openmpi
 ./xmlchange DEBUG=TRUE
 ./xmlchange CLM_BLDNML_OPTS="${BLDNML_OPTS}"
@@ -396,9 +400,9 @@ cp -v ${CTSM_folder}/case_run/datm.streams.txt.co2tseries \
 ./xmlchange ATM_NCPL=48
 #Instataneous output
 ./xmlchange HIST_OPTION=nyears
-./xmlchange HIST_N=22
-./xmlchange AVGHIST_OPTION=nmonths
-./xmlchange AVGHIST_N=22
+./xmlchange HIST_N=${HIST_N_hist}
+./xmlchange AVGHIST_OPTION=nyears
+./xmlchange AVGHIST_N=${HIST_N_hist}
 ./xmlchange MPILIB=openmpi
 ./xmlchange DEBUG=TRUE
 ./xmlchange CLM_BLDNML_OPTS="${BLDNML_OPTS}"
@@ -454,10 +458,10 @@ mapmask = "nomask", "nomask", "nomask","nomask"
 mapread = "NOT_SET", "NOT_SET", "NOT_SET","NOT_SET"
 mapwrite = "NOT_SET", "NOT_SET", "NOT_SET","NOT_SET"
 readmode = "single", "single", "single","single"
-streams = "datm.streams.txt.CLM1PT.CLM_USRDAT 2015 2015 2023",
-      "datm.streams.txt.presaero.clim_2000 1 2000 2000,
+streams = "datm.streams.txt.CLM1PT.CLM_USRDAT 2000 2000 2005",
+      "datm.streams.txt.presaero.clim_2000 1 2000 2000",
       "datm.streams.txt.topo.observed 1 1 1",
-      "datm.streams.txt.co2tseries 2015 2015 2023"
+      "datm.streams.txt.co2tseries 2000 2000 2005"
 taxmode = "cycle", "cycle", "cycle","extend"
 tintalgo = "nearest", "linear", "lower","linear"
 EOF
