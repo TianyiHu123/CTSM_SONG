@@ -9,7 +9,7 @@ live outside the source tree.
 | 1 | Define the CPU machine and create a CIME case | Complete |
 | 2 | Build the smoke-test case with its bundled components | Complete |
 | 3 | Run and inspect a two-day global CLM5 SP smoke test | Complete |
-| 4 | Fetch MOSART, then build and run a science-supported 1850 SP case | Pending |
+| 4 | Fetch MOSART, then build and run a science-supported 1850 SP case | Complete |
 
 ## Phase 1: machine configuration and case setup
 
@@ -109,4 +109,32 @@ Perlmutter CPU node with 16 MPI tasks. The exact output remains in
 
 ## Phase 4: 1850 SP case with MOSART
 
-Pending.
+**Date:** 2026-12-02
+
+**Changes:** Fetched the pinned `mosart1_0_38` external with
+`manage_externals/checkout_externals mosart`. Created
+`/pscratch/sd/t/tianyihu/ctsm_cases/pm_cpu_sp_1850_mosart` using the
+science-supported `I1850Clm50Sp` compset at `f19_g17`, MCT, GNU, Cray MPICH,
+and 16 MPI tasks. Reused the case-local DATM topography override. Set a
+two-day stop, disabled short-term archiving, and requested daily CLM history.
+
+The shared CESM and E3SM trees lack the initial state requested by this
+compset: `clmi.I1850Clm50Sp.0181-01-01.0.9x1.25_gx1v7_simyr1850_c200806.nc`.
+For this port check, set `CLM_FORCE_COLDSTART=on`; `preview_namelists` and
+`check_input_data` then passed.
+
+**Validation:** Slurm build job `62413006` completed in 1 minute 37 seconds
+with exit code `0:0`. CIME reported `MODEL BUILD HAS FINISHED SUCCESSFULLY`
+and `BUILD_COMPLETE=TRUE`; the build included the active MOSART library.
+`case.submit` passed its input check. Run job `62413062` completed in 44
+seconds with exit code `0:0`, and CIME recorded `model execution success` and
+`case.run success`. The run wrote three daily CLM history files, a CLM
+restart, and a MOSART restart and restart-history file.
+
+**Summary:** The legacy CTSM checkout now builds and runs a global CLM5 SP
+case with active MOSART on Perlmutter CPU nodes. The output is in
+`/pscratch/sd/t/tianyihu/ctsm_scratch/pm_cpu_sp_1850_mosart/run`.
+The compset defaults to `RUN_STARTDATE=0001-01-01`, so the two-day files end
+on `0001-01-03`. This cold-start run verifies the port; a science experiment
+will need a suitable spun-up initial state or a deliberate spin-up protocol,
+its intended calendar and forcing, and a regular-QOS run length.
