@@ -11,6 +11,104 @@ live outside the source tree.
 | 3 | Run and inspect a two-day global CLM5 SP smoke test | Complete |
 | 4 | Fetch MOSART, then build and run a science-supported 1850 SP case | Complete |
 
+## How to run CTSM with this port
+
+### What changed
+
+The `perlmutter-cpu` entries in the legacy CIME `config_machines.xml`,
+`config_compilers.xml`, and `config_batch.xml` select Perlmutter CPU nodes,
+GNU 12.3, Cray MPICH and compiler wrappers, parallel NetCDF, the shared CESM
+input tree, and Slurm account `m4803`. The reusable DATM stream at
+`porting/perlmutter/user_datm.streams.txt.topo.observed` points to the exact
+topography file present in E3SM's shared input tree. The CLM science source
+was not changed. Cases and model output are written to shared scratch outside
+this checkout.
+
+This CIME release needs Python 3.11 for its commands; the login environment's
+Python 3.13 fails on its `imp` import. Always specify
+`--machine perlmutter-cpu`, because the existing `UA-puma` hostname expression also
+matches Perlmutter login nodes. Set `CTSM_ACCOUNT` to your CPU allocation if
+it differs from `m4803`.
+
+### Two-day global SP smoke test
+
+Run these commands on a Perlmutter login node, choosing a new `CASE_ROOT`:
+
+```bash
+CTSM_ROOT=/pscratch/sd/t/tianyihu/CTSM_SONG
+CTSM_ACCOUNT=m4803
+CASE_ROOT=$PSCRATCH/ctsm_cases/my_pm_cpu_sp
+mkdir -p "$PSCRATCH/ctsm_cases"
+
+cd "$CTSM_ROOT"
+/usr/bin/python3.11 cime/scripts/create_newcase \
+  --case "$CASE_ROOT" --machine perlmutter-cpu \
+  --compiler gnu --mpilib mpich --project "$CTSM_ACCOUNT" \
+  --compset I2000Clm50SpRs --res f19_g17 --driver mct \
+  --pecount 16 --queue debug --walltime 00:20:00 --run-unsupported
+
+cd "$CASE_ROOT"
+/usr/bin/python3.11 ./case.setup
+/usr/bin/python3.11 ./xmlchange STOP_OPTION=ndays,STOP_N=2,RESUBMIT=0,DOUT_S=FALSE
+cp "$CTSM_ROOT/porting/perlmutter/user_datm.streams.txt.topo.observed" .
+printf '%s\n' 'hist_nhtfrq = -24' 'hist_mfilt = 1' >> user_nl_clm
+/usr/bin/python3.11 ./preview_namelists
+/usr/bin/python3.11 ./check_input_data
+```
+
+Build on a CPU compute node:
+
+```bash
+sbatch -A "$CTSM_ACCOUNT" -C cpu -q debug -N 1 -n 1 -c 8 -t 00:30:00 \
+  --chdir="$CASE_ROOT" --output="$CASE_ROOT/build.%j.out" \
+  --wrap='/usr/bin/python3.11 ./case.build'
+```
+
+Wait for this job to finish with exit code `0:0`. Then confirm
+`BUILD_COMPLETE: TRUE` and submit the model run:
+
+```bash
+/usr/bin/python3.11 ./xmlquery BUILD_COMPLETE
+/usr/bin/python3.11 ./case.submit
+```
+
+`case.submit` prints the run job ID. After it completes, check `CaseStatus`
+for `model execution success` and inspect the CLM history and restart files
+in `$PSCRATCH/ctsm_scratch/my_pm_cpu_sp/run`:
+
+```bash
+tail -20 CaseStatus
+ls "$PSCRATCH/ctsm_scratch/my_pm_cpu_sp/run/"*.clm2.h0.*.nc
+```
+
+The two-day test used debug QOS; select regular QOS and an appropriate
+walltime for longer runs.
+
+### Active MOSART variant
+
+Fetch the external source before creating the case:
+
+```bash
+cd "$CTSM_ROOT"
+/usr/bin/python3.11 manage_externals/checkout_externals mosart
+```
+
+Choose a new case path and use `--compset I1850Clm50Sp` in the
+`create_newcase` command above. This compset is science-supported at
+`f19_g17`, so omit `--run-unsupported`. Follow the same setup, DATM stream,
+daily history, build, and submit steps. For the short port check, add
+`CLM_FORCE_COLDSTART=on` to the `xmlchange` command because the requested
+1850 initial-state file is absent from the shared input trees:
+
+```bash
+/usr/bin/python3.11 ./xmlchange STOP_OPTION=ndays,STOP_N=2,RESUBMIT=0,DOUT_S=FALSE,CLM_FORCE_COLDSTART=on
+```
+
+The 1850 compset defaults to model date `0001-01-01`. A science experiment
+needs a deliberate start date, forcing choice, and spun-up initial state or
+spin-up procedure; the two-day cold-start run recorded in Phase 4 verifies
+the port only.
+
 ## Phase 1: machine configuration and case setup
 
 **Date:** 2026-12-02
