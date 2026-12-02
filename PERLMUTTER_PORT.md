@@ -8,7 +8,7 @@ live outside the source tree.
 | --- | --- | --- |
 | 1 | Define the CPU machine and create a CIME case | Complete |
 | 2 | Build the smoke-test case with its bundled components | Complete |
-| 3 | Run and inspect a two-day global CLM5 SP smoke test | Pending |
+| 3 | Run and inspect a two-day global CLM5 SP smoke test | Complete |
 | 4 | Fetch MOSART, then build and run a science-supported 1850 SP case | Pending |
 
 ## Phase 1: machine configuration and case setup
@@ -82,7 +82,30 @@ components, so external checkout is deferred until the MOSART case.
 
 ## Phase 3: two-day global SP smoke test
 
-Pending.
+**Date:** 2026-12-02
+
+**Changes:** In the persistent smoke case, set `STOP_N=2`, kept
+`STOP_OPTION=ndays` and `RESUBMIT=0`, and set `DOUT_S=FALSE`. Added
+`hist_nhtfrq=-24` and `hist_mfilt=1` to the case's `user_nl_clm` so each day
+has a history file. The shared CESM input tree lacks one DATM topography file.
+Added the reusable `porting/perlmutter/user_datm.streams.txt.topo.observed`
+override, copied it into the case, and pointed both domain and field paths to
+the exact file already present in E3SM's shared input tree.
+
+**Validation:** The first `check_input_data` found only
+`topodata_0.9x1.25_USGS_070110_stream_c151201.nc` missing. After
+`preview_namelists` applied the stream override, `check_input_data` passed.
+`case.submit` passed its own input check and submitted Slurm job `62412776`.
+Slurm reported `COMPLETED`, elapsed `00:01:32`, exit code `0:0`; CIME's
+`CaseStatus` recorded `model execution success` and `case.run success`.
+
+The run directory contains daily CLM history files dated January 1, 2, and 3
+of 2000, plus CLM, coupler, and DATM restart files dated January 3. The final
+restart date agrees with two simulated days from `RUN_STARTDATE=2000-01-01`.
+
+**Summary:** The port completes a two-day global CLM5 SP run on one
+Perlmutter CPU node with 16 MPI tasks. The exact output remains in
+`/pscratch/sd/t/tianyihu/ctsm_scratch/pm_cpu_sp_smoke_2000/run`.
 
 ## Phase 4: 1850 SP case with MOSART
 
